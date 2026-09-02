@@ -1,438 +1,500 @@
 # Blue Mountains Trip — Final Planner
 
 > **Travellers:** Ujjal & Wife (both photographers)
-> **Trip window:** First weekend of the Sydney trip — Sat 29 – Mon 31 Aug 2026 (Winter, with early-Spring atmosphere from 1 Sep). **Overnight stay confirmed: Sun 30 – Mon 31 Aug.**
-> **Route:** Strathfield → Blue Mountains (drive) → overnight → back to Strathfield
-> **Style:** Simple, quiet, close to nature, light hiking, photography-focused, avoid touristy spots
-> **Season notes (from blogs):** Late August is still winter — cold (min ~2–3°C, max ~13–15°C at altitude), possible snow flurries, dramatic skies, and strong waterfalls after rain. Best time of year for waterfall shots per Gary Hayes.
+> **Trip window:** Fri 4 – Sat 5 Sep 2026 (early spring)
+> **Route:** Strathfield → Katoomba area (scenic stops) → Blackheath (overnight) → Strathfield
+> **Style:** Photography-first mountain road trip — **drive-up lookouts and short, easy walks**. Minimal trekking by design. Katoomba & Leura already visited (quick stops only); **Blackheath is the first-time focus**.
+> **Overnight:** Blackheath — Fri 4 Sep · **High Mountains Motor Inn** (confirmed booking)
 
 ---
 
 ## Table of Contents
 
 1. [Table of Contents](#table-of-contents)
-2. [Itinerary — Places & Photography Guide](#itinerary-places-photography-guide)
-   1. [Google Maps Routes](#google-maps-routes)
-   2. [Day 1 — Waterfalls & Lookouts (Wentworth Falls → Leura)](#day-1-waterfalls-lookouts-wentworth-falls-leura)
-   3. [Valley of the Waters / National Pass (Wentworth Falls)](#valley-of-the-waters-national-pass-wentworth-falls)
-   4. [Lincoln's Rock (Wentworth Falls)](#lincolns-rock-wentworth-falls)
-   5. [Leura Cascades → Pool of Siloam](#leura-cascades-pool-of-siloam)
-   6. [Sublime Point (Leura)](#sublime-point-leura)
-   7. [Evening — Katoomba](#evening-katoomba)
-   8. [Day 2 — Canyons & Valley Vistas (Blackheath → Mount Tomah)](#day-2-canyons-valley-vistas-blackheath-mount-tomah)
-   9. [Govetts Leap (Blackheath)](#govetts-leap-blackheath)
-   10. [Grand Canyon Loop (Blackheath)](#grand-canyon-loop-blackheath)
-   11. [Pulpit Rock Lookout (Blackheath)](#pulpit-rock-lookout-blackheath)
-   12. [Blue Mountains Botanic Garden — Mount Tomah _(return via Bells Line of Road)_](#blue-mountains-botanic-garden-mount-tomah-return-via-bells-line-of-road)
-3. [Accommodation](#accommodation)
-    1. [Final booking decision — Sun 30 – Mon 31 Aug 2026 (verified 8 Aug 2026)](#final-booking-decision-sun-30-mon-31-aug-2026-verified-8-aug-2026)
-    2. [Accommodation Revisited — Three New Candidates (verified 12 Aug 2026)](#accommodation-revisited-three-new-candidates-verified-12-aug-2026)
-4. [Final Verdict (all four hotels) — based on genuine guest reviews](#final-verdict-all-four-hotels-based-on-genuine-guest-reviews)
-    1. [B&Bs / self-contained cottages (quiet, private, simple)](#bbs-self-contained-cottages-quiet-private-simple)
-    2. [Decent hotels (private en-suite rooms)](#decent-hotels-private-en-suite-rooms)
-5. [Master Stop List — All Places with Priority Ratings](#master-stop-list-all-places-with-priority-ratings)
+2. [Route Overview](#route-overview)
+3. [Day 1 — Friday](#day-1-friday)
+   1. [Sun & Light Planning](#sun-light-planning)
+   2. [Lincoln's Rock (Wentworth Falls)](#lincolns-rock-wentworth-falls)
+   3. [Sublime Point (Leura) _(optional)_](#sublime-point-leura-optional)
+   4. [Minnehaha Falls (Katoomba) _(optional)_](#minnehaha-falls-katoomba-optional)
+   5. [Evans Lookout (Blackheath)](#evans-lookout-blackheath)
+   6. [Pulpit Rock Lookout (Blackheath)](#pulpit-rock-lookout-blackheath)
+   7. [Govetts Leap (Blackheath)](#govetts-leap-blackheath)
+   8. [Hargraves Lookout — Sunset (Blackheath)](#hargraves-lookout-sunset-blackheath)
+   9. [Evening — Blackheath](#evening-blackheath)
+4. [Day 2 — Saturday](#day-2-saturday)
+   1. [Sun & Light Planning (Day 2)](#sun-light-planning-day-2)
+   2. [Govetts Leap — Sunrise (Blackheath)](#govetts-leap-sunrise-blackheath)
+   3. [Anvil Rock & Wind Eroded Cave (Blackheath)](#anvil-rock-wind-eroded-cave-blackheath)
+   4. [Grand Canyon Loop (Blackheath) _(optional)_](#grand-canyon-loop-blackheath-optional-the-one-bigger-trek)
+   5. [Popes Glen / Bushrangers Cave & Walls Cave (Blackheath) _(optional)_](#popes-glen-bushrangers-cave-walls-cave-blackheath-optional)
+   6. [Hanging Rock & Mount Blackheath Lookout _(optional)_](#hanging-rock-mount-blackheath-lookout-optional)
+   7. [Optional — Leura / Katoomba on the way home](#optional-leura-katoomba-on-the-way-home)
+   8. [Return drive — Blackheath → Strathfield](#return-drive-blackheath-strathfield)
+5. [Accommodation — Confirmed Booking](#accommodation-confirmed-booking)
+6. [Master Stop List — All Places with Priority Ratings](#master-stop-list-all-places-with-priority-ratings)
    1. [Priority summary](#priority-summary)
-6. [References & Further Reading](#references-further-reading)
-   1. [1. Gary P Hayes — Landscape Photographer (Blue Mountains local)](#1-gary-p-hayes-landscape-photographer-blue-mountains-local)
-   2. [2. Walk My World — Travel Couple (hiking + lookouts)](#2-walk-my-world-travel-couple-hiking-lookouts)
-   3. [3. NSW National Parks & Wildlife Service (official, updated Apr 2026)](#3-nsw-national-parks-wildlife-service-official-updated-apr-2026)
-   4. [4. My Katoomba — Local Cottage Hosts (Katoomba locals)](#4-my-katoomba-local-cottage-hosts-katoomba-locals)
-   5. [5. Other recent blogs worth a skim (found in search)](#5-other-recent-blogs-worth-a-skim-found-in-search)
-   6. [Official / Practical](#official-practical)
-   7. [Image Sources](#image-sources)
+7. [Practical Notes](#practical-notes)
+8. [References & Further Reading](#references-further-reading)
+   1. [Official / Practical](#official-practical)
+   2. [Photography Blogs & Guides](#photography-blogs-guides)
+   3. [Image Sources](#image-sources)
 
 ---
 
-## Itinerary — Places & Photography Guide
+## Route Overview
 
-_Natural, quiet, photography-first. No Scenic World, no tourist crowds. Light treks only, each stop chosen for the best light of the day._
+```
+Strathfield → Lincoln's Rock (Wentworth Falls) → Sublime Point (Leura, optional) → Minnehaha Falls (Katoomba, optional) → Katoomba (lunch) → Blackheath → Evans Lookout + Pulpit Rock → Govetts Leap → Hargraves Lookout (sunset) → overnight Blackheath
 
----
+Day 1: ~155 km, ~2.5 hr driving + stops
+Day 2: ~115 km, ~2.5 hr driving + stops — depart 17:00 → home ~19:00
+```
 
-### Google Maps Routes
+The plan is built around **Blackheath's best light** — its drive-up lookouts mean almost no trekking. Day 1 uses the Katoomba-area stops only as quick en-route lookouts (you've seen them before), reaches Blackheath by early afternoon, and finishes with a proper **Blackheath sunset** at Hargraves Lookout. Day 2 is anchored on the **Govetts Leap sunrise** — the single best sunrise in the Blue Mountains — then a light morning roam before the drive home.
 
-> **Tip:** Cmd+Click (Mac) or Ctrl+Click (Windows) to open in a new tab.
-
-- **[🗺️ Day 1 Route — Strathfield → Wentworth Falls → Leura → Katoomba](https://www.google.com/maps/dir/Strathfield+NSW/Valley+of+the+Waters+Wentworth+Falls+NSW/Lincoln's+Rock+Wentworth+Falls+NSW/Leura+Cascades+NSW/Sublime+Point+Leura+NSW/Katoomba+NSW)**  
-  Strathfield → Valley of the Waters → Lincoln's Rock → Leura Cascades → Sublime Point → Katoomba (overnight)
-
-- **[🗺️ Day 2 Route — Katoomba → Blackheath → Mount Tomah → Strathfield](https://www.google.com/maps/dir/Katoomba+NSW/Govetts+Leap+Lookout+Blackheath+NSW/Evans+Lookout+Blackheath+NSW/Pulpit+Rock+Lookout+Blackheath+NSW/Mount+Tomah+Botanic+Garden+NSW/Strathfield+NSW)**  
-  Katoomba → Govetts Leap → Grand Canyon (Evans Lookout) → Pulpit Rock → Mount Tomah → Strathfield
-
-Open either link on your phone to get turn-by-turn navigation with all waypoints.
+> **Departure: ~7:30 am from Strathfield.** Daylight: sunrise ~6:05 am, sunset ~5:40 pm. Early-spring mornings at altitude are crisp (min ~5–8°C) — warm layers and gloves for the pre-dawn shoot.
 
 ---
 
-### Day 1 — Waterfalls & Lookouts (Wentworth Falls → Leura)
+- **[🗺️ Day 1 Route — Google Map](https://www.google.com/maps/dir/Strathfield+NSW/Lincoln's+Rock+Wentworth+Falls+NSW/Sublime+Point+Leura+NSW/Minnehaha+Falls+Katoomba+NSW/Evans+Lookout+Blackheath+NSW/Pulpit+Rock+Lookout+Blackheath+NSW/Govetts+Leap+Lookout+Blackheath+NSW/Hargraves+Lookout+Blackheath+NSW/Blackheath+NSW)**  
+  Strathfield → Lincoln's Rock → Sublime Point (Leura) → Minnehaha Falls (Katoomba) → Evans Lookout → Pulpit Rock → Govetts Leap → **Hargraves Lookout (sunset)** → Blackheath. _Sublime Point and Minnehaha are optional — trim them if you're behind schedule._
 
-> **Drive:** Strathfield → Wentworth Falls → Leura → Katoomba (~2 hrs + stops)
-> **Overnight:** Katoomba / Leura
+- **[🗺️ Day 2 Route — Google Map](https://www.google.com/maps/dir/Blackheath+NSW/Govetts+Leap+Lookout+Blackheath+NSW/Anvil+Rock+Blackheath+NSW/Strathfield+NSW)**  
+  Blackheath → **Govetts Leap (sunrise)** → Anvil Rock (roam) → Strathfield. Leave Blackheath by **17:00** (optional Leura / Katoomba detour on the way home).
 
-### [Valley of the Waters / National Pass (Wentworth Falls)](https://www.google.com/search?tbm=isch&q=Valley+of+the+Waters+Wentworth+Falls+NSW)
+Open either link on your phone, tap "Send to phone" or share it with Google Maps to get turn-by-turn navigation with all waypoints.
 
-![Wentworth Falls](https://commons.wikimedia.org/wiki/Special:FilePath/Upper_Wentworth_Falls_3,_NSW,_Australia_-_Nov_2008.jpg?width=400)\
-[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Valley+of+the+Waters+Wentworth+Falls+NSW)
+---
 
-The best waterfall photography trail in the Blue Mountains. A 4.5 km loop descending through rainforest along the cliff edge, passing 5–8 waterfalls including the massive Empress Falls and the 100m Wentworth Falls themselves. After winter rain, the flow is at its peak — this is why late August is the best time of year for this trail.
+## Day 1 — Friday
 
-- **Photo style:** Long-exposure cascades on moss-covered rocks, mist through the rainforest canopy, the grand Wentworth Falls drop from the bottom or the clifftop platform
-- **Best time:** Morning (before 8am) — you'll have the falls almost entirely to yourself. The light filters through the canopy creating soft, even exposure
-- **Walk:** 4.5 km loop · 2–3 hrs · Moderate · Many stairs
-- **Access:** Park at the Wentworth Falls Picnic Area or Conservation Hut. Trailhead is well-signposted
-- **Crowds:** Moderate by 10am on weekends — start early
+> **Depart:** ~7:30 am Strathfield → Wentworth Falls (Lincoln's Rock) → Leura → Katoomba (lunch) → Blackheath (afternoon lookouts) → Hargraves sunset → overnight Blackheath
 
-> **Rain gear:** Empress Falls throws heavy spray. Bring a rain jacket for your camera even on dry days.
+### Sun & Light Planning
+
+**Sun — Fri 4 Sep 2026 (Blackheath):**
+
+|                     | Time          |
+| ------------------- | ------------- |
+| Sunrise             | ~6:05 am      |
+| Sunset              | ~5:40 pm      |
+| Evening golden hour | ~4:50–5:40 pm |
+
+**How this shapes the day (read this before anything else):**
+
+1. Leave ~7:30 am → reach **Lincoln's Rock** ~9:15 am in morning side-light. It's a 2-min walk — the day's easiest epic shot.
+2. You've already shot Katoomba & Leura — keep any stops there **quick** (Sublime Point only if the morning is misty; Minnehaha Falls if you want one easy waterfall).
+3. Arrive **Blackheath by ~1:30–2 pm**. The afternoon lookouts (Evans Lookout + Pulpit Rock) share one car park — ~1 hr total, minimal walking.
+4. **Govetts Leap** — quick drive-up visit (~30 min) for the classic Grose Valley view + scouting tomorrow's sunrise spot. Note: late afternoon isn't its best light (valley faces east), so this is a look, not a shoot.
+5. **Hargraves Lookout sunset** — west-facing over Megalong Valley. Arrive ~4:50 pm; sunset ~5:40 pm.
+
+**Day 1 flow:**
+
+```
+7:30 am        Depart Strathfield
+9:15–9:45 am   Lincoln's Rock (Wentworth Falls) — 2-min walk
+10:15–10:35 am Sublime Point (Leura) — OPTIONAL, only if misty
+10:45–11:15 am Minnehaha Falls (Katoomba) — OPTIONAL, 10-min walk
+11:30 am–12:30 pm Lunch — Katoomba or Leura
+1:00–1:45 pm   Arrive Blackheath → Evans Lookout (drive-up)
+1:45–2:45 pm   Pulpit Rock Lookout (1 km return)
+3:00–3:40 pm   Govetts Leap (drive-up, quick look + scout)
+4:50–5:50 pm   Hargraves Lookout — sunset (5:40 pm)
+6:00 pm        Dinner — Blackheath village, early night
+```
+
+_Trim order if behind schedule: Sublime Point first, then Minnehaha, then the Govetts Leap afternoon look. Never trim Pulpit Rock or the Hargraves sunset._
 
 ---
 
 ### [Lincoln's Rock (Wentworth Falls)](https://www.google.com/search?tbm=isch&q=Lincolns+Rock+Wentworth+Falls+NSW)
 
-![Lincoln's Rock](https://commons.wikimedia.org/wiki/Special:FilePath/Three_Sisters_Sunset.jpg?width=400)\
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lincoln's_Rock_Blue_Mountains_(29987991687).jpg?width=400" width="400" alt="Lincoln's Rock — Wentworth Falls">\
 [_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Lincolns+Rock+Wentworth+Falls+NSW)
 
-A flat, open rock platform suspended over the Jamison Valley — the single easiest epic landscape shot in the Blue Mountains. Walk 2 minutes from the car, stand on the edge (safely), and you're looking straight down the escarpment into the valley. The rock has a natural infinity-pool effect: a shallow depression collects rainwater and perfectly mirrors the sky and cliffs beyond.
+A flat, open rock platform suspended over the Jamison Valley — the single easiest epic landscape shot in the Blue Mountains. Park at the end of Little Switzerland Drive, walk 2 minutes, stand on the edge (safely), and you're looking straight down the escarpment. A shallow rainwater depression gives the famous infinity-pool mirror of sky and cliffs. **Zero trekking.**
 
-- **Photo style:** Reflection shot of the escarpment in the rock pool, silhouettes at sunset, wide panorama of the Jamison Valley
-- **Best time:** Golden hour / sunset — the western light paints the escarpment orange-pink
-- **Walk:** 2 min from car park · Flat · Sealed path
-- **Access:** Park at the end of Little Switzerland Drive, Wentworth Falls
-- **Crowds:** Can get busy at sunset — arrive 30 min early to claim the best composition spot
-
----
-
-### [Leura Cascades → Pool of Siloam](https://www.google.com/search?tbm=isch&q=Leura+Cascades+Blue+Mountains+NSW)
-
-![Leura Cascades](https://commons.wikimedia.org/wiki/Special:FilePath/Upper_Wentworth_Falls_3,_NSW,_Australia_-_Nov_2008.jpg?width=400)\
-[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Leura+Cascades+Blue+Mountains+NSW)
-
-A quiet 2 km return track through fern-filled temperate rainforest. The cascades themselves are a series of small waterfalls and still pools — nothing as big as Wentworth Falls, but far more intimate and almost always empty. At the end, the Pool of Siloam is a deep-green natural pool enclosed by cliffs and ferns. Unreal stillness. After rain, the cascades swell and the greens are electric.
-
-- **Photo style:** Intimate waterfall details, reflections in the still pool, fern-framed compositions, soft rainforest light
-- **Best time:** Midday — the soft, filtered rainforest canopy light is ideal
-- **Walk:** 2 km return · 45 min · Easy
-- **Access:** Park at the Leura Cascades car park (off Cliff Drive). Well-signposted track
-- **Crowds:** Very low — most people go to Echo Point instead
+- **Photo style:** Escarpment panorama, rock-pool reflection, wide Jamison Valley vista
+- **Best time:** Morning (en route) — soft side-light on the escarpment; its classic shot is at sunset, so come back only if the light demands it
+- **Access:** 2-min walk from car park · flat, sealed path
+- **Parking:** Free, at the end of Little Switzerland Drive
+- **Crowds:** Light before 10am; busy at sunset
+- **Verdict:** ✅ **Must-go** — the day's easiest money shot, and it's on the way anyway
 
 ---
 
-### [Sublime Point (Leura)](https://www.google.com/search?tbm=isch&q=Sublime+Point+Leura+Blue+Mountains)
+**Drive Lincoln's Rock → Sublime Point: ~15 min** — back to the highway, then south to the Leura turn-off.
 
-![Sublime Point](https://commons.wikimedia.org/wiki/Special:FilePath/Three_Sisters_Sunset.jpg?width=400)\
+---
+
+### [Sublime Point (Leura)](https://www.google.com/search?tbm=isch&q=Sublime+Point+Leura+Blue+Mountains) _(optional)_
+
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sublime_Point_Lookout_-_panoramio.jpg?width=400" width="400" alt="Sublime Point Lookout — Leura">\
 [_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Sublime+Point+Leura+Blue+Mountains)
 
-A 5-minute walk from the car to a lookout over the Jamison Valley with Mount Solitary sitting dead centre. It's called Sublime for a reason. On misty mornings, the valley fills with fog and Mount Solitary floats above it like an island. Far fewer tourists than Echo Point or the Three Sisters — mostly locals with coffee cups at sunrise.
+A 5-minute walk to a lookout with Mount Solitary dead centre over the Jamison Valley. **You've been here before** — worth the detour only if the morning is misty (Mount Solitary floating in the fog). On a clear day it's a pleasant but familiar revisit; give it 20 minutes max.
 
-- **Photo style:** Mount Solitary emerging from the mist, valley fog at sunrise, golden-hour side-light on the escarpment. The rock platform here is wide and flat — great for tripod work
-- **Best time:** Sunrise — the valley mist is strongest early, and you'll be alone with maybe one other photographer
-- **Walk:** 5 min from car park · Sealed path + small stairs
-- **Access:** Car park at the end of Sublime Point Road, Leura
-- **Crowds:** Very low at sunrise — picks up by mid-morning
-
----
-
-### Evening — Katoomba
-
-After Sublime Point, drive 5 min into Katoomba. Dinner on Katoomba Street — **Echoes Restaurant** (fancy, Jamison Valley views) or **The Yellow Deli** (cosy, unique, closes early). If the sky is clear, a quick night shoot at the lit-up Three Sisters from Echo Point is a low-effort bonus — arrive after 9pm and it'll be empty.
+- **Photo style:** Mount Solitary emerging from fog, valley mist, golden side-light on the escarpment
+- **Best time:** Misty morning only — you'll arrive ~10:15 am, so lingering mist needs a cold, still night
+- **Access:** 5-min walk from car park at the end of Sublime Point Road
+- **Verdict:** ⏭️ **Optional** — skip if the sky is clear; you've seen this one.
 
 ---
 
-### Day 2 — Canyons & Valley Vistas (Blackheath → Mount Tomah)
-
-> **Drive:** Katoomba → Blackheath → Bells Line of Road → Mount Tomah → Strathfield (~3 hrs + stops)
-
-### [Govetts Leap (Blackheath)](https://www.google.com/search?tbm=isch&q=Govetts+Leap+Blackheath+Blue+Mountains)
-
-![Blackheath](https://www.truebluemountains.com.au/wp-content/uploads/2015/07/Govetts-Leap-Lookout.jpg?width=400)\
-[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Govetts+Leap+Blackheath+Blue+Mountains)
-
-Arguably the best sunrise in the Blue Mountains. A massive cliff-edge lookout over the Grose Valley with Bridal Veil Falls plunging 180m off the opposite wall. Drive straight to the car park — zero walking required. At sunrise, the first light hits the far cliffs and the valley glows gold. The only other people here before 7am are photographers.
-
-- **Photo style:** Wide-angle of the Grose Valley at sunrise, Bridal Veil Falls in the distance with golden cliff light, mist filling the valley floor
-- **Best time:** Sunrise — non-negotiable for this spot. Arrive 30 min before sunrise to set up
-- **Walk:** 0 min — the lookout is at the car park
-- **Access:** Govetts Leap Road, Blackheath. Large sealed car park
-- **Crowds:** Only photographers at sunrise; busy by 10am
+**Drive Sublime Point → Minnehaha Falls: ~10 min** — through Leura into Katoomba.
 
 ---
 
-### [Grand Canyon Loop (Blackheath)](https://www.google.com/search?tbm=isch&q=Grand+Canyon+track+Blackheath+Blue+Mountains)
+### [Minnehaha Falls (Katoomba)](https://www.google.com/search?tbm=isch&q=Minnehaha+Falls+Katoomba) _(optional)_
 
-![Grand Canyon](https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/bb/6d/c2/caption.jpg?w=400)\
-[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Grand+Canyon+track+Blackheath+Blue+Mountains)
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Minnehaha_Falls_(97283472).jpg?width=400" width="400" alt="Minnehaha Falls — Katoomba">\
+[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Minnehaha+Falls+Katoomba)
 
-The best walk in the Blue Mountains, and surprisingly quiet. A 6 km circuit starting from Evans Lookout (or Neates Glen) descending into a narrow, fern-lined canyon with sandstone walls, small waterfalls, a creek crossing, and caves along the track. It feels like a different world — cool, damp, and completely enclosed by the canyon walls. The variety — canyon floor, fern gullies, cliff-top lookouts — makes it the richest photographic walk on this trip.
+A hidden waterfall a 10-minute walk from Katoomba town — gorgeous after recent rain. **This is the only waterfall on the plan, and it's kept because it's genuinely short** (800 m return, easy, no long stair climbs). Skip it if you'd rather not walk at all.
 
-- **Photo style:** Canyon walls closing in, ferns and moss glowing in filtered light, cave interiors, the cliff-top view from Evans Lookout looking back into the Grose Valley
-- **Best time:** Morning — the canyon is east-facing and gets good indirect light early. Start by 8am for the best conditions
-- **Walk:** 6 km loop · 2.5–3 hrs · Moderate · Some steep sections and stairs
-- **Access:** Park at Evans Lookout, Blackheath. Walk starts from there (clockwise recommended: Evans Lookout → Neates Glen → return)
-- **Crowds:** Low — the Grade 4 rating scares off casual walkers
+- **Photo style:** Intimate waterfall shot, mossy grotto, long exposure
+- **Best time:** Mid-morning — soft light
+- **Walk:** 800m return · ~10 min · Easy
+- **Access:** Minnehaha Falls Road, Katoomba (near town centre)
+- **Verdict:** ⏭️ **Optional** — the one easy waterfall; drop it if behind.
+
+---
+
+> **Lunch:** Katoomba or Leura village — quick, you've eaten there before. Aim to be on the road to Blackheath by ~12:30 pm.
+
+**Drive Katoomba → Blackheath: ~20 min** — west along the Great Western Highway.
+
+---
+
+### [Evans Lookout (Blackheath)](https://www.google.com/search?tbm=isch&q=Evans+Lookout+Blackheath+Blue+Mountains)
+
+<img src="https://bluemountainstoursydney.com.au/wp-content/uploads/2024/11/evans-lookout-1.jpg?width=400" width="400" alt="Grose Valley from Evans Lookout — Blackheath">\
+[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Evans+Lookout+Blackheath+Blue+Mountains)
+
+Drive-up lookout over the Grose Valley — **zero walking**, your first taste of Blackheath. The same car park is the trailhead for Pulpit Rock, so do the pair together.
+
+- **Photo style:** Wide Grose Valley panorama, layered escarpment lines
+- **Best time:** Early afternoon — the valley is lit from above
+- **Walk:** 0 min (from car park)
+- **Parking:** Free car park, off Evans Lookout Road
+- **Verdict:** ✅ **Must-go** — free, no effort, and it's where the Pulpit Rock walk starts.
+
+---
+
+**Drive Evans → Pulpit Rock: 0 min** — same car park, follow the Cliff Top Track signs.
 
 ---
 
 ### [Pulpit Rock Lookout (Blackheath)](https://www.google.com/search?tbm=isch&q=Pulpit+Rock+Blackheath+Blue+Mountains)
 
-![Pulpit Rock](https://i0.wp.com/hikingtheworld.blog/wp-content/uploads/2023/04/IMG_5462-LR-1024x683.jpg?width=400)\
+<img src="https://i0.wp.com/hikingtheworld.blog/wp-content/uploads/2023/04/IMG_5462-LR-1024x683.jpg?ssl=1?width=400" width="400" alt="Pulpit Rock — Blackheath">\
 [_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Pulpit+Rock+Blackheath+Blue+Mountains)
 
-A short walk off the Cliff Top Track between Govetts Leap and Evans Lookout. Pulpit Rock is a narrow sandstone pinnacle jutting out into the Grose Valley — 280° views, completely isolated, and feels like you're standing on the nose of a ship floating above the valley. If the Grand Canyon walk is too long or conditions aren't favourable, this is the perfect alternative: a 1 km detour from the Govetts Leap car park, or accessible as part of the 4.5 km Cliff Top Walk.
+The one walk worth doing on Day 1 — a narrow sandstone pinnacle jutting out into the Grose Valley with 280° views, like standing on the bow of a ship floating above the valley. **Light and short: 1 km return, ~20–30 min, gentle gradient.** The day's only real "trek" — and it's easy.
 
-- **Photo style:** Standing on the pinnacle (or shooting it from the side), wide panorama of the Grose Valley, the track itself — narrow cliff-edge path with dramatic drop-offs
-- **Best time:** Late morning / early afternoon — the valley is lit from above
-- **Walk:** 1 km return from the nearest track junction; 4.5 km one-way if doing the full Cliff Top Walk
-- **Access:** From Evans Lookout car park or Govetts Leap car park; follow the Cliff Top Track signs
+- **Photo style:** Standing on the pinnacle (or shooting it from the side), wide Grose Valley panorama, the narrow cliff-edge track
+- **Best time:** Early–mid afternoon — 280° side-light rakes across the cliffs
+- **Walk:** 1 km return · ~20–30 min · Easy–moderate
+- **Parking:** Evans Lookout car park
 - **Crowds:** Very low — most people stop at the main lookouts
+- **Verdict:** ✅ **Must-go** — the one light trek, big payoff.
 
 ---
 
-### [Blue Mountains Botanic Garden — Mount Tomah](https://www.google.com/search?tbm=isch&q=Mount+Tomah+Botanic+Garden+Blue+Mountains) _(return via Bells Line of Road)_
-
-![Mount Tomah](<https://commons.wikimedia.org/wiki/Special:FilePath/Australia_-_Part_3_(27446932621).jpg?width=400>)\
-[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Mount+Tomah+Botanic+Garden+Blue+Mountains)
-
-Instead of going back the same way, take Bells Line of Road (B59) east from Blackheath — a quieter, far more scenic ridge-top drive through orchards and farmland. After about 30 minutes you reach Mount Tomah Botanic Garden at 1,000m elevation. In early September, the cool-climate gardens are waking up — spring bulbs, magnolia blossoms, and the formal geometric garden beds set against a sweeping eastern vista. Free entry. Great café (The Potager) for a final coffee before the drive home.
-
-- **Photo style:** Formal garden geometry against wild mountain backdrop, macro of spring blooms, cloud-forest atmosphere in the cool-climate sections, the view from the top terrace looking east
-- **Best time:** Afternoon — soft light on the gardens, quietest time of day
-- **Walk:** Paved paths throughout · Wheelchair accessible · 1–2 hrs to explore
-- **Access:** Bells Line of Road, Mount Tomah. Free entry. Cafe on site.
-- **Drive to Strathfield:** ~1.5 hrs via Richmond and the M7
+**Drive Pulpit Rock → Govetts Leap: ~10 min** — back to town, then out Govetts Leap Road.
 
 ---
 
-> **Backup / weather plan:** If rain is heavy, trail conditions can be slippery — swap the Grand Canyon walk for the easier Pulpit Rock detour, and skip the Valley of the Waters stairs. Sealed lookouts (Govetts Leap, Sublime Point, Lincoln's Rock) are fine in any weather. Check [park alerts](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/blue-mountains-national-park/local-alerts) before departing.
+### [Govetts Leap (Blackheath)](https://www.google.com/search?tbm=isch&q=Govetts+Leap+Blackheath+Blue+Mountains)
+
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/View_from_Govetts_Leap_Lookout_Blackheath_in_the_Blue_Mountains.jpg?width=400" width="400" alt="View from Govetts Leap Lookout — Blackheath">\
+[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Govetts+Leap+Blackheath+Blue+Mountains)
+
+The iconic Blackheath lookout — a massive cliff-edge platform over the Grose Valley with Bridal Veil Falls plunging 180m off the opposite wall. **Drive straight to the car park: zero walking.** Late afternoon isn't its best light (the valley faces east, so the far cliffs are in shadow), so treat this as a quick look + a scouting run — the money shot is **tomorrow morning's sunrise here**.
+
+- **Photo style:** Grose Valley panorama, Bridal Veil Falls in the distance, mist in the valley floor
+- **Best time:** Sunrise (tomorrow) — this visit is a scout
+- **Walk:** 0 min — the lookout is at the car park
+- **Parking:** Large sealed car park
+- **Crowds:** Quiet late afternoon; photographers at dawn
+- **Verdict:** ✅ **Must-go** — quick drive-up; pick your composition now for the sunrise shoot.
 
 ---
 
-## Accommodation
+**Drive Govetts Leap → Hargraves: ~10 min** — back through town, then along Shipley Road.
 
-_All options below offer a private room WITH a private/attached bathroom. Based mainly on the first-hand, self-funded reviews of Walk My World (updated Apr 2026) plus My Katoomba locals. Katoomba/Leura = best food + most central for Day 1; Blackheath = closest to Govetts Leap / Pulpit Rock / Hargraves for Day 2 sunrise._
+---
 
-### Final booking decision — Sun 30 – Mon 31 Aug 2026 (verified 8 Aug 2026)
+### [Hargraves Lookout — Sunset (Blackheath)](https://www.google.com/search?tbm=isch&q=Hargraves+Lookout+Blackheath)
 
-_Shortlist of the four Booking.com candidates (all with **private bathroom, free WiFi, free parking**), reviewed against authentic user scores. Prices in USD, 1 night / 2 adults, exclude 10% VAT._
+<img src="https://garyphayes.photography/wp-content/uploads/2014/02/Hargraves-LO-SS.jpg?width=400" width="400" alt="Hargraves Lookout over the Megalong Valley">\
+[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Hargraves+Lookout+Blackheath)
 
-|                            | **Hotel Avonleigh**                                                                                      | **Wilson's Guest House**                                                                                                                      | **La Maison Boutique**                                                                    | **Leisure Inn Spires**                                                                                                                                                     |
-| -------------------------- | -------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Location**               | Katoomba — 174 Lurline St                                                                                | Wentworth Falls — 19 Falls Rd (station nearby)                                                                                                | Katoomba — 175–177 Lurline St                                                             | Leura — 100 Leura Mall (opposite station, in village)                                                                                                                      |
-| **Location score**         | 9.3                                                                                                      | **9.6**                                                                                                                                       | 9.1                                                                                       | 9.4                                                                                                                                                                        |
-| **Location vs our route**  | ~1 mi to Three Sisters/Scenic World & Minnehaha Falls; near Katoomba St dining; ~15–20 min to Blackheath | On Charles Darwin Walk / Grand Cliff Top Walk start; short walk to Valley of the Waters & Lincoln's Rock; farthest from Blackheath (~20+ min) | 5-min walk to Three Sisters/Echo Point; near Katoomba St dining; ~15–20 min to Blackheath | **Most central** — ~5 min to Sublime Point/Olympic Rock & Leura Cascades; ~10 min to Katoomba & Wentworth Falls; ~15–20 min to Blackheath; 2-min walk to Leura restaurants |
-| **Score / reviews**        | 8.3 / 59                                                                                                 | **9.7 / 27**                                                                                                                                  | 8.0 / 918                                                                                 | 8.2 / **1,148**                                                                                                                                                            |
-| **Couples rating**         | 9.2                                                                                                      | **9.4**                                                                                                                                       | 9.1                                                                                       | **9.4**                                                                                                                                                                    |
-| **Comfort**                | 9.1                                                                                                      | **10.0**                                                                                                                                      | 8.6                                                                                       | 8.6                                                                                                                                                                        |
-| **Cleanliness**            | 8.9                                                                                                      | **9.9**                                                                                                                                       | 8.5                                                                                       | 8.5                                                                                                                                                                        |
-| **Safety & accessibility** | Historic house, reception until 12am; ⚠️ **winding staircase, no lift**                                  | **Private ground-floor studio, own entrance, host on-site (host 9.8), soundproofed**                                                          | Disabled-guest facilities ✅; reception 9am–9pm                                           | Secure parking below units, quiet 3-acre gardens; night-box check-in (limited office hours)                                                                                |
-| **Value for money**        | 8.6                                                                                                      | **9.2**                                                                                                                                       | 8.3                                                                                       | 8.5                                                                                                                                                                        |
-| **Free WiFi score**        | **10.0**                                                                                                 | Free (not scored)                                                                                                                             | 7.2                                                                                       | 7.5                                                                                                                                                                        |
-| **Private bathroom**       | ✅                                                                                                       | ✅                                                                                                                                            | ✅                                                                                        | ✅                                                                                                                                                                         |
-| **Free parking**           | ✅ On-site private                                                                                       | ✅ Off-site                                                                                                                                   | ✅ Covered on-site                                                                        | ✅ On-site private (secure)                                                                                                                                                |
-| **Room for us**            | Deluxe King **$113** (3 left); Garden King $123; Superior King $130                                      | Deluxe Queen **$166** (Genius disc. from $185)                                                                                                | Deluxe Queen **$107** incl. breakfast (1 left); Superior Queen $113; King $138            | Studio **$119** (5 left); One-Bedroom Apt **$132** (kitchen, balcony, bath)                                                                                                |
-| **Breakfast**              | No                                                                                                       | No                                                                                                                                            | ✅ Continental included (rated 5.7)                                                       | No                                                                                                                                                                         |
-| **Cancellation**           | Free until Aug 23; pay by Aug 21                                                                         | Free until Aug 27; pay by Aug 25                                                                                                              | Free until Aug 28; pay by Aug 26                                                          | Free until Aug 28; pay at property (prepay 2 days before arrival)                                                                                                          |
-| **Extras**                 | Recently renovated, AC, electric blankets                                                                | Kitchenette, soundproofing, adults-only                                                                                                       | Sauna, bar, pool table                                                                    | Kitchenette/kitchen, balcony, 3-acre quiet gardens, 2-min walk to Leura shops & restaurants, night-box check-in                                                            |
+The Blackheath sunset. A drive-up lookout on the western edge of Shipley Plateau overlooking the vast **Megalong Valley** farmland. West-facing, so you watch the sun drop behind the far ridgelines while the valley floor glows gold — wide, open skies perfect for panoramas. Rarely crowded even on weekends. Arrive **~4:50 pm** (sunset ~5:40 pm).
 
-## Final Verdict (all four hotels) — based on genuine guest reviews
+- **Photo style:** Panoramic landscape, layered ridgelines, farmland depth, sky-wide colour
+- **Best time:** Golden hour to just after sunset
+- **Walk:** 0 min — the lookout is at the car park
+- **Access:** End of Shipley Road (last ~4 km unsealed, 2WD-fine in dry weather)
+- **Parking:** Limited — arrive early for the best spot
+- **Crowds:** Very low
+- **Bonus:** 360° clear sky — a noted stargazing / nightscape spot (late Aug: Milky Way setting in the west) if you fancy a shot after dinner
+- **Alternative:** **Mount Blackheath Lookout** (5 min further along Shipley Road) — even wider Kanimbla Valley views + a hang-glider launch ramp
+- **Verdict:** ✅ **Must-go — the sunset shoot.**
 
-**Book Leisure Inn Spires — Studio @ $119 or One-Bedroom Apt @ $132 (Leura).** Recommended over Wilson's because it's **cheaper (~$34–47 less) and more central** for our route, while still covering cleanliness, safety, private bathroom, accessibility and location — with WiFi + free on-site parking.
+---
 
-- **Why Leisure Inn wins:**
-  - **Location 9.4** — most central base (Leura village): ~5 min to Sublime Point/Olympic Rock/Leura Cascades, ~10 min to both Katoomba & Wentworth Falls, ~15–20 min to Blackheath. 2-min walk to Leura's restaurants/boutiques. 1,148 reviews (well-tested).
-  - **Safety:** secure private parking under the units, quiet 3-acre gardens, night-box key pickup; ID + credit card at check-in.
-  - **Cleanliness 8.5** — reviews: "large clean apartment... very quiet", "clean and a good size", "very clean and well equipped".
-  - **Accessibility:** apartment-style with attached bathroom; one-bedroom adds kitchen + balcony. Ask for a ground-floor unit if needed.
-  - **Private bathroom ✅ · Free WiFi ✅ · Free secure on-site parking ✅**
-  - **Trade-offs:** WiFi 7.5 (adequate but not stellar), ~$35 damage deposit, ~1–3.5% credit-card surcharges, office-hours reception (Mon–Fri 9–5, weekends 10–4).
-- **Why not Wilson's @ $166:** highest scores (cleanliness 9.9, location 9.6) and a superb ground-floor private studio — but it's **the most expensive, parking is off-site, and Wentworth Falls is ~20 min from Katoomba/Blackheath**, adding driving on both days.
-- **Budget fallback — La Maison Deluxe Queen $107 (incl. breakfast):** cheapest with disabled-guest facilities and covered parking; but cleanliness 8.5 and WiFi 7.2, older building.
-- **Avoid — Hotel Avonleigh Deluxe King $113:** superb WiFi (10) and value, but fails your **accessibility** priority (winding staircase, no lift).
+**Drive Hargraves → Blackheath village: ~10 min**
 
-> **Bottom line:** Book **Leisure Inn Spires @ $119–132** — the best cost-effective balance that is genuinely central to your photo route. Choose Wilson's only if you're willing to pay a premium for the absolute top cleanliness/safety scores.
+---
 
-### B&Bs / self-contained cottages (quiet, private, simple)
+### Evening — Blackheath
 
-- **Rosebud Cottage** (Blue Mountains Bliss Cottages, Katoomba) — 2-bed heritage cottage, private bathroom, full kitchen, wood fireplace, deck & garden. Quiet yet a 5-min walk to town. Great value and fits "simple, close to nature". Book direct for 15% off. → [mykatoomba.com/cottages/rosebud](https://www.mykatoomba.com/cottages/rosebud)
-- **Leura Hideaway** (Airbnb, Leura) — private ground-floor apartment (own bathroom), very private and quiet, gorgeous kitchen, private hot tub in the garden, greenery from every window. Perfect for two. Usually fully booked — book early. → [Airbnb listing](https://airbnb.com.au/rooms/860361440722120411)
-- **Whispering Pines Chalet & Cottages** (Wentworth Falls) — cosy cottages with private bathrooms and full kitchens; minutes from Wentworth Pass & Valley of the Waters walks. → [Booking.com](https://www.booking.com/hotel/au/whispering-pines-boutique-accommodation.en.html)
-- **Foys Folly** (Megalong Valley) — rural cottage with ensuite + second bathroom, spectacular mountain views, kangaroos/wombats/lyrebirds, very few tourists. Needs a car; further out — best if we want total escape. → [foysfolly.com.au](https://foysfolly.com.au/)
+Dinner in Blackheath village (main street on the Great Western Highway / Govetts Leap Road). Simple food, early night — the sunrise at Govetts Leap tomorrow is the headline act.
 
-### Decent hotels (private en-suite rooms)
+---
 
-- **Lilianfels Resort & Spa** (Katoomba) — historic luxury, en-suite, metres from the Three Sisters, fine dining (Darley's). Our "splurge" option; grab a mid-week deal. → [Booking.com](https://www.booking.com/hotel/au/lilianfels-blue-mountains-resort-and-spa.en.html)
-- **Parklands Country Garden & Lodges** (Blackheath) — quiet, peaceful, large rooms overlooking gardens, great showers, good breakfast; no dinner restaurant. Best luxury price-vs-experience pick per WMW. → [Booking.com](https://www.booking.com/hotel/au/parklands-country-gardens-amp-lodges.en.html)
-- **Hydro Majestic** (Medlow Bath) — famous cliff-top heritage hotel with stunning Jamison Valley views; refurbished but mixed reviews — only if we snag a good price. → [Booking.com](https://www.booking.com/hotel/au/hydro-majestic-blue-mountains.en.html)
-- **Fairmont Resort (M Gallery)** (Leura) — spacious en-suite rooms, pools/slide, walking trails start right at the hotel; ask for a quiet room (family-heavy at weekends). → [Booking.com](https://www.booking.com/hotel/au/mgallery-fairmont-resort.en.html)
-- **Kyah Boutique Hotel** (Blackheath) — upgraded motel done really well, stylish decor, bookable cedar hot tub, good onsite restaurant. → [Booking.com](https://www.booking.com/hotel/au/kyahboutiquehotel.en.html)
-- **The Metropole** (Katoomba) — budget charmer with en-suite rooms, cozy/clean, very central; limited parking, thin walls occasionally. → [Booking.com](https://www.booking.com/hotel/au/the-metropole-katoomba.en.html)
-- **Blackheath Motor Inn** — budget, cosy rooms, en-suite, ask for a quiet room (near the road). → [Booking.com](https://www.booking.com/hotel/au/blackheath-motor-inn.en.html)
-- **Katoomba YHA** — budget private en-suite rooms; large kitchen, movie room, fireplace; a bit uninspiring and beds on the small side. → [Booking.com](https://www.booking.com/hotel/au/blue-mountains-yha.en.html)
+## Day 2 — Saturday
 
-> TIP from Gary Hayes: choose a place within ~10–15 min of your preferred sunrise/sunset lookouts so you can shoot golden hour without long drives.
-> NOTE: If booking The Carrington (Katoomba), the cheaper wing has a _separate_ private bathroom (not attached) — go for an ensuite room instead if that matters.
+> **Drive:** Blackheath → Govetts Leap (sunrise) → breakfast → morning roam → lunch → (optional Leura) → Strathfield. **Depart by 17:00** (~2 hrs home, arrive ~19:00).
 
-### Accommodation Revisited — Three New Candidates (verified 12 Aug 2026)
+### Sun & Light Planning (Day 2)
 
-_Three additional properties shared by Ujjal via Booking.com on 12 Aug 2026. Reviewed against the same priorities: **private bathroom, free WiFi, free parking, value for money, and location**. Scores and reviews sourced from Booking.com, TripAdvisor, Google, Trip.com, Agoda, Wanderlog, and official hotel websites. Prices in USD, 1 night / 2 adults, approximate — verify on Booking.com for exact rates._
+**Sun — Sat 5 Sep 2026 (Blackheath):**
 
-|                            | **Comfort Resort Leura Gardens**                                                                                             | **Falls Mountain Retreat Blue Mountains**                                                                                                                          | **High Mountains Motor Inn**                                                                                                       |
-| -------------------------- | --------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
-| **Location**               | Leura — 20–28 Fitzroy St (residential, ~5 min drive to Leura village)                                                       | Wentworth Falls — The Avenue, off Falls Rd (National Park edge, secluded)                                                                                          | Blackheath — Great Western Highway                                                                                                 |
-| **Location score**         | ~8.5 (est.)                                                                                                                 | **9.5**                                                                                                                                                            | ~8.0 (est.)                                                                                                                        |
-| **Location vs our route**  | Central base — ~5 min to Leura Cascades/Sublime Point, ~10 min to Katoomba & Wentworth Falls, ~15–20 min to Blackheath      | **Best for Day 1** — 200m walk to Wentworth Falls trails & Valley of the Waters; ~10 min to Leura, ~15 min to Katoomba, ~20–25 min to Blackheath                   | **Best for Day 2 sunrise** — ~5 min to Govetts Leap & Grand Canyon/Pulpit Rock; farthest from Day 1 spots (~20–25 min to Leura/Wentworth Falls) |
-| **Score / reviews**        | 4.0/5 (TripAdvisor, 29 reviews); **3,772** (Booking.com); 8.9/10 (Trip.com, 54 reviews)                                     | **8.7 / 2,401** (Booking.com); 4.0/5 (TripAdvisor, 221 reviews); 4.4/5 (Google, 384 reviews); 9.0/10 (Trip.com, 53 reviews)                                        | 3.7/5 (TripAdvisor, 104 reviews); 4.2/5 (Google, **182 reviews**); 8.3/10 (Agoda)                                                  |
-| **Couples rating**         | ~8.5 (est.)                                                                                                                 | **9.0** (comfort sub-score)                                                                                                                                        | ~7.5 (est.) — basic motel, not couple-oriented                                                                                     |
-| **Comfort**                | ~8.5 (est.) — king bed, AC, Smart TV, well-reviewed                                                                         | **9.0** — king bed, spa bath, fireplace, reverse-cycle AC, spacious apartments                                                                                     | ~7.5 (est.) — basic but clean; "room rather small and basic" (guest review)                                                        |
-| **Cleanliness**            | ~8.5 (est.) — "clean, well stocked" (TripAdvisor review)                                                                    | **9.0** — generally very clean, though a few reviews mention "hair in bath and bed" (inconsistency)                                                               | **8.5** — "very clean, tidy and comfortable", "bathroom is new", "room was nice and clean" (multiple reviews confirm)              |
-| **Safety & accessibility** | **Accessible rooms available** ✅; 24/7 reception; well-lit grounds; ground-floor rooms available                            | Accessible ground-floor studios; **⚠️ some loft units have steep internal stairs** (ask at booking); after-hours check-in available; secluded 4-acre gated grounds | Ground-floor motel — step-free access to rooms; ⚠️ on highway (road noise); standard motel security (parking at doorstep)         |
-| **Value for money**        | ~8.5 (est.) — "great value with friendly efficient staff" (Expedia), "good value" (Booking.com review)                      | **8.7** — "value for money, amazing location" (Google review); some say "apartments getting a bit tired"                                                           | **9.0** — cheapest option; "room neat... has all that is needed" (Agoda); from $63/night                                           |
-| **Free WiFi score**        | Free (not scored)                                                                                                           | Free (not scored)                                                                                                                                                  | Free (not scored) — "good wi-fi provided" (TripAdvisor review)                                                                     |
-| **Private bathroom**       | ✅ En-suite                                                                                                                 | ✅ En-suite with spa bath                                                                                                                                           | ✅ En-suite (newly renovated in some rooms — "bathroom is new")                                                                    |
-| **Free parking**           | ✅ On-site                                                                                                                  | ✅ On-site (4-acre grounds)                                                                                                                                         | ✅ On-site — "ample parking on the doorstep" (TripAdvisor review)                                                                  |
-| **Room for us**            | Standard King ~**$100–130**; Garden View Balcony Studio ~$120–150; Self-Contained Studio Apt ~$140–170                      | Studio Apartment ~**$150–200** (king bed, kitchenette, spa, fireplace, courtyard); 1BR Apt ~$180–230 (full kitchen, laundry, spa)                                  | Standard Queen ~**$63–117** (varies by date/source; Kayak shows $87–117 with fees)                                                 |
-| **Breakfast**              | Available at Fairways Restaurant (paid, rated well — "breakfast is very good with great views")                             | No (self-catering — full kitchen/kitchenette in all rooms)                                                                                                         | No                                                                                                                                 |
-| **Cancellation**           | Varies by rate — check Booking.com                                                                                         | Varies by rate — check Booking.com                                                                                                                                  | Varies by rate — check Booking.com                                                                                                 |
-| **Extras**                 | **Resort-style** — solar-heated outdoor pool, fitness room, BBQ area, garden chess, Fairways Restaurant & Bar, heritage gardens, guest lounge, laundry; pet-friendly rooms; 24/7 reception | **Romantic self-contained** — 2-person hydrotherapy spa in every suite, open fireplace, full kitchen/kitchenette, private courtyard/balcony, laundry (1BR+), 4-acre secluded gardens, Netflix-capable TV | **Basic budget motel** — microwave, toaster, tea/coffee, small fridge; no frills but clean and functional; recently updated bathrooms in some rooms |
+|                     | Time          |
+| ------------------- | ------------- |
+| Sunrise             | ~6:05 am      |
+| Sunset              | ~5:40 pm      |
+| Morning golden hour | ~6:05–6:50 am |
 
-#### Final Verdict (three new candidates) — based on genuine guest reviews
+**How this shapes the day:**
 
-**Book Falls Mountain Retreat — Studio Apartment ~$150–200 (Wentworth Falls).** The clear winner for a photography couple — unmatched location score (9.5), nature on the doorstep, romantic spa + fireplace, and the highest volume of consistently positive reviews (2,401 on Booking.com, 384 on Google).
+1. **Govetts Leap sunrise is the trip's money shot.** Arrive 30 min before sunrise (~5:35 am) to set up; first light hits the far cliffs ~6:05 am.
+2. Breakfast in Blackheath village after the shoot (~7:30 am).
+3. Morning roam — all drive-up or short walks. Pick 1–2; the Grand Canyon Loop is the only big-trek option.
+4. Lunch ~12:30–1:30 pm, then an optional Leura / Katoomba stop on the way.
+5. **Depart Blackheath 17:00**, home ~19:00.
 
-- **Why Falls Mountain Retreat wins:**
-  - **Location 9.5** — 200 metres from the National Park boundary. Valley of the Waters, Wentworth Falls lookout, and the Charles Darwin Walk are a 5-min stroll from your room. You can start Day 1's waterfall hike before anyone else arrives. This is the only hotel of the three that puts you literally inside the landscape you're photographing.
-  - **Romance & comfort:** Every suite has a 2-person hydrotherapy spa bath and an open fireplace — after 3 hours on the Valley of the Waters trail in August cold, both are exactly what you want. King bed, private courtyard, full kitchen. Guests rave: *"The bed was so comfy and the spa was used every night!"* and *"Feels like a secluded, luxurious cul-de-sac."*
-  - **Self-contained:** Full kitchen/kitchenette means no dependency on restaurant hours. Cook your own breakfast before the sunrise shoot, pack lunch for the Grand Canyon walk.
-  - **Photo bonus:** The 4-acre heritage grounds are landscaped and photogenic in their own right — towering trees, garden vistas, National Park backdrop.
-  - **Private bathroom ✅ · Free WiFi ✅ · Free on-site parking ✅ · 2,401 reviews (well-tested)**
-  - **Trade-offs:** Pricier (~$150–200 vs $100–130), a few guests note some apartments are "getting a bit tired" and occasional cleanliness inconsistency ("found hair in the bath and bed"). ~20–25 min to Blackheath for Day 2 sunrise — wake up ~20 min earlier than a Blackheath stay. Some loft units have steep internal stairs (request ground-floor if needed).
+**Day 2 flow:**
 
-- **Why not Comfort Resort Leura Gardens @ $100–130:** A solid mid-range resort with the best on-site facilities (pool, gym, restaurant, 24/7 reception) and central Leura location. However, it's a larger, more impersonal property (wedding/event venue). It lacks the intimate, nature-immersed feel of Falls Mountain Retreat. You're staying in a hotel complex, not waking up on the edge of a national park. For a photography trip focused on nature and quiet, Falls Mountain Retreat is the better fit.
+```
+5:35 am        Arrive Govetts Leap — set up before sunrise (6:05 am)
+6:05–6:55 am   Sunrise shoot — golden hour
+7:30–8:30 am   Breakfast — Blackheath village
+9:00–9:45 am   Anvil Rock & Wind Eroded Cave (~1 km return) — Grose Valley panorama
+10:15–11:30 am Grand Canyon Loop — OPTIONAL (6 km, 2.5–3 hrs, the one big trek)
+   OR          Popes Glen / Bushrangers Cave & Walls Cave (easy, 30–45 min)
+12:30–1:30 pm  Lunch — Blackheath village
+1:45–2:15 pm   Hanging Rock or Mount Blackheath Lookout — OPTIONAL
+2:30 pm        Optional Leura / Katoomba stop on the way home
+5:00 pm        Depart Blackheath
+~7:00 pm       Arrive Strathfield
+```
 
-- **Why not High Mountains Motor Inn @ $63–117:** The cheapest option and closest to Blackheath's Day 2 sunrise spots (Govetts Leap is 5 min away) — a genuine advantage. Guests consistently praise cleanliness and friendly staff. But it's a basic roadside motel on the Great Western Highway (road noise), with small rooms and zero atmosphere. TripAdvisor ranks it #5 of 5 in Blackheath at 3.7/5. For a couple's photography getaway, it's functional but forgettable. Only choose this if budget is the absolute priority and you want to minimise the Day 2 early-morning drive.
+_Trim order if behind schedule: Hanging Rock / Mount Blackheath first, then the Grand Canyon Loop, then Popes Glen. Never skip the Govetts Leap sunrise._
 
-> **Bottom line:** Book **Falls Mountain Retreat Blue Mountains — Studio Apartment**. It's the only one of the three that enhances the trip rather than just providing a bed. The National Park doorstep location means you roll out of bed and into the landscape. The spa and fireplace turn a winter August night into a highlight. At ~$150–200 it costs more than the Comfort Resort (~$100–130), but the value-for-money score of 8.7 from 2,401 guests says the premium is justified. If budget is tight, drop to Comfort Resort Leura Gardens — it's clean, well-reviewed, and central. Skip High Mountains Motor Inn unless you're counting every dollar and prioritise Blackheath sunrise above all else.
+---
+
+### [Govetts Leap — Sunrise (Blackheath)](https://www.google.com/search?tbm=isch&q=Govetts+Leap+Blackheath+Blue+Mountains)
+
+<img src="https://s3.ap-southeast-2.amazonaws.com/storage.weareexplorers.co/wp-content/uploads/2016/06/19092619/GL-Sunrise-039-EB-2.jpg?width=400" width="400" alt="Govetts Leap — Grose Valley at first light">\
+[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Govetts+Leap+Blackheath+Blue+Mountains+Sunrise)
+
+The best sunrise in the Blue Mountains. Drive straight to the car park (zero walking) and arrive **30 min before sunrise (~5:35 am)** to set up. First light hits the far cliffs and the valley glows gold; Bridal Veil Falls plunges 180m off the opposite wall. The only other people here before 7 am are photographers.
+
+- **Photo style:** Wide-angle Grose Valley at sunrise, Bridal Veil Falls in golden cliff light, mist filling the valley floor
+- **Best time:** Sunrise — non-negotiable
+- **Walk:** 0 min — lookout at the car park
+- **Parking:** Large sealed car park at the end of Govetts Leap Road
+- **Crowds:** Only photographers at sunrise; busy by 10 am
+- **Verdict:** ✅ **Must-go — the trip's headline shot.**
+
+---
+
+**Drive Govetts Leap → Anvil Rock: ~15 min** — via Hat Hill Road (last stretch unsealed, 2WD-fine).
+
+---
+
+### [Anvil Rock & Wind Eroded Cave (Blackheath)](https://www.google.com/search?tbm=isch&q=Anvil+Rock+Blackheath+Blue+Mountains)
+
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Banks_viewed_from_Anvil_Rock.jpg?width=400" width="400" alt="Mount Banks viewed from Anvil Rock — Blackheath">\
+[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Anvil+Rock+Blackheath+Blue+Mountains)
+
+A short, easy track to one of the best Grose Valley views — a weathered sandstone outcrop shaped like a blacksmith's anvil, with Mount Banks opposite and open 360° sky. The same car park gives you the **Wind Eroded Cave** just 100–200m the other way. Gentle, quick, and genuinely quiet.
+
+- **Photo style:** Anvil rock silhouette, Grose Valley panorama, Mount Banks, eroded-cave textures
+- **Best time:** Late morning — soft side-light on the escarpments
+- **Walk:** ~1 km return · 15–20 min · Easy
+- **Access:** End of Anvil Rock Road, off Hat Hill Road, Blackheath
+- **Crowds:** Very low
+- **Verdict:** ✅ **Must-go** — the best-value short walk in Blackheath.
+
+---
+
+**Drive Anvil Rock → Evans Lookout (Grand Canyon): ~20 min** — back via Hat Hill Road.
+
+---
+
+### [Grand Canyon Loop (Blackheath)](https://www.google.com/search?tbm=isch&q=Grand+Canyon+track+Blackheath+Blue+Mountains) _(optional — the one bigger trek)_
+
+<img src="https://images.squarespace-cdn.com/content/v1/596b2969d2b85786e6892853/1607775991829-PDS07DM39L48VS75GU77/The+walk+through+the+canyon+floor?width=400" width="400" alt="Grand Canyon track — Blackheath">\
+[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Grand+Canyon+track+Blackheath+Blue+Mountains)
+
+The best walk in the Blue Mountains — a 6 km circuit descending into a narrow, fern-lined canyon with sandstone walls, small waterfalls, a creek crossing, and caves. **This is the trip's only "big" trek (2.5–3 hrs, Grade 4, some steep sections and stairs).** Do it only if your legs agree — otherwise the drive-up stops above cover the highlights with a fraction of the effort.
+
+- **Photo style:** Canyon walls closing in, ferns glowing in filtered light, cave interiors, the Evans Lookout clifftop view
+- **Best time:** Morning — start by 9 am for the best canyon light
+- **Walk:** 6 km loop · 2.5–3 hrs · Moderate
+- **Access:** Park at Evans Lookout; clockwise recommended (Evans Lookout → Neates Glen → return)
+- **Verdict:** ⏭️ **Optional** — swap for Pulpit Rock + Anvil Rock if you'd rather keep it light.
+
+---
+
+**Drive Evans → Popes Glen: ~8 min** — back toward Blackheath village, end of Govetts Leap Road.
+
+---
+
+### [Popes Glen / Bushrangers Cave & Walls Cave (Blackheath)](https://www.google.com/search?tbm=isch&q=Popes+Glen+Bushrangers+Cave+Blackheath) _(optional)_
+
+<img src="https://images.squarespace-cdn.com/content/v1/596b2969d2b85786e6892853/01f349e1-c7bc-4881-866d-96c5941ba609/Bushrangers+Cave-11.jpg?width=400" width="400" alt="Popes Glen — Blackheath">\
+[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Popes+Glen+Bushrangers+Cave+Blackheath)
+
+Two easy, quiet alternatives: **Popes Glen Track** is a gentle fern-filled gully just south of Blackheath village; **Bushrangers Cave & Walls Cave** are short walks off the Grand Canyon track, where Walls Cave's ceiling holds ancient wave-pattern Aboriginal rock art (best at midday for interior light).
+
+- **Photo style:** Fern gullies, soft woodland light, cave interiors / rock art
+- **Best time:** Midday
+- **Walk:** 1–2 km each · 30–45 min · Easy
+- **Access:** Popes Glen: end of Govetts Leap Road. Bushrangers / Walls Cave: Neates Glen car park
+- **Crowds:** Very low
+- **Verdict:** ⏭️ **Optional** — the lightest way to fill the morning.
+
+---
+
+**Drive Popes Glen → Hanging Rock / Mount Blackheath: ~10 min**
+
+---
+
+### [Hanging Rock & Mount Blackheath Lookout](https://www.google.com/search?tbm=isch&q=Hanging+Rock+Blackheath) _(optional)_
+
+<img src="https://img.aussiebushwalking.com/img/nsw/baltzer-lookout-hanging-rock-/16599.jpg?width=400" width="400" alt="Megalong Valley from Mount Blackheath Lookout">\
+[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Hanging+Rock+Blackheath)
+
+Two near-zero-effort fillers on the western side of Blackheath: **Hanging Rock** is a short cliff-top walk with big Grose Valley views; **Mount Blackheath Lookout** is a drive-up platform over the Kanimbla Valley with a hang-glider launch ramp.
+
+- **Best time:** Late morning / early afternoon
+- **Walk:** Hanging Rock ~short cliff walk · Mount Blackheath 0 min
+- **Verdict:** ⏭️ **Optional** — only if ahead of schedule.
+
+---
+
+**Drive Mount Blackheath → Blackheath village: ~15 min**
+
+> **Lunch:** Blackheath village — plenty of cafés.
+
+### Optional — Leura / Katoomba on the way home
+
+You've already done Katoomba and Leura, so treat the drive home as optional revisits: swing through **Leura** (cafés, boutiques, a favourite lookout) or **Katoomba** only if something calls to you. Otherwise head straight home.
+
+### Return drive — Blackheath → Strathfield
+
+Leave Blackheath **17:00** (Govetts Leap Road → Great Western Highway → M7). Arrive Strathfield ~19:00.
+
+---
+
+## Accommodation — Confirmed Booking
+
+**High Mountains Motor Inn** — 193 Great Western Highway, Blackheath NSW 2785 · 📞 +61 2 4787 8216
+
+|               | Details                                    |
+| ------------- | ------------------------------------------ |
+| **Check-in**  | Fri 4 Sep 2026, 2:00–8:00 pm               |
+| **Check-out** | Sat 5 Sep 2026, until 10:00 am             |
+| **Nights**    | 1 · **Queen Room**                         |
+| **Guests**    | 2 adults                                   |
+| **Location**  | 193 Great Western Highway, Blackheath 2785 |
+
+Right in Blackheath — a **~5 min drive to Govetts Leap** (Day 2 sunrise), ~10 min to Evans Lookout / Pulpit Rock, and ~10 min to Hargraves Lookout (Day 1 sunset). Blackheath village cafés and restaurants are a short walk along the highway.
+
+> **Tips:** It's a roadside motel on the Great Western Highway — ask for a quiet room (away from the road) at check-in. The highway is sealed all the way, so arriving during the 2:00–8:00 pm check-in window after the Hargraves sunset is easy. Leave your camera gear in the car overnight if it's cold — or bring it inside to keep condensation at bay before the 5:35 am sunrise shoot.
 
 ---
 
 ## Master Stop List — All Places with Priority Ratings
 
-_Use this table to decide on the go. Must-visit stops are the photography priorities; the rest can be trimmed if behind schedule. Focus is on natural, quiet, light-trek locations — no tourist traps included._
+_Use this table to decide on the go. Must-go stops are the photography priorities; the rest can be trimmed if you're running behind schedule. Focus is on **drive-up lookouts and short, easy walks** — minimal trekking by design._
 
-| #   | Place                                                                                                                 | Area                     | Day    | Best light              | Walk                  | Priority      | Why                                                                                            |
-| --- | --------------------------------------------------------------------------------------------------------------------- | ------------------------ | ------ | ----------------------- | --------------------- | ------------- | ---------------------------------------------------------------------------------------------- |
-| 1   | [Valley of the Waters / National Pass](https://www.google.com/search?tbm=isch&q=Valley+of+the+Waters+Wentworth+Falls) | Wentworth Falls          | 1      | Morning (before 8am)    | 4.5 km · 2–3 hrs      | ✅ Must-go    | **Best waterfall trail in the mountains.** 5–8 falls, peak flow after winter rain. Start early |
-| 2   | [Lincoln's Rock](https://www.google.com/search?tbm=isch&q=Lincolns+Rock+Blue+Mountains)                               | Wentworth Falls          | 1      | Sunset / golden hour    | 2 min                 | ✅ Must-go    | **Easiest epic shot.** Infinity-pool reflection over the Jamison Valley. Zero effort           |
-| 3   | [Leura Cascades → Pool of Siloam](https://www.google.com/search?tbm=isch&q=Leura+Cascades+Blue+Mountains)             | Leura                    | 1      | Midday                  | 2 km · 45 min         | ⚡ Go if time | Quiet fern-filled rainforest walk — intimate waterfall shots, almost no one here               |
-| 4   | [Sublime Point](https://www.google.com/search?tbm=isch&q=Sublime+Point+Leura)                                         | Leura                    | 1      | Sunrise / misty morning | 5 min                 | ✅ Must-go    | Mount Solitary emerging from valley fog. Best mist shot in the mountains                       |
-| 5   | [Govetts Leap](https://www.google.com/search?tbm=isch&q=Govetts+Leap+Blackheath)                                      | Blackheath               | 2      | Sunrise                 | 0 min                 | ✅ Must-go    | **Best sunrise in the Blue Mountains.** Grose Valley + Bridal Veil Falls. Drive-up             |
-| 6   | [Grand Canyon Loop](https://www.google.com/search?tbm=isch&q=Grand+Canyon+track+Blackheath)                           | Blackheath               | 2      | Morning                 | 6 km · 2.5–3 hrs      | ✅ Must-go    | **Best walk.** Sandstone canyon, caves, ferns, creek. Grade 4 = no crowds                      |
-| 7   | [Pulpit Rock](https://www.google.com/search?tbm=isch&q=Pulpit+Rock+Blackheath)                                        | Blackheath               | 2      | Late morning            | 1–4.5 km              | ⚡ Go if time | Isolated pinnacle with 280° Grose Valley views. Short walk or full Cliff Top Track             |
-| 8   | [Mount Tomah Botanic Garden](https://www.google.com/search?tbm=isch&q=Mount+Tomah+Botanic+Garden)                     | Mount Tomah (Bells Line) | 2      | Afternoon               | Paved paths · 1–2 hrs | ✅ Must-go    | **Scenic return route.** Spring blooms, cloud-forest, free entry. On the way home              |
-| 9   | [Olympic Rock](https://www.google.com/search?tbm=isch&q=Olympic+Rock+Leura)                                           | Leura                    | 1      | Midday                  | 5 min                 | ⚡ Go if time | Dead-quiet alternative view of Three Sisters — nobody there even on Saturdays                  |
-| 10  | [Minnehaha Falls](https://www.google.com/search?tbm=isch&q=Minnehaha+Falls+Katoomba)                                  | Katoomba                 | 1      | Golden hour             | 800m · 10 min         | ⚡ Go if time | Hidden waterfall a 10-min walk from Katoomba town. Gorgeous after rain                         |
-| 11  | [Narrow Neck](https://www.google.com/search?tbm=isch&q=Narrow+Neck+Katoomba)                                          | Katoomba                 | 1 or 2 | Sunrise                 | Drive + walk          | ⏭️ Can skip   | Good sunrise alternative if Blackheath is too far, but Govetts Leap is better                  |
-| 12  | [Hargraves Lookout](https://www.google.com/search?tbm=isch&q=Hargraves+Lookout+Blackheath)                            | Blackheath               | 2      | Golden hour             | 0 min                 | ⏭️ Can skip   | Megalong Valley farmland at sunset — pretty but not essential after Govetts Leap               |
-| 13  | [Echo Point / Three Sisters](https://www.google.com/search?tbm=isch&q=Three+Sisters+Echo+Point+Blue+Mountains)        | Katoomba                 | 1 or 2 | Night (empty after 9pm) | 0 min                 | ⏭️ Can skip   | Tourist central during the day — but lit up at night with nobody there. Low-effort bonus only  |
+| #   | Place                                                                                                   | Day   | Best light               | Priority    | Why                                                                              |
+| --- | ------------------------------------------------------------------------------------------------------- | ----- | ------------------------ | ----------- | -------------------------------------------------------------------------------- |
+| 1   | [Govetts Leap](https://www.google.com/search?tbm=isch&q=Govetts+Leap+Blackheath)                        | 1 & 2 | Sunrise (Day 2)          | ✅ Must-go  | **The headline sunrise** — Grose Valley + Bridal Veil Falls. Drive-up, 0 walking |
+| 2   | [Hargraves Lookout](https://www.google.com/search?tbm=isch&q=Hargraves+Lookout+Blackheath)              | 1     | Sunset / golden hour     | ✅ Must-go  | **The sunset shoot** — west-facing Megalong Valley. Drive-up, rarely crowded     |
+| 3   | [Pulpit Rock Lookout](https://www.google.com/search?tbm=isch&q=Pulpit+Rock+Blackheath)                  | 1     | Early–mid afternoon      | ✅ Must-go  | 280° Grose Valley pinnacle. The one light trek (1 km, ~20 min)                   |
+| 4   | [Evans Lookout](https://www.google.com/search?tbm=isch&q=Evans+Lookout+Blackheath)                      | 1     | Early afternoon          | ✅ Must-go  | Drive-up Grose Valley view; same car park as Pulpit Rock                         |
+| 5   | [Lincoln's Rock](https://www.google.com/search?tbm=isch&q=Lincolns+Rock+Wentworth+Falls)                | 1     | Morning (en route)       | ✅ Must-go  | Easiest epic shot — rock-pool reflection over the Jamison Valley. 2-min walk     |
+| 6   | [Anvil Rock & Wind Eroded Cave](https://www.google.com/search?tbm=isch&q=Anvil+Rock+Blackheath)         | 2     | Late morning             | ✅ Must-go  | Grose Valley panorama + eroded cave. ~1 km easy walk                             |
+| 7   | [Sublime Point (Leura)](https://www.google.com/search?tbm=isch&q=Sublime+Point+Leura)                   | 1     | Misty morning            | ⏭️ Optional | Already visited — only detour if the mist is rolling                             |
+| 8   | [Minnehaha Falls (Katoomba)](https://www.google.com/search?tbm=isch&q=Minnehaha+Falls+Katoomba)         | 1     | Mid-morning              | ⏭️ Optional | The one easy waterfall (10-min walk) — drop it if behind                         |
+| 9   | [Grand Canyon Loop](https://www.google.com/search?tbm=isch&q=Grand+Canyon+track+Blackheath)             | 2     | Morning                  | ⏭️ Optional | The one big trek (6 km, 2.5–3 hrs) — only if legs agree                          |
+| 10  | [Popes Glen / Bushrangers & Walls Cave](https://www.google.com/search?tbm=isch&q=Popes+Glen+Blackheath) | 2     | Midday                   | ⏭️ Optional | Easy fern gully + ancient cave rock art                                          |
+| 11  | [Hanging Rock / Mount Blackheath](https://www.google.com/search?tbm=isch&q=Hanging+Rock+Blackheath)     | 2     | Late morning / afternoon | ⏭️ Optional | Drive-up fillers if ahead of schedule                                            |
+| 12  | Leura / Katoomba (return)                                                                               | 2     | Afternoon                | ⏭️ Optional | Optional revisit on the drive home                                               |
 
 ### Priority summary
 
-|               | Count | What                                                                                         |
-| ------------- | ----- | -------------------------------------------------------------------------------------------- |
-| ✅ Must-go    | **6** | Valley of the Waters, Lincoln's Rock, Sublime Point, Govetts Leap, Grand Canyon, Mount Tomah |
-| ⚡ Go if time | **4** | Leura Cascades, Pulpit Rock, Olympic Rock, Minnehaha Falls                                   |
-| ⏭️ Can skip   | **3** | Narrow Neck, Hargraves Lookout, Echo Point / Three Sisters (daytime)                         |
+|             | Count | What                                                                                                                       |
+| ----------- | ----- | -------------------------------------------------------------------------------------------------------------------------- |
+| ✅ Must-go  | **6** | Govetts Leap, Hargraves, Pulpit Rock, Evans Lookout, Lincoln's Rock, Anvil Rock                                            |
+| ⏭️ Optional | **6** | Sublime Point, Minnehaha Falls, Grand Canyon, Popes Glen/Bushrangers, Hanging Rock/Mount Blackheath, Leura/Katoomba return |
 
-> **Key light check:** Govetts Leap sunrise is non-negotiable — the valley faces east and the first light on the cliffs is the money shot. Sublime Point for mist requires cold, clear nights followed by still mornings. Valley of the Waters is best 2–3 days after heavy rain when the flow is strong but the track has dried out.
+> **Key light check:** **Govetts Leap sunrise** is the non-negotiable headline — east-facing, first light on the far cliffs is the money shot. **Hargraves sunset** is west-facing over Megalong Valley — arrive ~45 min before sundown. **Pulpit Rock** is best early–mid afternoon for 280° side-light. **Lincoln's Rock** works in morning en-route light. **Sublime Point** mist needs cold, clear nights followed by still mornings.
+
+---
+
+## Practical Notes
+
+- **Trekking level:** Deliberately light. Only two real walks on the whole trip — **Pulpit Rock** (1 km, ~20 min) and the optional **Grand Canyon Loop** (6 km). Everything else is drive-up or a ≤5-min stroll.
+- **Waterfall treks (skipped on purpose):** Valley of the Waters / National Pass is the classic waterfall trail but is 4.5 km with long stair climbs — the opposite of a light day, so it's not on the plan. Minnehaha Falls (800 m) is the easy substitute if you want one waterfall shot.
+- **Weather:** Early September is spring — crisp and clear at altitude (min ~5–8°C, max ~16–18°C). Possible late frosts and fog; misty mornings follow cold, clear nights. Check [park alerts](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/blue-mountains-national-park/local-alerts) before departing.
+- **Driving:** Great Western Highway is sealed all the way. Short unsealed sections at Hargraves / Mount Blackheath (Shipley Rd) and Anvil Rock (Hat Hill Rd) — all 2WD-fine in dry weather.
+- **What to bring:** Tripod for sunrise/sunset, warm layers + gloves for the pre-dawn shoot, head torch, polariser + ND filter, rain jacket for the camera (waterfall spray), water, snacks.
+- **Fuel:** Plenty of options in Katoomba and Blackheath.
+- **Phone signal:** Good in towns; patchy at the lookouts. Download offline maps before leaving.
 
 ---
 
 ## References & Further Reading
 
-_Blogs from recent years (roughly 2022–2026) by photographers and nature lovers who avoid the crowds. Priority is given to landscape photographers and quiet-walks specialists._
-
-### 1. Gary P Hayes — Landscape Photographer (Blue Mountains local)
-
-- **Blog:** [A Landscape Photographer's Guide to Australia's Blue Mountains](https://garyphayes.photography/a-landscape-photographers-guide-to-visiting-the-blue-mountains-australia/) + [Gary's Photo Hotspots](https://garyphayes.photography/garys-photo-guide/)
-- **Why relevant:** Gary is a full-time landscape photographer who _lives_ in Mount Victoria. His guide is written specifically for visiting photographers. Has a free 9MB PDF version of the guide — worth downloading.
-- **Key takeaways:**
-  - Breaks the upper mountains into 7 "photographic zones" and advises basing yourself near the light direction you want (west/east-facing lookouts are best for golden hour).
-  - Best ~1–3 hr photographic trails: **National Pass loop** (Wentworth Falls, 5–8 waterfalls), **Leura Cascades loop**, **Furber Steps** (Katoomba), **Grand Canyon** (Blackheath), **Rigby Hill / Walls Lookout** (Bells Line, quiet).
-  - Best sunrise/sunset spots: Govett's Leap sunrise (Blackheath), Narrow Neck sunrise (Katoomba), Hanging Rock (Blackheath), Hornes Point sunset (Mount Victoria), Mount Banks sunset.
-  - Iconic shots: Sylvia Falls, Mount Solitary from Olympic Rock / Sublime Point, Three Sisters at sunrise from Eaglehawk Lookout.
-  - Winter (Jun–Aug) = big rains and his best waterfall shots; dramatic skies at sunset, less at sunrise. Snow is rare but possible.
-  - Drive from Sydney CBD ~90 min; car essential for photographers.
-
-### 2. Walk My World — Travel Couple (hiking + lookouts)
-
-- **Blog:** [28 Blue Mountains Lookouts including hidden gems](https://www.walkmyworld.com/posts/most-beautiful-lookouts-in-the-blue-mountains) (Nov 2022)
-- **Why relevant:** A couple who hike constantly and actively seek out quiet, under-the-radar lookouts — very close to our style.
-- **Key takeaways — quiet lookouts (rarely busy):**
-  - **Fortress Rock, Leura** — rarely visited, view into Grose Valley, easy ~2.8km walk.
-  - **Lockleys Pylon, Leura** — very quiet even midday; ~7km return; access road rough (4WD advised).
-  - **Du Faur Head, Leura** — "hardly anyone knows about it"; effort to reach, worth it.
-  - **Butterbox Point, Leura** — unknown spot, dramatic, ~3km return; end of Mount Hay Road (unsealed).
-  - **Castle Head, Katoomba** — quiet, peaceful, views of Ruined Castle & Mount Solitary.
-  - **Olympian Rock, Leura** — "not another soul in sight" on a Saturday midday.
-  - **Rigby Hill & Walls Lookout, Bilpin/Mount Wilson** — rarely visited, unrailed, wild, great sunset.
-  - **Kanangra Walls / Plateau** — solitude and phenomenal views (distant, needs ~2hr drive on rough road).
-- **Key takeaways — accessible & iconic:**
-  - **Lincoln's Rock, Wentworth Falls** — their favourite; 2-min walk; huge space even when busy; best at sunset.
-  - **Echo Point, Katoomba** — go at sunrise (or at night — lit up, no crowds).
-  - **Govetts Leap, Blackheath** — sunrise, only the odd photographer; busy later in day.
-  - **Hargraves Lookout, Blackheath** — golden hour over Megalong Valley.
-- **Accommodation notes:** Lilianfels (luxury, metres from Three Sisters, fine dining Darley's), Katoomba YHA (budget, private rooms). Full guide: [where to stay in the Blue Mountains](https://www.walkmyworld.com/posts/blue-mountains-accommodation-hotels).
-
-### 3. NSW National Parks & Wildlife Service (official, updated Apr 2026)
-
-- **Blog:** [Blue Mountains spots that give the must-sees a run for their money](https://www.nationalparks.nsw.gov.au/get-inspired/stories/blue-mountains-spots-that-give-the-must-sees-a-run-for-their-money)
-- **Why relevant:** Official source for quieter alternatives to the icons; park alerts & current conditions.
-- **Key takeaways:**
-  - **Sublime Point, Leura** — morning to catch Mount Solitary emerging from mist.
-  - **Mount Hay Road, Leura** — epic vistas, "probably have it all to yourself", drive or mountain bike.
-  - **National Pass + Overcliff–Undercliff Track, Wentworth Falls** — cliff-edge views, swimming holes; finish with coffee at Conservation Hut.
-  - **Pulpit Rock lookout + Pulpit walking track from Govetts Leap, Blackheath** — isolated pinnacle, secret picnic, 280° views.
-  - **Portal lookout & Blue Pool, Glenbrook** — swimming below epic green backdrop.
-  - **Weather (early Aug):** cold — min ~2°C, max ~13–15°C. Always check [park alerts](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/blue-mountains-national-park/local-alerts).
-
-### 4. My Katoomba — Local Cottage Hosts (Katoomba locals)
-
-- **Blog:** [10 Hidden Walks in the Blue Mountains Most Tourists Never Find](https://www.mykatoomba.com/blog/hidden-walks-blue-mountains) (Feb 2026)
-- **Why relevant:** Written by people who live and host in Katoomba; exactly the "quiet trails locals keep" angle.
-- **Key takeaways:**
-  - **Valley of the Waters Circuit, Wentworth Falls** — 4.5km loop, 2–3hrs, moderate. Start before 8am on weekends to have it to yourself. Empress Falls sprays — take a rain jacket.
-  - **Bushrangers Cave & Walls Cave, Blackheath** — off Grand Canyon track; Walls Cave ceiling has ancient wave patterns; best at midday.
-  - **Leura Cascades → Pool of Siloam** — 2km return, still green pool among cliffs; best after rain.
-  - **Rocket Point** — spectacular panoramic lookout, flat easy 1km return, sunset is superb (western aspect).
-  - **Minnehaha Falls, Katoomba** — 800m return, 10-min walk from town centre, gorgeous after rain; combine with dinner on Katoomba Street.
-  - **Fairy Bower, Katoomba** — tiny grotto with seasonal waterfall, old-world charm, 500m detour off Prince Henry Cliff Walk.
-  - **Den Fenella, Leura** — hidden cleft with seasonal waterfall into an amphitheatre; ~1.5km return; likely all to yourself.
-  - **Popes Glen Track, Blackheath** — quiet fern-filled gully, cooler in summer.
-  - **Mount Solitary via Ruined Castle** — 21km, 8–10hrs, hard — only if we want a big day.
-  - General advice: check NSW National Parks conditions, carry water/sun protection/first aid.
-
-### 5. Other recent blogs worth a skim (found in search)
-
-- **Logds.com** — [Blue Mountains No-Crowds Itinerary](https://logds.com/blue-mountains-crowds-itinerary/) (Nov 2025) and [Instagram Spots without the lines](https://logds.com/blue-mountains-instagram-spots-without-lines/) (Nov 2025) — crowd-avoiding itineraries and photo spots with timing tips.
-- **Australia for Beginners** — [8 Self-Guided Walks, easy strolls to cliff edges](https://australiaforbeginners.com/blue-mountains-without-a-tour-bus-8-self-guided-walks-from-easy-strolls-to-cliff-edges-train-from-sydney-central-in-2-hours/) (Jan 2026) — practical walk guides + "best time to avoid crowds".
-- **Girt By Sea Photography** — [Blue Mountains Escapades](https://girtbyseaphotography.com/blue-mountains-escapades/) — personal photographer blog, winter trails.
-- **Momentslog** — [Secret Scenic Spots & Trails](https://www.momentslog.com/travel/secret-scenic-spots-and-trails-in-australias-blue-mountains) (2024) and [Underrated Hiking Trails](https://www.momentslog.com/travel/exploring-the-best-underrated-hiking-trails-in-australias-blue-mountains) (2025).
-- **Australian Photography magazine** — [Photographing the Blue Mountains (Part One)](https://www.australianphotography.com/photo-tips/photographing-the-blue-mountains-part-one) — professional photo tips.
-- **George Wheelhouse** — [Landscape Photography in the Blue Mountains](https://www.georgewheelhouse.com/post/landscape-photography-blue-mountains).
-- **Jay Evans (Jaydid Photo)** — [Blue Mountains photographer & guide](https://www.jaydidphoto.com) — landscape/nightscape workshops if we ever want a guided shoot.
-
----
+_Resources used to research this trip — plus blogs and sites worth checking for current conditions and inspiration._
 
 ### Official / Practical
 
-| Resource                    | Link                                                                                                                                                                                                              | What it's for                                             |
-| --------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
-| NSW National Parks alerts   | [nationalparks.nsw.gov.au](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/blue-mountains-national-park/local-alerts)                                                                                     | Track closures, fire warnings, trail conditions           |
-| Katoomba weather (BOM)      | [bom.gov.au/nsw/katoomba](http://www.bom.gov.au/nsw/forecasts/katoomba.shtml)                                                                                                                                     | Check temperature, rain, mist conditions before departing |
-| Blue Mountains Visitor Info | [visitbluemountains.com.au](https://www.visitbluemountains.com.au/)                                                                                                                                               | Official tourism site — trail maps, current events        |
-| My Katoomba (locals)        | [mykatoomba.com](https://www.mykatoomba.com/)                                                                                                                                                                     | Blog by Katoomba cottage hosts — hidden walks, local tips |
-| Google Maps (Day 1)         | [🗺️ Day 1 Route](https://www.google.com/maps/dir/Strathfield+NSW/Valley+of+the+Waters+Wentworth+Falls+NSW/Lincoln's+Rock+Wentworth+Falls+NSW/Leura+Cascades+NSW/Sublime+Point+Leura+NSW/Katoomba+NSW)             | Turn-by-turn navigation                                   |
-| Google Maps (Day 2)         | [🗺️ Day 2 Route](https://www.google.com/maps/dir/Katoomba+NSW/Govetts+Leap+Lookout+Blackheath+NSW/Evans+Lookout+Blackheath+NSW/Pulpit+Rock+Lookout+Blackheath+NSW/Mount+Tomah+Botanic+Garden+NSW/Strathfield+NSW) | Turn-by-turn navigation                                   |
+| Resource                    | Link                                                                                                                                                                                                                                                                                                                 | What it's for                                       |
+| --------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------- |
+| NSW National Parks alerts   | [nationalparks.nsw.gov.au](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/blue-mountains-national-park/local-alerts)                                                                                                                                                                                        | Track closures, fire warnings, trail conditions     |
+| Katoomba weather (BOM)      | [bom.gov.au/nsw/katoomba](http://www.bom.gov.au/nsw/forecasts/katoomba.shtml)                                                                                                                                                                                                                                        | Temperature, rain, mist conditions before departing |
+| Blue Mountains Visitor Info | [visitbluemountains.com.au](https://www.visitbluemountains.com.au/)                                                                                                                                                                                                                                                  | Official tourism site — trail maps, current events  |
+| Sunrise/sunset — Katoomba   | [timeanddate.com](https://www.timeanddate.com/sun/australia/katoomba?month=9&year=2026)                                                                                                                                                                                                                              | Golden-hour windows for Fri 4 / Sat 5 Sep           |
+| Google Maps (Day 1 route)   | [🗺️ Day 1 — Google Map](https://www.google.com/maps/dir/Strathfield+NSW/Lincoln's+Rock+Wentworth+Falls+NSW/Sublime+Point+Leura+NSW/Minnehaha+Falls+Katoomba+NSW/Evans+Lookout+Blackheath+NSW/Pulpit+Rock+Lookout+Blackheath+NSW/Govetts+Leap+Lookout+Blackheath+NSW/Hargraves+Lookout+Blackheath+NSW/Blackheath+NSW) | Turn-by-turn navigation with all waypoints          |
+| Google Maps (Day 2 route)   | [🗺️ Day 2 — Google Map](https://www.google.com/maps/dir/Blackheath+NSW/Govetts+Leap+Lookout+Blackheath+NSW/Anvil+Rock+Blackheath+NSW/Strathfield+NSW)                                                                                                                                                                | Turn-by-turn navigation with all waypoints          |
+
+### Photography Blogs & Guides
+
+| Blog                                | Link                                                                                                                                                     | Why useful                                                                       |
+| ----------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| Gary P Hayes (Blue Mountains local) | [garyphayes.photography](https://garyphayes.photography/a-landscape-photographers-guide-to-visiting-the-blue-mountains-australia/)                       | 7 photo zones; sunrise/sunset spots incl. Govetts Leap, Anvil Rock, Hanging Rock |
+| Walk My World (travel couple)       | [walkmyworld.com](https://www.walkmyworld.com/posts/most-beautiful-lookouts-in-the-blue-mountains)                                                       | 28 lookouts incl. Lincoln's Rock, Govetts Leap, Hargraves                        |
+| NSW National Parks (official)       | [nationalparks.nsw.gov.au](https://www.nationalparks.nsw.gov.au/get-inspired/stories/blue-mountains-spots-that-give-the-must-sees-a-run-for-their-money) | Quieter alternatives to the icons (Pulpit Rock, Sublime Point)                   |
+| My Katoomba (locals)                | [mykatoomba.com](https://www.mykatoomba.com/blog/hidden-walks-blue-mountains)                                                                            | Hidden walks incl. Popes Glen, Bushrangers/Walls Cave, Minnehaha Falls           |
+| Hiking the World                    | [hikingtheworld.blog](https://hikingtheworld.blog/lookouts/anvil-rock-blackheath)                                                                        | Anvil Rock + Wind Eroded Cave details                                            |
+| Blue Mountains Escapes              | [bluemountainsescapes.com.au](https://bluemountainsescapes.com.au/top-5-blue-mountains-lookouts-for-sunset-lovers)                                       | Top 5 sunset lookouts — Hargraves, Lincoln's Rock, Govetts Leap timing           |
+| Australian Photography magazine     | [australianphotography.com](https://www.australianphotography.com/photo-tips/photographing-the-blue-mountains-part-one)                                  | Professional landscape photo tips                                                |
+| Jay Evans (Jaydid Photo)            | [jaydidphoto.com](https://www.jaydidphoto.com)                                                                                                           | Local landscape & nightscape photographer — workshops/guides                     |
 
 ### Image Sources
 
-All embedded photographs in this document are sourced from [Wikimedia Commons](https://commons.wikimedia.org/) under free licences. Click any location heading to open a **Google Images search** for that specific place — ideal for scouting compositions before you go.
+All embedded photographs are sourced from [Wikimedia Commons](https://commons.wikimedia.org/) under free licences, all displayed at **400px wide**. Click any location heading to open a **Google Images search** for that specific place — ideal for scouting compositions before you go.
 
-[https://www.youtube.com/watch?v=RAzxjHDWG2c](https://www.youtube.com/watch?v=RAzxjHDWG2c)
+---
+
+> **Final note:** A 2-day photography trip anchored around Blackheath's best light. **Day 1** — easy en-route stops (Lincoln's Rock), then Blackheath's afternoon lookouts (Evans + Pulpit Rock), a quick Govetts Leap scout, and the **Hargraves sunset** over Megalong Valley. **Day 2** — the **Govetts Leap sunrise** (the trip's headline shot), a light morning roam (Anvil Rock, optionally Grand Canyon or the fern gully walks), and home by ~7 pm. Minimal trekking by design; check the weather, charge everything, and enjoy the mountains at golden hour.
