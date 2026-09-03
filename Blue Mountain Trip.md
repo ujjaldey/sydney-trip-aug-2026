@@ -2,7 +2,7 @@
 
 > **Travellers:** Ujjal & Wife (both photographers)
 > **Trip window:** Fri 4 – Sat 5 Sep 2026 (early spring)
-> **Route:** Strathfield → Katoomba area (scenic stops) → Blackheath (overnight) → Strathfield
+> **Route:** 26A Parnell St (home) → Katoomba area (scenic stops) → Blackheath (overnight, High Mountains Motor Inn) → home
 > **Style:** Photography-first mountain road trip — **drive-up lookouts and short, easy walks**. Minimal trekking by design. Katoomba & Leura already visited (quick stops only); **Blackheath is the first-time focus**.
 > **Overnight:** Blackheath — Fri 4 Sep · **High Mountains Motor Inn** (confirmed booking)
 
@@ -14,14 +14,15 @@
 2. [Route Overview](#route-overview)
 3. [Day 1 — Friday](#day-1-friday)
    1. [Sun & Light Planning](#sun-light-planning)
-   2. [Lincoln's Rock (Wentworth Falls)](#lincolns-rock-wentworth-falls)
-   3. [Sublime Point (Leura) _(optional)_](#sublime-point-leura-optional)
-   4. [Minnehaha Falls (Katoomba) _(optional)_](#minnehaha-falls-katoomba-optional)
-   5. [Evans Lookout (Blackheath)](#evans-lookout-blackheath)
-   6. [Pulpit Rock Lookout (Blackheath)](#pulpit-rock-lookout-blackheath)
-   7. [Govetts Leap (Blackheath)](#govetts-leap-blackheath)
-   8. [Hargraves Lookout — Sunset (Blackheath)](#hargraves-lookout-sunset-blackheath)
-   9. [Evening — Blackheath](#evening-blackheath)
+   2. [2773 Cafe (Glenbrook) — Breakfast](#2773-cafe-glenbrook-breakfast)
+   3. [Lincoln's Rock (Wentworth Falls)](#lincolns-rock-wentworth-falls)
+   4. [Sublime Point (Leura) _(optional)_](#sublime-point-leura-optional)
+   5. [Minnehaha Falls (Katoomba) _(optional)_](#minnehaha-falls-katoomba-optional)
+   6. [Evans Lookout (Blackheath)](#evans-lookout-blackheath)
+   7. [Pulpit Rock Lookout (Blackheath)](#pulpit-rock-lookout-blackheath)
+   8. [Govetts Leap (Blackheath)](#govetts-leap-blackheath)
+   9. [Hargraves Lookout — Sunset (Blackheath)](#hargraves-lookout-sunset-blackheath)
+   10. [Evening — Blackheath](#evening-blackheath)
 4. [Day 2 — Saturday](#day-2-saturday)
    1. [Sun & Light Planning (Day 2)](#sun-light-planning-day-2)
    2. [Govetts Leap — Sunrise (Blackheath)](#govetts-leap-sunrise-blackheath)
@@ -45,23 +46,23 @@
 ## Route Overview
 
 ```
-Strathfield → Lincoln's Rock (Wentworth Falls) → Sublime Point (Leura, optional) → Minnehaha Falls (Katoomba, optional) → Katoomba (lunch) → Blackheath → Evans Lookout + Pulpit Rock → Govetts Leap → Hargraves Lookout (sunset) → overnight Blackheath
+26A Parnell St (home) → Glenbrook (breakfast, 2773 Cafe) → Lincoln's Rock (Wentworth Falls) → Sublime Point (Leura, optional) → Minnehaha Falls (Katoomba, optional) → Katoomba (lunch) → Blackheath → Evans Lookout + Pulpit Rock → Govetts Leap → Hargraves Lookout (sunset) → High Mountains Motor Inn (overnight)
 
-Day 1: ~155 km, ~2.5 hr driving + stops
+Day 1: ~165 km, ~2.75 hr driving + stops
 Day 2: ~115 km, ~2.5 hr driving + stops — depart 17:00 → home ~19:00
 ```
 
 The plan is built around **Blackheath's best light** — its drive-up lookouts mean almost no trekking. Day 1 uses the Katoomba-area stops only as quick en-route lookouts (you've seen them before), reaches Blackheath by early afternoon, and finishes with a proper **Blackheath sunset** at Hargraves Lookout. Day 2 is anchored on the **Govetts Leap sunrise** — the single best sunrise in the Blue Mountains — then a light morning roam before the drive home.
 
-> **Departure: ~7:30 am from Strathfield.** Daylight: sunrise ~6:05 am, sunset ~5:40 pm. Early-spring mornings at altitude are crisp (min ~5–8°C) — warm layers and gloves for the pre-dawn shoot.
+> **Departure: 8:00 am from 26A Parnell St (home)** (breakfast stop at **2773 Cafe, Glenbrook**). Daylight: sunrise ~6:05 am, sunset ~5:40 pm. Early-spring mornings at altitude are crisp (min ~5–8°C) — warm layers and gloves for the pre-dawn shoot.
 
 ---
 
-- **[🗺️ Day 1 Route — Google Map](https://www.google.com/maps/dir/Strathfield+NSW/Lincoln's+Rock+Wentworth+Falls+NSW/Sublime+Point+Leura+NSW/Minnehaha+Falls+Katoomba+NSW/Evans+Lookout+Blackheath+NSW/Pulpit+Rock+Lookout+Blackheath+NSW/Govetts+Leap+Lookout+Blackheath+NSW/Hargraves+Lookout+Blackheath+NSW/Blackheath+NSW)**  
-  Strathfield → Lincoln's Rock → Sublime Point (Leura) → Minnehaha Falls (Katoomba) → Evans Lookout → Pulpit Rock → Govetts Leap → **Hargraves Lookout (sunset)** → Blackheath. _Sublime Point and Minnehaha are optional — trim them if you're behind schedule._
+- **[🗺️ Day 1 Route — Google Map](https://www.google.com/maps/dir/26A+Parnell+Street+Strathfield+NSW/2773+Cafe+Glenbrook+NSW/Lincoln's+Rock+Wentworth+Falls+NSW/Sublime+Point+Leura+NSW/Minnehaha+Falls+Katoomba+NSW/Evans+Lookout+Blackheath+NSW/Pulpit+Rock+Lookout+Blackheath+NSW/Govetts+Leap+Lookout+Blackheath+NSW/Hargraves+Lookout+Blackheath+NSW/High+Mountains+Motor+Inn+Blackheath+NSW)**  
+  26A Parnell St (home) → **2773 Cafe (breakfast, Glenbrook)** → Lincoln's Rock → Sublime Point (Leura, optional) → Minnehaha Falls (Katoomba, optional) → Evans Lookout → Pulpit Rock → Govetts Leap → **Hargraves Lookout (sunset)** → **High Mountains Motor Inn (overnight)**. _Sublime Point and Minnehaha are optional — trim them if you're behind schedule._
 
-- **[🗺️ Day 2 Route — Google Map](https://www.google.com/maps/dir/Blackheath+NSW/Govetts+Leap+Lookout+Blackheath+NSW/Anvil+Rock+Blackheath+NSW/Strathfield+NSW)**  
-  Blackheath → **Govetts Leap (sunrise)** → Anvil Rock (roam) → Strathfield. Leave Blackheath by **17:00** (optional Leura / Katoomba detour on the way home).
+- **[🗺️ Day 2 Route — Google Map](https://www.google.com/maps/dir/High+Mountains+Motor+Inn+Blackheath+NSW/Govetts+Leap+Lookout+Blackheath+NSW/Anvil+Rock+Blackheath+NSW/Evans+Lookout+Blackheath+NSW/Popes+Glen+Blackheath+NSW/Hanging+Rock+Blackheath+NSW/Mount+Blackheath+Lookout+Blackheath+NSW/Leura+NSW/26A+Parnell+Street+Strathfield+NSW)**  
+  High Mountains Motor Inn → **Govetts Leap (sunrise)** → Anvil Rock → Evans Lookout / Grand Canyon (optional) → Popes Glen (optional) → Hanging Rock / Mount Blackheath (optional) → Leura (optional) → **26A Parnell St (home)**. Leave Blackheath by **17:00**.
 
 Open either link on your phone, tap "Send to phone" or share it with Google Maps to get turn-by-turn navigation with all waypoints.
 
@@ -69,7 +70,7 @@ Open either link on your phone, tap "Send to phone" or share it with Google Maps
 
 ## Day 1 — Friday
 
-> **Depart:** ~7:30 am Strathfield → Wentworth Falls (Lincoln's Rock) → Leura → Katoomba (lunch) → Blackheath (afternoon lookouts) → Hargraves sunset → overnight Blackheath
+> **Depart:** 8:00 am 26A Parnell St (home) → Glenbrook (breakfast, 2773 Cafe) → Wentworth Falls (Lincoln's Rock) → Leura → Katoomba (lunch) → Blackheath (check in at High Mountains Motor Inn + lookouts) → Hargraves sunset → overnight Blackheath
 
 ### Sun & Light Planning
 
@@ -83,28 +84,47 @@ Open either link on your phone, tap "Send to phone" or share it with Google Maps
 
 **How this shapes the day (read this before anything else):**
 
-1. Leave ~7:30 am → reach **Lincoln's Rock** ~9:15 am in morning side-light. It's a 2-min walk — the day's easiest epic shot.
-2. You've already shot Katoomba & Leura — keep any stops there **quick** (Sublime Point only if the morning is misty; Minnehaha Falls if you want one easy waterfall).
-3. Arrive **Blackheath by ~1:30–2 pm**. The afternoon lookouts (Evans Lookout + Pulpit Rock) share one car park — ~1 hr total, minimal walking.
+1. Leave **8:00 am**, breakfast at **2773 Cafe, Glenbrook** (~8:50–9:40 am), then reach **Lincoln's Rock ~10:15–10:45 am**. It's a 2-min walk — mid-morning bright, even light is great for the epic panorama and the rock-pool reflection. Its golden-hour magic is at sunset, and that slot is reserved for Hargraves this trip — so 10:30 am is still well worth the stop.
+2. You've already shot Katoomba & Leura — keep any stops there **quick** (Sublime Point only if the morning is misty — by mid-morning the mist is usually gone, so treat it as a skip; Minnehaha Falls if you want one easy waterfall).
+3. Arrive **Blackheath by ~1:50 pm** — check in at **High Mountains Motor Inn** (check-in window 2:00–8:00 pm), then the afternoon lookouts (Evans Lookout + Pulpit Rock) share one car park — ~1 hr total, minimal walking.
 4. **Govetts Leap** — quick drive-up visit (~30 min) for the classic Grose Valley view + scouting tomorrow's sunrise spot. Note: late afternoon isn't its best light (valley faces east), so this is a look, not a shoot.
 5. **Hargraves Lookout sunset** — west-facing over Megalong Valley. Arrive ~4:50 pm; sunset ~5:40 pm.
 
 **Day 1 flow:**
 
 ```
-7:30 am        Depart Strathfield
-9:15–9:45 am   Lincoln's Rock (Wentworth Falls) — 2-min walk
-10:15–10:35 am Sublime Point (Leura) — OPTIONAL, only if misty
-10:45–11:15 am Minnehaha Falls (Katoomba) — OPTIONAL, 10-min walk
-11:30 am–12:30 pm Lunch — Katoomba or Leura
-1:00–1:45 pm   Arrive Blackheath → Evans Lookout (drive-up)
-1:45–2:45 pm   Pulpit Rock Lookout (1 km return)
-3:00–3:40 pm   Govetts Leap (drive-up, quick look + scout)
+8:00 am        Depart Strathfield
+8:50–9:40 am   Breakfast — 2773 Cafe, Glenbrook
+10:15–10:45 am Lincoln's Rock (Wentworth Falls) — 2-min walk
+11:10–11:30 am Sublime Point (Leura) — OPTIONAL (mist usually gone; skip)
+11:40 am–12:10 pm Minnehaha Falls (Katoomba) — OPTIONAL, 10-min walk
+12:20–1:20 pm  Lunch — Katoomba or Leura
+1:50–2:00 pm   Arrive Blackheath — check in at High Mountains Motor Inn
+2:00–2:45 pm   Evans Lookout (drive-up)
+2:45–3:45 pm   Pulpit Rock Lookout (1 km return)
+3:55–4:35 pm   Govetts Leap (drive-up, quick look + scout)
 4:50–5:50 pm   Hargraves Lookout — sunset (5:40 pm)
 6:00 pm        Dinner — Blackheath village, early night
 ```
 
 _Trim order if behind schedule: Sublime Point first, then Minnehaha, then the Govetts Leap afternoon look. Never trim Pulpit Rock or the Hargraves sunset._
+
+---
+
+### [2773 Cafe (Glenbrook) — Breakfast](https://www.google.com/search?tbm=isch&q=2773+Cafe+Glenbrook)
+
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Glenbrook_gorge_nsw.jpg?width=400" width="400" alt="Glenbrook — eastern gateway to the Blue Mountains">\
+[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=2773+Cafe+Glenbrook)
+
+Glenbrook is the eastern gateway town of the Blue Mountains — your first stop off the Great Western Highway before the climb into the mountains proper. **2773 Cafe** (named after Glenbrook's postcode) is a casual locals' breakfast spot on the main street. Quick coffee and a feed here, then it's ~25 minutes to Lincoln's Rock.
+
+- **Best time:** ~8:50–9:40 am (right after you hit the highway)
+- **Access:** Glenbrook's main street (Great Western Highway), ~50 min from Strathfield
+- **Verdict:** ✅ **Breakfast stop** — fuel up, then on to the lookouts.
+
+---
+
+**Drive 2773 Cafe → Lincoln's Rock: ~25 min** — continue west on the Great Western Highway to Wentworth Falls.
 
 ---
 
@@ -116,7 +136,7 @@ _Trim order if behind schedule: Sublime Point first, then Minnehaha, then the Go
 A flat, open rock platform suspended over the Jamison Valley — the single easiest epic landscape shot in the Blue Mountains. Park at the end of Little Switzerland Drive, walk 2 minutes, stand on the edge (safely), and you're looking straight down the escarpment. A shallow rainwater depression gives the famous infinity-pool mirror of sky and cliffs. **Zero trekking.**
 
 - **Photo style:** Escarpment panorama, rock-pool reflection, wide Jamison Valley vista
-- **Best time:** Morning (en route) — soft side-light on the escarpment; its classic shot is at sunset, so come back only if the light demands it
+- **Best time:** Mid-morning (~10:15 am on this plan) — bright, even light is great for the panorama and rock-pool reflection; the golden-hour silhouette version is a sunset shot, which is reserved for Hargraves this trip
 - **Access:** 2-min walk from car park · flat, sealed path
 - **Parking:** Free, at the end of Little Switzerland Drive
 - **Crowds:** Light before 10am; busy at sunset
@@ -251,13 +271,22 @@ The Blackheath sunset. A drive-up lookout on the western edge of Shipley Plateau
 
 ### Evening — Blackheath
 
-Dinner in Blackheath village (main street on the Great Western Highway / Govetts Leap Road). Simple food, early night — the sunrise at Govetts Leap tomorrow is the headline act.
+Check in at **High Mountains Motor Inn** (193 Great Western Highway — check-in window **2:00–8:00 pm**; you'll be back from the Hargraves sunset ~5:50 pm). Then dinner in Blackheath village. The best **value + rating + open-until-9pm-Friday** pick is **Ates** — a ~2-min walk from the hotel.
+
+| Place                | Cuisine                        | Address                     | Fri hours                 | Rating  | Vibe                                  | What to order                                                                          |
+| -------------------- | ------------------------------ | --------------------------- | ------------------------- | ------- | ------------------------------------- | -------------------------------------------------------------------------------------- |
+| **Ates** ✅ best pick | Mediterranean / Turkish, wood-fired | 33 Govetts Leap Rd      | **5:30–9:00 pm**          | ~4.5★   | Intimate fireside room, wood oven      | Wood-roasted duck, grilled mango & white balsamic; share plates                         |
+| **BLAQ**             | Modern Australian (chef hat)   | 13–17 Brightlands Ave       | **5:00–9:00 pm**          | 4.4★    | Bistro + wine bar, upscale             | T-bone w/ compound butter, Sichuan eggplant, miso-roasted pumpkin                      |
+| **Gardners Inn**     | Historic pub, counter meals    | 255 Great Western Hwy       | Bistro **5:30–8:30 pm** (bar to midnight) | 3.9★ | Fire + counter meals, no booking needed | Beef & Guinness pot pie, schnitzel (~$14–36)                                           |
+| **Cinnabar Kitchen** | Modern bistro, share plates    | 246 Great Western Hwy       | **5:30–9:00 pm**          | 4.7★    | Seasonal, book-ahead                   | Sizzling prawns, chicken mains — **confirm it's still open**                           |
+
+> **Book ahead** — the good tables in Blackheath fill on Friday nights. **Ates** is the sweet spot: excellent food, open until 9 pm, ~2-min walk from the hotel. If it's booked, **BLAQ** is the upscale backup (pricier, ~$140–160pp with drinks) and **Gardners Inn** the easy no-booking pub fallback (kitchen closes 8:30 pm). Simple, early night — the sunrise at Govetts Leap tomorrow is the headline act. See [Accommodation — Confirmed Booking](#accommodation-confirmed-booking).
 
 ---
 
 ## Day 2 — Saturday
 
-> **Drive:** Blackheath → Govetts Leap (sunrise) → breakfast → morning roam → lunch → (optional Leura) → Strathfield. **Depart by 17:00** (~2 hrs home, arrive ~19:00).
+> **Drive:** High Mountains Motor Inn → Govetts Leap (sunrise) → breakfast → morning roam → lunch → (optional Leura) → **26A Parnell St (home)**. **Depart Blackheath by 17:00** (~2 hrs home, arrive ~19:00).
 
 ### Sun & Light Planning (Day 2)
 
@@ -399,7 +428,7 @@ You've already done Katoomba and Leura, so treat the drive home as optional revi
 
 ### Return drive — Blackheath → Strathfield
 
-Leave Blackheath **17:00** (Govetts Leap Road → Great Western Highway → M7). Arrive Strathfield ~19:00.
+Leave Blackheath **17:00** (Govetts Leap Road → Great Western Highway → M7). Arrive home (26A Parnell St, Strathfield) ~19:00.
 
 ---
 
@@ -431,7 +460,7 @@ _Use this table to decide on the go. Must-go stops are the photography prioritie
 | 2   | [Hargraves Lookout](https://www.google.com/search?tbm=isch&q=Hargraves+Lookout+Blackheath)              | 1     | Sunset / golden hour     | ✅ Must-go  | **The sunset shoot** — west-facing Megalong Valley. Drive-up, rarely crowded     |
 | 3   | [Pulpit Rock Lookout](https://www.google.com/search?tbm=isch&q=Pulpit+Rock+Blackheath)                  | 1     | Early–mid afternoon      | ✅ Must-go  | 280° Grose Valley pinnacle. The one light trek (1 km, ~20 min)                   |
 | 4   | [Evans Lookout](https://www.google.com/search?tbm=isch&q=Evans+Lookout+Blackheath)                      | 1     | Early afternoon          | ✅ Must-go  | Drive-up Grose Valley view; same car park as Pulpit Rock                         |
-| 5   | [Lincoln's Rock](https://www.google.com/search?tbm=isch&q=Lincolns+Rock+Wentworth+Falls)                | 1     | Morning (en route)       | ✅ Must-go  | Easiest epic shot — rock-pool reflection over the Jamison Valley. 2-min walk     |
+| 5   | [Lincoln's Rock](https://www.google.com/search?tbm=isch&q=Lincolns+Rock+Wentworth+Falls)                 | 1   | Mid-morning (~10:30 am)                                | ✅ Must-go            | Easiest epic shot — rock-pool reflection over the Jamison Valley. 2-min walk                                       |
 | 6   | [Anvil Rock & Wind Eroded Cave](https://www.google.com/search?tbm=isch&q=Anvil+Rock+Blackheath)         | 2     | Late morning             | ✅ Must-go  | Grose Valley panorama + eroded cave. ~1 km easy walk                             |
 | 7   | [Sublime Point (Leura)](https://www.google.com/search?tbm=isch&q=Sublime+Point+Leura)                   | 1     | Misty morning            | ⏭️ Optional | Already visited — only detour if the mist is rolling                             |
 | 8   | [Minnehaha Falls (Katoomba)](https://www.google.com/search?tbm=isch&q=Minnehaha+Falls+Katoomba)         | 1     | Mid-morning              | ⏭️ Optional | The one easy waterfall (10-min walk) — drop it if behind                         |
@@ -475,8 +504,8 @@ _Resources used to research this trip — plus blogs and sites worth checking fo
 | Katoomba weather (BOM)      | [bom.gov.au/nsw/katoomba](http://www.bom.gov.au/nsw/forecasts/katoomba.shtml)                                                                                                                                                                                                                                        | Temperature, rain, mist conditions before departing |
 | Blue Mountains Visitor Info | [visitbluemountains.com.au](https://www.visitbluemountains.com.au/)                                                                                                                                                                                                                                                  | Official tourism site — trail maps, current events  |
 | Sunrise/sunset — Katoomba   | [timeanddate.com](https://www.timeanddate.com/sun/australia/katoomba?month=9&year=2026)                                                                                                                                                                                                                              | Golden-hour windows for Fri 4 / Sat 5 Sep           |
-| Google Maps (Day 1 route)   | [🗺️ Day 1 — Google Map](https://www.google.com/maps/dir/Strathfield+NSW/Lincoln's+Rock+Wentworth+Falls+NSW/Sublime+Point+Leura+NSW/Minnehaha+Falls+Katoomba+NSW/Evans+Lookout+Blackheath+NSW/Pulpit+Rock+Lookout+Blackheath+NSW/Govetts+Leap+Lookout+Blackheath+NSW/Hargraves+Lookout+Blackheath+NSW/Blackheath+NSW) | Turn-by-turn navigation with all waypoints          |
-| Google Maps (Day 2 route)   | [🗺️ Day 2 — Google Map](https://www.google.com/maps/dir/Blackheath+NSW/Govetts+Leap+Lookout+Blackheath+NSW/Anvil+Rock+Blackheath+NSW/Strathfield+NSW)                                                                                                                                                                | Turn-by-turn navigation with all waypoints          |
+| Google Maps (Day 1 route)   | [🗺️ Day 1 — Google Map](https://www.google.com/maps/dir/26A+Parnell+Street+Strathfield+NSW/2773+Cafe+Glenbrook+NSW/Lincoln's+Rock+Wentworth+Falls+NSW/Sublime+Point+Leura+NSW/Minnehaha+Falls+Katoomba+NSW/Evans+Lookout+Blackheath+NSW/Pulpit+Rock+Lookout+Blackheath+NSW/Govetts+Leap+Lookout+Blackheath+NSW/Hargraves+Lookout+Blackheath+NSW/High+Mountains+Motor+Inn+Blackheath+NSW) | Turn-by-turn navigation with all waypoints                    |
+| Google Maps (Day 2 route)   | [🗺️ Day 2 — Google Map](https://www.google.com/maps/dir/High+Mountains+Motor+Inn+Blackheath+NSW/Govetts+Leap+Lookout+Blackheath+NSW/Anvil+Rock+Blackheath+NSW/Evans+Lookout+Blackheath+NSW/Popes+Glen+Blackheath+NSW/Hanging+Rock+Blackheath+NSW/Mount+Blackheath+Lookout+Blackheath+NSW/Leura+NSW/26A+Parnell+Street+Strathfield+NSW) | Turn-by-turn navigation with all waypoints                    |
 
 ### Photography Blogs & Guides
 
