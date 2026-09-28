@@ -23,9 +23,11 @@ This file stores a persistent record of our conversations, decisions, preference
 ## Travel Preferences
 
 - Both are photographers — trips should be photography-oriented to capture good photos.
+- **Ujjal's photography genres:** **landscape, people and street** (confirmed 2026-09-26; the earlier "pickle photography" note was a typo for this mix).
 - Enjoy walking in nature trails and light hiking.
 - Prefer to avoid overly touristy places.
 - Like trips that are simple, quiet, and close to nature.
+- **Dislikes forests / rainforest walks** (confirmed 2026-09-26) — prefers open coast, rock formations, water, headlands and character towns. Rainforest-waterfall routes (e.g. Somersby Falls/Girrakool) should be avoided.
 
 ---
 
@@ -90,3 +92,86 @@ This file stores a persistent record of our conversations, decisions, preference
 - **BnBs/cottages:** Rosebud Cottage (Katoomba, 2br/private bath, quiet, ~5 min walk to town), Leura Hideaway (Airbnb, private apt for 2, hot tub), Whispering Pines (Wentworth Falls), Foys Folly (Megalong Valley, remote/rural).
 - **Hotels (en-suite):** Lilianfels (Katoomba, luxury), Parklands (Blackheath, quiet luxury), Hydro Majestic (Medlow Bath), Fairmont (Leura), Kyah (Blackheath boutique), Metropole (Katoomba budget), Blackheath Motor Inn (budget), Katoomba YHA (budget private en-suite).
 - Note flagged: The Carrington (Katoomba) cheaper wing has a separate private bathroom, not attached — book ensuite if staying there.
+
+---
+
+## Session 3 — 2026-09-26 (Northern Sydney / Central Coast road trip — DRAFT)
+- User has another weekend: **Sat 3 – Sun 4 Oct 2026**, and wants a road trip **north of Sydney**. This time **solo** (wife not coming).
+- Interests stated: **landscape photography**, plus (as typed) "**pickle photography**" — *unconfirmed / likely typo — to clarify*. Loves **natural scenic places, rock pools and natural rock formations**. **Beaches are OK but normal touristy beaches to avoid.**
+- Asked me to (1) give route/place **options in chat first**, and (2) create a new markdown file with a **draft plan**, following the format of the Blue Mountains and South Coast planners.
+- **Created:** `Northern Sydney & Central Coast Trip.md` — DRAFT. Contains 3 route options + a recommended blend, sun/tide planning, spot priority table, accommodation shortlist, practical notes (fees/gates/alerts), references.
+- **Three options drafted:**
+  - **A — Ku-ring-gai Chase & Hawkesbury** (closest, ~1 hr; sandstone, rock engravings, west-facing sunsets).
+  - **B — Bouddi & Brisbane Water** (~1.5 hr; cliffs, hidden beaches, rainforest waterfalls).
+  - **C — Munmorah, Sea Caves & Blowholes** (~2 hr; best natural rock formations — Wybung Head, Snapper Point, Ghosties Beach/Pink Cave).
+  - **Recommended:** B + C blend, tide-aligned (Day 1 forest/bays; Day 2 Munmorah caves at the Sun 4 Oct ~8:53 am low).
+- **UPDATE 2026-09-26:** User clarified the genres are **people + street + landscape** (not "pickle"), and **dislikes forests**. So:
+  - **Option B (Bouddi & Brisbane Water) dropped** — its highlights are the rainforest waterfalls.
+  - **⭐ Recommended now = Option C (Munmorah, Sea Caves & Blowholes)** — best natural rock formations, no forest, minimal touristy beaches, plus a full people/street Saturday.
+  - Added **Terrigal Beach Markets (Sat 3 Oct, 9 am–3 pm — first Saturday monthly)**, **Long Jetty** street art + **wharf sunset over Tuggerah Lake**, and **The Entrance pelican feeding** as the street/people content.
+  - Runner-up = **Option A (Ku-ring-gai & Hawkesbury)** — shorter drive, strong street at Brooklyn/Wisemans Ferry, sandstone (not forest).
+- **Key facts confirmed:**
+  - DST starts **2 am Sun 4 Oct 2026** (Sat = AEST, Sun = AEDT).
+  - Sun: Sat 3 Oct sunrise 5:30 am / sunset 5:59 pm (AEST); Sun 4 Oct sunrise 6:28 am / sunset 6:59 pm (AEDT).
+  - Central Coast tides: Sat low 6:34 am, high 1:18 pm, low 8:22 pm. Sun high 3:25 am, **low 8:53 am**, high 3:34 pm, low 10:38 pm.
+  - Ku-ring-gai Chase is **open** on these dates — the 25 Sep–13 Oct closure is only **Jacobs/Jacombs Trail**; roadworks delay Ku-ring-gai Chase/Bobbin Head Rd 7 am–5:30 pm.
+  - West Head gates: close **6 pm Sat 3 Oct** (AEST) but **8:30 pm Sun 4 Oct** (DST begins) — no Saturday sunset inside West Head.
+  - Fees: Ku-ring-gai Chase $12/vehicle/day; Bouddi & Brisbane Water $8/vehicle/day.
+  - Warrah Trig Road closed to vehicles; Upper Gledhill Falls access unsafe; Berowra track partially closed; 1080 baiting active in Bouddi/Brisbane Water/Munmorah/Wyrrabalong.
+- **Next step:** user to pick an option → expand the chosen route into a full planner (image embeds, per-spot photo notes, driving legs, exact timing), matching the other two files.
+
+---
+
+## Session 4 — 2026-09-26 (Newcastle + Port Stephens chosen — FINAL for this weekend)
+- User then pasted their own suggested route (**Newcastle + Port Stephens**) and asked to "club" it, stipulating a **relaxed trip**: drive, visit only a few good places, relax — **no rush**.
+- Also clarified: **driving up to ~3 hours from Sydney is fine.** So anything beyond ~3 h is out.
+- **Created:** `Newcastle & Port Stephens Trip.md` — final planner for this weekend (relaxed 2-day).
+  - **Day 1 (Sat 3 Oct):** Strathfield → coffee at Saddles (Mount White) → **Bogey Hole** → **Bathers Way / Memorial Walk** → **Merewether Ocean Baths** → drive to **Shoal Bay** (overnight) → sunset at Nelson Bay marina / Gan Gan Lookout.
+  - **Day 2 (Sun 4 Oct):** Shoal Bay → **Tomaree Head summit** → **Zenith Beach** → **Fingal Bay** (low ~8:34 am) → optional **Anna Bay / Birubi Point dunes** → Strathfield.
+  - 3 core stops/day, long lunch, afternoon check-in — deliberately relaxed.
+  - **Seal Rocks excluded** (~3 h 20 m, too far). Sugarloaf Point/Seal Rocks listed as "out of range".
+  - Central Coast rock spots kept as **optional en-route add-ons** (Norah Head = best single add-on, at sunset on the way home; Catherine Hill Bay; The Entrance/Long Jetty). Warned that bolting on Munmorah caves would make it rushed.
+- **Marked** `Northern Sydney & Central Coast Trip.md` as **superseded (options/alternates)** with a note pointing to the Newcastle + Port Stephens file.
+- **Key facts for this route:**
+  - Sun — Sat 3 Oct: Newcastle sunrise 5:29 am / sunset 5:57 pm; Port Stephens 5:26 am / 5:55 pm (AEST). Sun 4 Oct (AEDT): Newcastle 6:28 am / 6:57 pm; Port Stephens 6:25 am / 6:55 pm.
+  - Tides — Newcastle Sun low **8:51 am** (0.25 m); Port Stephens Sun low **8:34 am** (0.22 m). Sat lows ~6:16–6:31 am.
+  - Bogey Hole: calm + low–mid tide only. Fingal Spit: do not cross on a rising tide. Anna Bay beach driving needs a Worimi Conservation Lands permit (~$33/3-day, 2026).
+  - Drive legs: Strathfield→Newcastle ~2 h; Newcastle→Shoal Bay ~1 h; Anna Bay→Strathfield ~2 h 50 m. All free except Anna Bay permit.
+- **Files now in the trip folder:** `Blue Mountain Trip.md`, `South Coast Trip.md`, `Northern Sydney & Central Coast Trip.md` (alternates), `Newcastle & Port Stephens Trip.md` (chosen), `memory.md`, `SKILLS.md`, `Car.xlsx`.
+- **UPDATE 2026-09-26:** User does **not want adventure sports** (no dune 4WD/sandboarding/quad bikes/camel rides) — wants to **visit, look, relax, take photos, eat good food**. Actions:
+  - Removed Anna Bay dune driving from the plan; replaced with the **drive-up Gan Gan Lookout**.
+  - Added a dedicated **"Good Food & Coffee"** section (Newcastle: One Penny Black, Estabar, Three Monkeys, Merewether Surfhouse, Scratchleys, Noah's, The Prince of Merewether; Port Stephens: Little Beach Boathouse, Shoal Bay Country Club, Inner Light Tea Rooms, Rick Stein at Bannisters).
+  - Added a dedicated **"Photography Opportunities — Shot List"** section (landscape / people / street / detail-macro) with best-light and tide windows, plus gear notes and three signature frames (Bogey Hole, Memorial Walk bridge, Fingal Bay rock shelf + lighthouse).
+  - Tomaree Head marked **optional** (a walk, not a sport).
+- **Preference noted:** user is interested in **good food / relaxed dining** as part of trips, and wants **explicit photography opportunities** called out.
+
+---
+
+## Session 5 — 2026-09-26 (Newcastle + Port Stephens FINAL planner built)
+- User asked for the **full final planner** in the **same template as `Blue Mountain Trip.md` and `South Coast Trip.md`**, with **embedded images + image links**, all details, **Google Maps**, **best time considering sunrise/sunset & high/low tide**, **budget accommodation** (~8/10 rating, cheap), and **budget lunch/dinner** options.
+- **Rebuilt `Newcastle & Port Stephens Trip.md` as the full final planner** (template-matched): meta block, nested TOC, Route Overview (code block + prose + departure + Day 1/Day 2 Google Maps), Day 1 & Day 2 sections with Sun & Tide tables, per-spot sections (description + **Photo style / Best time / Access / Parking / Crowds / Verdict**), Photography shot list, Food & Coffee, Budget Accommodation shortlist, Master Stop List + priority summary, Practical Notes, References (Official / Blogs / Image Sources), final note.
+- **Images:** embedded Wikimedia Commons photos (verified via API) for Bogey Hole, Newcastle Beach (Bathers Way), Newcastle Memorial Walk, Merewether Ocean Baths, Nobbys Head, Shoal Bay/Port Stephens headlands, Zenith Beach, Fingal Bay, Gan Gan Lookout; each spot also has a **Google Images** heading link (same as other files).
+- **Accommodation (budget shortlist):** **Seabreeze Hotel, Nelson Bay** (recommended, ~8.2, ~$105–130), Admiral Nelson Motor Inn (~$113–150), Peninsula Nelson Bay Motel, Shoal Bay Holiday Park, Fingal Bay Holiday Park. (Prices/ratings indicative — verify for Sat 3 Oct 2026; note it's a long weekend, book early.)
+- **Budget food:** Newcastle — Saddles (Mt White), One Penny Black, Estabar, Serambi (Darby St), The Etna, Shams Afghan Kebab, Newy Burger Co, pub lunch specials. Port Stephens — Bub's Famous Fish & Chips, Red Neds Pies, Essence Cafe, The Little Nel, Nelson Bay Golf Club, Shoal Bay Country Club.
+- **Final shape:** Day 1 = Saddles breakfast → Bogey Hole → Bathers Way + Memorial Walk → Merewether Baths → Shoal Bay (overnight, sunset). Day 2 = Tomaree (optional) → Zenith → Fingal Bay (low ~8:34 am) → long lunch → Gan Gan Lookout → home. 9 must-go; Tomaree + Norah Head optional; Anna Bay dunes + Seal Rocks dropped.
+- **Trip folder now:** `Blue Mountain Trip.md`, `South Coast Trip.md`, `Northern Sydney & Central Coast Trip.md` (alternates), `Newcastle & Port Stephens Trip.md` (final), `memory.md`, `SKILLS.md`, `Car.xlsx`.
+
+---
+
+## Session 6 — 2026-09-29 (Newcastle/Port Stephens planner revised: Morpeth base, toll-free, natural-only)
+- **Overnight changed to The Royal Hotel Morpeth** — 97 Swan St, Morpeth NSW 2321 · (02) 4937 4336. Plan reworked: **check in at Morpeth on Day 1**, **check out 10:00 am Day 2**. Morpeth is ~40 min to Newcastle, ~50 min to Nelson Bay — used purely as a base (not as a sightseeing stop).
+- **Routing must be toll-free.** Route: **Pennant Hills Rd (A28) → M1 Pacific Motorway → Hunter Expressway (M15) → Morpeth**; return via M1 + exit Pennant Hills Rd before NorthConnex. **Google Maps links rebuilt with a Pennant Hills Rd waypoint** to force the toll-free route (also add "Avoid tolls" toggle in-app). No tolls north of Sydney.
+- **New hard preferences:** EXCLUDE **memorials, historic places and museums**; prefer **natural & scenic** — **mountains or ocean**, but **no waterfalls and no forest** (also still **no adventure sports**).
+  - Dropped: Newcastle Memorial Walk (memorial), Nobbys (historic), Morpeth Heritage Walk (historic), all museums.
+  - Kept/led with natural stops: **Bogey Hole rock pool, Bathers Way cliffs, Merewether Ocean Baths, Bar Beach/Dixon Park headland, Hunter River (Morpeth) blue hour, Fingal Bay rock shelf, Zenith Beach, Tomaree Head, Gan Gan Lookout**; added optional **Mount Sugarloaf Lookout** as the one "mountain" viewpoint.
+- **Images standardised** to match the other files: `https://commons.wikimedia.org/wiki/Special:FilePath/<File>.jpg?width=400`. Verified every URL returns HTTP 200. Upgraded sample images: Tomaree = *View from Tomaree Head Summit.jpg*; Zenith = *Zenith Beach - panoramio.jpg*; Fingal Bay = *Fingal Bay - panoramio.jpg*; Morpeth = *Morpeth Bridge over the Hunter River (2).jpg*. Mount Sugarloaf has no free Commons image → Google Images link only.
+- **Final shape:** Day 1 = toll-free drive → **Morpeth check-in** → Bogey Hole → Bathers Way → Merewether Baths → (optional Bar Beach headland / Mount Sugarloaf) → Morpeth river blue hour + dinner at the hotel. Day 2 = **check out 10:00** → Fingal Bay (catch tail of the ~8:34 am low) → Zenith Beach → Tomaree (optional) → long lunch → Gan Gan Lookout → toll-free home.
+- Sun/tides unchanged: Sat sunrise 5:29 am / sunset 5:57 pm; Sun sunrise 6:28 am (AEDT) / sunset 6:57 pm; Sunday Port Stephens low **8:34 am**, Newcastle low 8:51 am.
+- Also earlier (same weekend) captured the user's "Raff list" of Sydney/NSW ideas — mostly Sydney day trips or separate multi-day trips; offered to file them but not yet created.
+- **UPDATE 2026-09-29 (Day 1 & Day 2 order fixed):**
+  - **Day 1 reordered:** no check-in first. Newcastle coast first (**Bathers Way → Bogey Hole → Merewether Baths**) → then **Morpeth check-in (~3 pm)** → **Mount Sugarloaf sunset (5:57 pm)** → back to Morpeth for dinner.
+  - **Day 2 (cannot check out early):** leave Morpeth **5:00 am** → **Fingal Bay sunrise (6:28 am AEDT)** + **rock shelf at the ~8:34 am low** → **Zenith Beach** → breakfast (Shoal Bay/Nelson Bay) → optional **Gan Gan Lookout** → **back to Morpeth to check out (~11:45 am)** → one south-bound stop (**The Skillion, Terrigal** or **Catherine Hill Bay**) → Strathfield. The Morpeth return is accepted as the necessary leg (user can't check out before dawn).
+  - Day 2 map updated to include the return to Morpeth. Reminder: **DST starts 2 am Sun 4 Oct** → sunrise 6:28 am AEDT.
+  - Driving: Day 1 ~3h30m; Day 2 ~5h (incl. sunrise return).
+  - **Saddles (Mount White) breakfast restored** to Day 1 (was dropped by mistake during the reorder). Day 1 now: depart 8:00 → **Saddles breakfast ~9:00** → Newcastle coast (Bathers Way → Bogey Hole → Merewether) → Morpeth check-in → Mount Sugarloaf sunset → dinner. Day 1 map updated to include Saddles.
+  - **Google Map links converted to the Maps URL API with `avoid=tolls`** (e.g. `https://www.google.com/maps/dir/?api=1&origin=...&destination=...&waypoints=...&travelmode=driving&avoid=tolls`) so toll avoidance is built into the link — no manual toggle and no fake Pennant Hills Rd waypoint. Waypoints joined with `%7C`.
