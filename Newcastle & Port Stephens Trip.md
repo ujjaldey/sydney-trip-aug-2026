@@ -3,12 +3,11 @@
 > **Traveller:** Ujjal — solo
 > **Photography focus:** **Landscape + People + Street**
 > **Trip window:** Sat 3 – Sun 4 Oct 2026 (early spring)
-> **Route:** Strathfield → Newcastle coast → Morpeth (overnight) → Port Stephens sunrise → back to Morpeth (check out) → south-bound stop → Strathfield
-> **Style:** **Relaxed, natural & scenic** photography road trip — ocean, headlands, rock pools, rock shelves and lookouts. **No memorials, no historic sites, no museums. No waterfalls, no forest walks. No adventure sports.**
-> **Overnight:** **The Royal Hotel Morpeth** — 97 Swan St, Morpeth NSW 2321 (confirmed)
-> **Routing:** **Toll-free** — the map links use Google Maps' **"avoid tolls"** setting (Pennant Hills Rd instead of NorthConnex / M2 / M7; the M1 Pacific Motorway and Hunter Expressway are toll-free)
-> **Driving:** the only return leg is the necessary one — out for sunrise, back to check out; otherwise the loop runs one-way
-> **Range rule:** everything is within **~3 hours of Sydney**. Seal Rocks (~3 h 20 m) excluded.
+> **Route:** Strathfield → Catherine Hill Bay (scout) → Newcastle East → **Port Stephens (Fingal Bay, Nelson Bay, Gan Gan)** → Lambton (overnight) → Catherine Hill Bay (sunrise) → Newcastle coast → Strathfield
+> **Style:** Photography road trip — coast, rock pools, ocean baths and lookouts, with good food. Two compact coast clusters (Newcastle East + Port Stephens) and one deliberate sunrise return.
+> **Overnight:** **Lambton Park Hotel** — 19A Morehead St, Lambton NSW 2299 (confirmed)
+> **Routing:** **Toll-free** — map links use Google Maps' **`avoid=tolls`** setting (Pennant Hills Rd instead of NorthConnex / M2 / M7; M1 + Hunter Expressway are toll-free)
+> **Port Stephens:** added on **Day 1** as an **optional** leg — **Fingal Bay → Nelson Bay → Gan Gan Lookout (sunset)**. It stays **in the plan and on the map**, but you can **skip it** if you'd rather keep Day 1 short (then do the Newcastle Foreshore sunset instead).
 
 ---
 
@@ -18,235 +17,268 @@
 2. [Route Overview](#route-overview)
 3. [Day 1 — Saturday](#day-1--saturday)
    1. [Sun & Tide Planning](#sun--tide-planning)
-   2. [Toll-Free Drive North](#toll-free-drive-north)
-   3. [Saddles (Mount White) — Breakfast](#saddles-mount-white--breakfast)
-   4. [Bathers Way — Bar Beach to Bogey Hole](#bathers-way--bar-beach-to-bogey-hole)
-   5. [Bogey Hole (Newcastle East)](#bogey-hole-newcastle-east)
-   6. [Merewether Ocean Baths](#merewether-ocean-baths)
-   7. [Bar Beach & Dixon Park Headland _(optional)_](#bar-beach--dixon-park-headland-optional)
-   8. [Check-In — The Royal Hotel Morpeth](#check-in--the-royal-hotel-morpeth)
-   9. [Mount Sugarloaf Lookout — Sunset _(optional — mountain)_](#mount-sugarloaf-lookout--sunset-optional--mountain)
-   10. [Evening — Morpeth (dinner)](#evening--morpeth-dinner)
+   2. [Saddles (Mount White) — Breakfast](#saddles-mount-white--breakfast)
+   3. [Catherine Hill Bay — Daylight Scout](#catherine-hill-bay--daylight-scout)
+   4. [Nobbys Beach & Breakwall](#nobbys-beach--breakwall)
+   5. [Newcastle Beach](#newcastle-beach)
+   6. [Newcastle Ocean Baths](#newcastle-ocean-baths)
+   7. [Darby Street — Lunch & Street](#darby-street--lunch--street)
+   8. [Fingal Bay](#fingal-bay)
+   9. [Nelson Bay](#nelson-bay)
+   10. [Gan Gan Lookout — Sunset](#gan-gan-lookout--sunset)
+   11. [Check-In — Lambton Park Hotel](#check-in--lambton-park-hotel)
+   12. [Evening — Dinner](#evening--dinner)
 4. [Day 2 — Sunday](#day-2--sunday)
    1. [Sun & Tide Planning (Day 2)](#sun--tide-planning-day-2)
-   2. [Pre-Dawn Drive — Sunrise Run](#pre-dawn-drive--sunrise-run)
-   3. [Fingal Bay — Sunrise & Rock Shelf](#fingal-bay--sunrise--rock-shelf)
-   4. [Zenith Beach](#zenith-beach)
-   5. [Breakfast — Shoal Bay / Nelson Bay](#breakfast--shoal-bay--nelson-bay)
-   6. [Gan Gan Lookout _(optional)_](#gan-gan-lookout-optional)
-   7. [Back to Morpeth — Check Out](#back-to-morpeth--check-out)
-   8. [South-Bound Stop _(optional)_](#south-bound-stop-optional)
-   9. [Return drive — → Strathfield](#return-drive----strathfield)
+   2. [Catherine Hill Bay — Sunrise](#catherine-hill-bay--sunrise)
+   3. [Back to Lambton — Check Out](#back-to-lambton--check-out)
+   4. [Newcastle Memorial Walk](#newcastle-memorial-walk)
+   5. [Bogey Hole](#bogey-hole)
+   6. [King Edward Park Lookout](#king-edward-park-lookout)
+   7. [Breakfast](#breakfast)
+   8. [Return drive — → Strathfield](#return-drive----strathfield)
 5. [Photography Opportunities — Shot List](#photography-opportunities--shot-list)
 6. [Food & Coffee — Budget Lunch & Dinner](#food--coffee--budget-lunch--dinner)
 7. [Accommodation — Confirmed Booking](#accommodation--confirmed-booking)
 8. [Master Stop List — All Places with Priority Ratings](#master-stop-list--all-places-with-priority-ratings)
    1. [Priority summary](#priority-summary)
-9. [Practical Notes](#practical-notes)
-10. [References & Further Reading](#references--further-reading)
-    1. [Official / Practical](#official--practical)
-    2. [Photography Blogs & Guides](#photography-blogs--guides)
-    3. [Image Sources](#image-sources)
+9. [Optional — Extra Ideas](#optional--extra-ideas)
+10. [Practical Notes](#practical-notes)
+11. [References & Further Reading](#references--further-reading)
 
 ---
 
 ## Route Overview
 
 ```
-Day 1 (Sat): Strathfield → Mount White (breakfast, Saddles) → Newcastle (Bathers Way → Bogey Hole → Merewether) → Morpeth (check in) → Mount Sugarloaf (sunset) → Morpeth (overnight)
+Day 1 (Sat): Strathfield → Saddles (Mount White, breakfast) → Catherine Hill Bay (scout) → Newcastle East (Nobbys → Newcastle Beach → Newcastle Ocean Baths) → Darby Street (lunch) → [OPTIONAL] Port Stephens (Fingal Bay → Nelson Bay → Gan Gan Lookout, sunset) → Lambton Park Hotel (check in)
 
-Day 2 (Sun): Morpeth (5:00 am) → Fingal Bay (sunrise) → Zenith Beach → breakfast → Gan Gan (optional) → back to Morpeth (check out) → south-bound stop → Strathfield
+Day 2 (Sun): Lambton Park Hotel → Catherine Hill Bay (SUNRISE) → back to Lambton Park Hotel (check out) → Newcastle Memorial Walk → Bogey Hole (low tide) → King Edward Park Lookout → breakfast → Strathfield
 
-Day 1: ~250 km, ~3 hr 30 min driving + relaxed stops
-Day 2: ~390 km, ~5 hr driving (incl. the sunrise return) + stops
+Day 1: ~330 km, ~5 hr driving + stops **with** Port Stephens; ~250 km, ~3 hr 30 min **without** it
+Day 2: ~320 km, ~4 hr 30 min driving + stops
 ```
 
-The plan is built for **natural scenery and light**: Newcastle's coast on Day 1 (best morning light), Morpeth for the night, then a **coastal sunrise at Port Stephens on Day 2**, back to Morpeth to check out, and south with one scenic stop. **Everything on the list is natural or scenic** — no memorials, historic sites or museums, and no forest or waterfall walks.
+The plan now includes **Port Stephens on Day 1**: after the Newcastle coast and lunch, you drive north for **Fingal Bay**, **Nelson Bay** and the **Gan Gan Lookout sunset** over the bay — then back to Lambton for the night. **Day 2** returns south to **Catherine Hill Bay for sunrise**, comes back to check out, and finishes on the Newcastle coast before home.
 
 > **Departure: 8:00 am Saturday from Strathfield.** Daylight: **Sat 3 Oct** — sunrise 5:29 am, sunset 5:57 pm (AEST). **Sun 4 Oct** — sunrise 6:28 am, sunset 6:57 pm (AEDT; clocks spring forward at 2 am).
 
-- **[🗺️ Day 1 Route — Google Map (toll-free)](https://www.google.com/maps/dir/?api=1&origin=Strathfield%20NSW%202135&destination=97%20Swan%20St%2C%20Morpeth%20NSW%202321&waypoints=Saddles%20Mount%20White%20NSW%202250%7CBathers%20Way%20Newcastle%20NSW%7CBogey%20Hole%20Newcastle%20East%20NSW%7CMerewether%20Ocean%20Baths%20NSW%202291%7C97%20Swan%20St%2C%20Morpeth%20NSW%202321%7CMount%20Sugarloaf%20Lookout%20Seahampton%20NSW%202286&travelmode=driving&avoid=tolls)**  
-  Strathfield → **Saddles, Mount White (breakfast)** → **Bathers Way** → **Bogey Hole** → **Merewether Ocean Baths** → **The Royal Hotel Morpeth (check in)** → **Mount Sugarloaf Lookout (sunset)** → back to **Morpeth (overnight)**. _Bar Beach headland is an optional add-on._
+- **[🗺️ Day 1 Route — Google Map (toll-free)](https://www.google.com/maps/dir/?api=1&origin=Strathfield%20NSW%202135&destination=Lambton%20Park%20Hotel%2C%2019A%20Morehead%20St%2C%20Lambton%20NSW%202299&waypoints=Saddles%20Mount%20White%20NSW%202250%7CCatherine%20Hill%20Bay%20NSW%202281%7CNobbys%20Beach%2C%20Newcastle%20NSW%7CDarby%20Street%2C%20Cooks%20Hill%20NSW%7CFingal%20Bay%20NSW%202315%7CNelson%20Bay%20NSW%202315%7CGan%20Gan%20Lookout%2C%20Lily%20Hill%20Rd%2C%20Nelson%20Bay%20NSW%202315&travelmode=driving&avoid=tolls)**  
+  Strathfield → **Saddles, Mount White (breakfast)** → **Catherine Hill Bay (scout)** → **Nobbys Beach** → **Darby Street (lunch)** → **Fingal Bay** → **Nelson Bay** → **Gan Gan Lookout (sunset)** → **Lambton Park Hotel**.
 
-- **[🗺️ Day 2 Route — Google Map (toll-free)](https://www.google.com/maps/dir/?api=1&origin=97%20Swan%20St%2C%20Morpeth%20NSW%202321&destination=Strathfield%20NSW%202135&waypoints=Fingal%20Bay%20NSW%202315%7CZenith%20Beach%20Shoal%20Bay%20NSW%202315%7CGan%20Gan%20Lookout%2C%20Lily%20Hill%20Rd%2C%20Nelson%20Bay%20NSW%202315%7C97%20Swan%20St%2C%20Morpeth%20NSW%202321%7CCatherine%20Hill%20Bay%20NSW%202281%7CThe%20Skillion%20Terrigal%20NSW%202260&travelmode=driving&avoid=tolls)**  
-  Morpeth (**5:00 am**) → **Fingal Bay (sunrise)** → **Zenith Beach** → breakfast → **Gan Gan Lookout (optional)** → **back to Morpeth (check out)** → south-bound stop (**Catherine Hill Bay** or **The Skillion, Terrigal**) → **Strathfield**.
+- **[🗺️ Day 2 Route — Google Map (toll-free)](https://www.google.com/maps/dir/?api=1&origin=Lambton%20Park%20Hotel%2C%2019A%20Morehead%20St%2C%20Lambton%20NSW%202299&destination=Strathfield%20NSW%202135&waypoints=Catherine%20Hill%20Bay%20NSW%202281%7CLambton%20Park%20Hotel%2C%2019A%20Morehead%20St%2C%20Lambton%20NSW%202299%7CNewcastle%20Memorial%20Walk%2C%20NSW%7CBogey%20Hole%2C%20Newcastle%20East%20NSW%7CKing%20Edward%20Park%2C%20Newcastle%20NSW%202300&travelmode=driving&avoid=tolls)**  
+  Lambton → **Catherine Hill Bay (sunrise)** → **back to Lambton Park Hotel (check out)** → **Newcastle Memorial Walk** → **Bogey Hole (low tide)** → **King Edward Park Lookout** → breakfast → **Strathfield**.
 
 Open either link on your phone, tap "Send to phone" or share it with Google Maps to get turn-by-turn navigation with all waypoints.
 
-> **🚗 Toll-free built in:** both map links use Google Maps' **`avoid=tolls`** setting, so they already route you around the tolled **NorthConnex / M2 / M7** (up **Pennant Hills Rd** and onto the **M1 Pacific Motorway**, which is toll-free). No manual toggle needed — though if you re-enter the route by hand, switch on **Route options → "Avoid tolls"**. There are **no tolls anywhere north of Sydney**.
+> **🚗 Toll-free note:** both links use Google Maps' **`avoid=tolls`** setting, so they route around the tolled **NorthConnex / M2 / M7** (via Pennant Hills Rd onto the toll-free M1). If you re-enter a route by hand, switch on **Route options → "Avoid tolls"**.
 
 ---
 
 ## Day 1 — Saturday
 
-> **Depart 8:00 am** → breakfast at **Saddles (Mount White)** → Newcastle coast (**Bathers Way → Bogey Hole → Merewether Baths**) → **Morpeth (check in)** → **Mount Sugarloaf (sunset)** → dinner in Morpeth
+> **8:00 am depart** → **Saddles breakfast** → **Catherine Hill Bay (scout)** → **Newcastle East** (Nobbys → Newcastle Beach → Ocean Baths) → **Darby Street** lunch → **Port Stephens (optional)** — Fingal Bay → Nelson Bay → **Gan Gan sunset** → **Lambton check-in** → dinner
 
 ### Sun & Tide Planning
 
-**Sun — Sat 3 Oct 2026 (Newcastle, AEST):**
+**Sun — Sat 3 Oct 2026 (AEST):**
 
-|                     | Time          |
-| ------------------- | ------------- |
-| Sunrise             | 5:29 am       |
-| Sunset              | 5:57 pm       |
-| Evening golden hour | ~5:10–5:55 pm |
-| Blue hour           | ~5:55–6:20 pm |
+|                     | Newcastle     | Port Stephens |
+| ------------------- | ------------- | ------------- |
+| Sunrise             | 5:29 am       | 5:26 am       |
+| Sunset              | 5:57 pm       | 5:55 pm       |
+| Evening golden hour | ~5:10–5:55 pm | ~5:10–5:55 pm |
 
-**Tides — Sat 3 Oct 2026 (Newcastle, approx.):**
+**Tides — Sat 3 Oct 2026 (approx., AEST):**
 
-|        | Time             |
-| ------ | ---------------- |
-| Low    | 6:31 am (0.21 m) |
-| High   | 1:18 pm (1.19 m) |
-| Low    | 8:26 pm (0.02 m) |
+|        | Newcastle        | Port Stephens    |
+| ------ | ---------------- | ---------------- |
+| Low    | 6:31 am (0.21 m) | 6:16 am (0.17 m) |
+| High   | 1:18 pm (1.19 m) | 1:02 pm (1.28 m) |
+| Low    | 8:26 pm (0.02 m) | 8:07 pm (0.01 m) |
 
-> 🌅 **How this shapes the day:** the coast faces **east**, so the **soft morning light** is the best the Newcastle coast gets — and by going here first you get it. The **Bogey Hole rock pool** is at its best on a **calm, low–mid tide**, so late morning (before the ~1:18 pm high) is ideal. You'll reach Morpeth in the afternoon, check in, and head out again for **Mount Sugarloaf at sunset** (west-facing over the Hunter).
+> 🌅 **How the day is built:** the Newcastle East coast is a **midday** stop (good for people/street and the ocean baths), then you drive north to **Port Stephens** for the late afternoon, finishing with the **west-facing sunset from Gan Gan Lookout (5:55 pm)** over the bay — a much better sunset angle than the east-facing coast. You check in at Lambton on the way back (~7:30 pm).
 
 **Day 1 flow:**
 
 ```
-8:00 am          Depart Strathfield (toll-free via Pennant Hills Rd → M1)
-8:55–9:35 am     Breakfast — Saddles, Mount White
-10:30–10:45 am   Arrive Newcastle — park at Bar Beach / Merewether
-10:45 am–12:15 pm Bathers Way — walk north (Bar Beach → Shepherds Hill → King Edward Park)
-12:15–1:15 pm    Bogey Hole — rock pool + cliff line (calm, low–mid tide)
-1:15–1:45 pm     Short lunch (Bar Beach / Darby St)
-1:45–2:45 pm     Merewether Ocean Baths
-3:00–3:45 pm     Drive Newcastle → Morpeth (~40 min)
-3:45–4:20 pm     Check in — The Royal Hotel Morpeth (drop bags, freshen up)
-4:30–5:10 pm     Drive to Mount Sugarloaf (~40 min)
-5:10–6:00 pm     Mount Sugarloaf — sunset (5:57 pm) over the Hunter
-6:00–6:45 pm     Drive back to Morpeth
-6:45 pm          Dinner — The Royal Hotel Morpeth
+8:00 am           Depart Strathfield (toll-free via Pennant Hills Rd → M1)
+8:55–9:35 am      Breakfast — Saddles, Mount White
+10:45–11:30 am    Catherine Hill Bay — daylight scout (jetty + beach)
+12:20–1:20 pm     Newcastle East: Nobbys Beach & Breakwall → Newcastle Beach → Newcastle Ocean Baths
+1:35–2:30 pm      Darby Street — late lunch + street wander
+2:45–3:45 pm      Drive north to Port Stephens
+3:50–4:45 pm      Fingal Bay — beach + Barry Park headland        [optional]
+4:55–5:35 pm      Nelson Bay — marina / town                      [optional]
+5:45–6:30 pm      Gan Gan Lookout — sunset over the bay (5:55 pm) [optional]
+6:30–7:30 pm      Drive to Lambton Park Hotel (check in ~7:30 pm)
+7:45 pm           Dinner — Lambton Park Hotel / Darby Street
 ```
 
-_Trim order if behind: the Bar Beach headland, then Merewether. Never trim Bathers Way, the Bogey Hole, or the Mount Sugarloaf sunset._
-
-> **Efficiency tweak for Day 1 (optional):** Mount Sugarloaf sits roughly **between Newcastle and Morpeth**, so you can do it **en route** — coast → Mount Sugarloaf (sunset) → Morpeth to check in (~7 pm) — which removes the 40-min-each-way detour. The trade-off is checking in after dark. The flow above checks in first (freshen up), then makes one deliberate out-and-back for the sunset.
+_This is the big driving day (~5 hr). If you'd rather shorten it, skip Port Stephens and do the sunset at **Newcastle Foreshore** instead — but the plan below is the full version you asked for._
 
 ---
 
 ### Toll-Free Drive North
 
-**Strathfield → Newcastle: ~160 km, ~2 hr (toll-free).** Route: **Pennant Hills Rd (A28)** → **M1 Pacific Motorway** → Newcastle. No tolls. Arrive around **9:45–10:00 am**.
-
-**Park at Bar Beach or Merewether** (free foreshore parking) to start the Bathers Way walk at the south end.
+**Strathfield → Newcastle: ~160 km, ~2 hr (toll-free).** Route: **Pennant Hills Rd (A28)** → **M1 Pacific Motorway** → Newcastle. No tolls.
 
 ---
 
 ### [Saddles (Mount White) — Breakfast](https://www.google.com/search?tbm=isch&q=Saddles+Mount+White+bakery)
 
-A genuinely good bakery/restaurant right off the M1 at Mount White — the civilised way to break the drive north (not a servo). Fresh-baked pastries, proper coffee and space to stretch before the last hour to Newcastle.
+A genuinely good bakery/restaurant right off the M1 at Mount White — the civilised way to break the drive (not a servo).
 
-- **Why stop:** the best breakfast break on the run north; keeps the morning relaxed
-- **Best time:** ~8:55–9:35 am (breaks the drive neatly)
-- **Drive:** Strathfield → Mount White **~1 hr**; Mount White → Newcastle **~1 hr**
-- **Verdict:** ✅ **Must-go (breakfast)** — the first stop of Day 1
+- **Why stop:** fresh-baked pastries and proper coffee
+- **Best time:** ~8:55–9:35 am
+- **Drive:** Strathfield → Mount White **~1 hr**
+- **Verdict:** ✅ **Breakfast stop**
 
-**Drive Saddles (Mount White) → Newcastle (Bar Beach): ~1 hr.**
-
----
-
-### [Bathers Way — Bar Beach to Bogey Hole](https://www.google.com/search?tbm=isch&q=Bathers+Way+Newcastle+NSW)
-
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Newcastle_Beach,_New_South_Wales,_Dec_2025_02.jpg?width=400" width="400" alt="Newcastle Beach and the Pacific — on the Bathers Way coastal walk">\
-[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Bathers+Way+Newcastle+NSW)
-
-Newcastle's cliff-hugging coastal path — **rock platforms, sandstone cliffs and open ocean** between Bar Beach, Shepherds Hill and King Edward Park. Walking it **north** (Bar Beach → King Edward Park) means you finish at the Bogey Hole, and you get the coast in the **best morning light**. It's also the best **people/street** stretch in the city: walkers, runners, swimmers, surfers and dogs against layered blue water.
-
-- **Photo style:** layered coastline, cliff-top leading lines, rock platforms, walkers and surfers as scale, candid street frames
-- **Best time:** **soft morning → midday** (faces east/north) — exactly why this is first on Day 1
-- **Access:** park at **Bar Beach** or **Merewether**, walk north to King Edward Park (~2–3 km one way)
-- **Pace note:** you don't need the full 6 km — this section alone gives the best views
-- **Crowds:** busy on warm weekends but well spread out
-- **Verdict:** ✅ **Must-go** — best natural coast + people stretch on Day 1
+**Drive Saddles → Catherine Hill Bay: ~1 hr 10 min** (M1 north, exit toward Swansea).
 
 ---
 
-### [Bogey Hole (Newcastle East)](https://www.google.com/search?tbm=isch&q=Bogey+Hole+Newcastle+NSW)
+### [Catherine Hill Bay — Daylight Scout](https://www.google.com/search?tbm=isch&q=Catherine+Hill+Bay+jetty+Wallarah)
 
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bogey_Hole_in_Newcastle.jpg?width=400" width="400" alt="The Bogey Hole, Newcastle — an ocean rock pool at the foot of the cliffs">\
-[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Bogey+Hole+Newcastle+NSW)
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Catherine_hill_bay_wharf_sunrise_(7185085512).jpg?width=400" width="400" alt="Sunrise at the Catherine Hill Bay jetty (Wallarah Jetty)">\
+[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Catherine+Hill+Bay+jetty+Wallarah)
 
-A **natural rock pool** set in the sandstone at the foot of King Edward Park — a rectangular bath cut into the rock and filled and drained by the Pacific. Wet rock, surging water and bathers make it a landscape *and* people frame in one, and it's the most photogenic pool on the Newcastle coast.
+The **long coal jetty** (the *Wallarah Jetty*) marching straight out into the sea — one of the coast's most photographed structures. Because the bay faces **east**, it's a **sunrise** location.
 
-- **Photo style:** sandstone texture and wet-rock layers, water surging over the rim, long-exposure wash (ND filter), bathers entering, silhouettes against the cliff line
-- **Best time:** 🌊 calm swell, **low–mid tide** — late morning works well (low was 6:31 am; the ~1:18 pm high is still a couple of hours off)
-- **Access:** steps down from the Shortland Esplanade / King Edward Park side; free
-- **Safety:** only enter in **calm, low–mid tide** — never in a big swell (it can be dangerous and may be closed). Wet rock is very slippery
-- **Parking:** street parking around King Edward Park
-- **Crowds:** moderate on warm weekends; late morning is manageable
-- **Verdict:** ✅ **Must-go — the signature rock-pool frame of Day 1**
+**Today you're only scouting it** — walk the beach, note where you'd park and stand. Tomorrow you return for the sunrise.
 
-**Drive Bogey Hole → Merewether Ocean Baths: ~8 min.**
+- **Scout checklist:** where to park • the best beach position for the jetty • where the sun will rise (east, out to sea) • the tide line for foregrounds
+- **Access:** Catherine Hill Bay beach car park (off Flowers Drive); walk onto the sand
+- **⚠️ Jetty status:** structurally unsound and **scheduled for demolition** — this is a **beach shoot, not a climb**
+- **Verdict:** ✅ **Must-go — your sunrise recce**
 
----
-
-### [Merewether Ocean Baths](https://www.google.com/search?tbm=isch&q=Merewether+Ocean+Baths)
-
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Merewether_Ocean_Baths,_December_2025_01.jpg?width=400" width="400" alt="Merewether Ocean Baths, Newcastle">\
-[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Merewether+Ocean+Baths)
-
-The **largest ocean baths in the Southern Hemisphere** — a huge saltwater pool that fills straight from the Pacific. The clean lines, symmetry and reflections give you graphic frames a plain beach never will, plus a steady flow of swimmers for human interest.
-
-- **Photo style:** symmetry and clean pool lines, reflections of clouds and people, lane ropes as leading lines, the pool edge against the open ocean, swimmers
-- **Best time:** morning is best (east-facing); by early afternoon the light is clean and graphic. Pool is **open year-round from 5:30 am**, free
-- **Access:** Merewether Beach foreshore; change rooms from 5:30 am
-- **Parking:** free car park at the baths / John Parade
-- **Crowds:** swimmer traffic most of the day; the far lane and deck edges are easy to isolate
-- **Verdict:** ✅ **Must-go** — structure and water, no beach-grind
+**Drive Catherine Hill Bay → Newcastle East (Nobbys): ~50 min.**
 
 ---
 
-### [Bar Beach & Dixon Park Headland _(optional)_](https://www.google.com/search?tbm=isch&q=Bar+Beach+Dixon+Park+Newcastle)
+### [Nobbys Beach & Breakwall](https://www.google.com/search?tbm=isch&q=Nobbys+Beach+Breakwall+Newcastle)
 
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Merewether_Beach,_Newcastle_NSW,_December_2025_02.jpg?width=400" width="400" alt="The Newcastle coastline between Bar Beach and Merewether">\
-[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Bar+Beach+Dixon+Park+Newcastle)
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Nobbys_Head.jpg?width=400" width="400" alt="Nobbys Head and lighthouse, Newcastle">\
+[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Nobbys+Beach+Breakwall+Newcastle)
 
-A short natural headland stretch between Bar Beach and Dixon Park — **rock platforms, reef and open ocean**, good for foreground rocks and long exposures if the swell is up. Easiest to fold into the Bathers Way walk.
+The grand entrance to Newcastle — a long **breakwall and lighthouse** guarding the harbour mouth, with **Nobbys Beach** below and big surf outside. Great for **people/street** (fishermen, surfers, walkers).
 
-- **Photo style:** rock platform foregrounds, swell and spray, wide ocean frames, silhouettes
-- **Best time:** morning → midday
-- **Access:** foreshore paths from Bar Beach or Dixon Park
-- **Verdict:** ⚡ **Go if time** — a quick natural add-on
-
----
-
-### Check-In — The Royal Hotel Morpeth
-
-**Drive Newcastle → Morpeth: ~35 km, ~40 min**, toll-free via the M1 / Newcastle Link Rd.
-
-**The Royal Hotel Morpeth** — 97 Swan Street, Morpeth NSW 2321 · 📞 (02) 4937 4336. A relaxed heritage pub/guesthouse on the main street with a restaurant, bar and free WiFi — an easy, central base for the two-day loop.
-
-- **Arrive ~3:00 pm** to check in and drop your bags before heading out again for sunset
-- **Parking:** street parking on Swan Street (free)
-- **Verdict:** ✅ **Check-in** — your overnight base
+- **Photo style:** breakwall as a leading line to the lighthouse, surfers and fishermen, harbour-mouth long exposures, wide beach frames
+- **Best time:** midday–early afternoon
+- **Access:** Nobbys Beach car park, Newcastle East
+- **Verdict:** ✅ **Must-go** — the "Newcastle icon" first stop
 
 ---
 
-### [Mount Sugarloaf Lookout — Sunset _(optional — mountain)_](https://www.google.com/search?tbm=isch&q=Mount+Sugarloaf+Lookout+Newcastle)
+### [Newcastle Beach](https://www.google.com/search?tbm=isch&q=Newcastle+Beach+NSW)
 
-**Drive Morpeth → Mount Sugarloaf: ~40 min.** The nearby scenic spot to round out Day 1 — a **drive-up summit at 412 m** with sweeping, west-facing views over the Hunter, Lake Macquarie and beyond. No bushwalking needed.
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Newcastle_Beach,_New_South_Wales,_Dec_2025_02.jpg?width=400" width="400" alt="Newcastle Beach, NSW">\
+[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Newcastle+Beach+NSW)
 
-- **Photo style:** panoramic valley and ridge-line views, sunset over the Hunter, layered ridgelines, wide landscapes
-- **Best time:** **sunset (~5:57 pm)** — arrive by ~5:00 pm for the golden light
-- **Access:** Sugarloaf Lookout Rd, via Seahampton — sealed road to the top; short flat path to the lookout
-- **Note:** bring a light jacket; the summit is breezy. Head back to Morpeth after the light fades
-- **Verdict:** ⏭️ **Optional but recommended** — the one "mountain" viewpoint of the trip, and the natural finish to Day 1
+A short stroll south from Nobbys — Newcastle's central surf beach, backed by the **Ocean Baths pavilion**.
 
-> **Low-effort alternative:** if you'd rather not drive again, stay in Morpeth for the **Hunter River blue hour** (sunset 5:57 pm, blue hour to ~6:20 pm) — calm water, reflections and the bridge, a two-minute walk from the hotel.
+- **Photo style:** surf and beachgoers, the curving beach, pavilion architecture, walkers on the promenade
+- **Best time:** midday
+- **Access:** promenade + car parks along Shortland Esplanade
+- **Verdict:** ⚡ **Quick stop** — on the way to the ocean baths
 
 ---
 
-### Evening — Morpeth (dinner)
+### [Newcastle Ocean Baths](https://www.google.com/search?tbm=isch&q=Newcastle+Ocean+Baths)
 
-**Back at the hotel by ~6:45 pm.** Dinner at **The Royal Hotel Morpeth** (or a budget option — see [Food](#food--coffee--budget-lunch--dinner)). An early night — Day 2 starts before dawn.
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Newcastle_Ocean_Baths,_December_2025_02.jpg?width=400" width="400" alt="Newcastle Ocean Baths, NSW">\
+[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Newcastle+Ocean+Baths)
+
+The grand old **ocean baths** at Newcastle Beach — a huge saltwater pool with a landmark pavilion, straight off the sand.
+
+- **Photo style:** pool geometry and reflections, the pavilion, swimmers, wide beach-pool frames
+- **Best time:** open daily **5:30 am–4:30 pm** (closed Wednesdays)
+- **Access:** Newcastle Beach foreshore, Newcastle East; free to look
+- **Verdict:** ✅ **Must-go**
+
+---
+
+### [Darby Street — Lunch & Street](https://www.google.com/search?tbm=isch&q=Darby+Street+Newcastle+cafe)
+
+A leafy strip in **Cooks Hill** packed with cafés, bakeries and boutiques — the best spot for a **relaxed lunch** and **street photography** (people, awnings, shopfronts).
+
+- **Photo style:** candid street frames, café life, shopfronts and colour
+- **Best time:** late lunch (~1:45 pm)
+- **Access:** Darby St, Cooks Hill — street parking
+- **Verdict:** ✅ **Must-go (food + street)**
+
+**Drive Darby St → Fingal Bay: ~1 hr** (M1 north, Raymond Terrace / Nelson Bay Rd).
+
+---
+
+### [Fingal Bay _(optional)_](https://www.google.com/search?tbm=isch&q=Fingal+Bay+rock+shelf+Point+Stephens+lighthouse)
+
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Fingal_Bay_-_panoramio.jpg?width=400" width="400" alt="Fingal Bay, Port Stephens">\
+[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Fingal+Bay+rock+shelf+Point+Stephens+lighthouse)
+
+Your first Port Stephens stop — a broad bay with a **rock shelf**, the **Barry Park headland**, and the sand spit reaching toward **Fingal Island and Point Stephens Lighthouse**.
+
+- **Photo style:** rock shelf and tidal pools, the spit and lighthouse, wide bay panoramas from Barry Park, beachgoers
+- **Best time:** afternoon; ☀️ Saturday's tide is **mid–high**, so expect a partial shelf — best on a calm day
+- **Safety:** do **not** cross the Fingal Spit on a rising tide or with swell
+- **Access:** Fingal Bay car park / Barry Park; free
+- **Verdict:** ⏭️ **Optional** — skip it if you're keeping Day 1 short
+
+**Drive Fingal Bay → Nelson Bay: ~10 min.**
+
+---
+
+### [Nelson Bay _(optional)_](https://www.google.com/search?tbm=isch&q=Nelson+Bay+Port+Stephens+marina)
+
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Nelson_Bay.jpg?width=400" width="400" alt="Nelson Bay, Port Stephens">\
+[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Nelson+Bay+Port+Stephens+marina)
+
+Port Stephens' main town and marina — boats, boardwalks, pelicans and cafés, looking out across the bay. A relaxed wander and a good **people/street** stop.
+
+- **Photo style:** marina boats and masts, boardwalk life, reflections, pelicans and waterfront crowds
+- **Best time:** late afternoon (boats back in, soft light)
+- **Access:** Nelson Bay foreshore / d'Albora Marina; parking in town
+- **Verdict:** ⏭️ **Optional** — a lovely wander if you go
+
+**Drive Nelson Bay → Gan Gan Lookout: ~10 min.**
+
+---
+
+### [Gan Gan Lookout — Sunset _(optional)_](https://www.google.com/search?tbm=isch&q=Gan+Gan+Lookout+Port+Stephens)
+
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gan_Gan_Lookout_(Viewing_Northeast)_-_panoramio.jpg?width=400" width="400" alt="Gan Gan Lookout, Port Stephens">\
+[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Gan+Gan+Lookout+Port+Stephens)
+
+The **drive-up lookout** over the whole of Port Stephens, and your **Day 1 sunset**. Facing broadly west/south-west over the bay and islands, it catches the last light beautifully — a far better sunset angle than the east-facing coast.
+
+- **Photo style:** golden-hour panorama over the bay, islands and boats, layered headlands, silhouette foregrounds
+- **Best time:** 🌇 **sunset 5:55 pm** — arrive by ~5:45 pm
+- **Access:** **Gan Gan Lookout, Lily Hill Rd, Nelson Bay NSW 2315** — sealed road to the car park
+- **Verdict:** ⏭️ **Optional — the Day 1 finale if you go**
+
+**Drive Gan Gan → Lambton Park Hotel: ~1 hr.** Check in ~7:30 pm.
+
+---
+
+### Check-In — Lambton Park Hotel
+
+**Lambton Park Hotel** — 19A Morehead St, Lambton NSW 2299 · 📞 (02) 4956 1376. A friendly neighbourhood pub with rooms, ~10–15 min to all the Newcastle coast spots.
+
+- **Arrive ~7:30 pm** (after the Port Stephens sunset) — check in and drop your bags
+- **Parking:** on-site / street parking (free)
+- **Verdict:** ✅ **Your overnight base**
+
+---
+
+### Evening — Dinner
+
+Dinner at the **Lambton Park Hotel** bistro (easy after the long day) or a short drive to **Darby Street** — see [Food](#food--coffee--budget-lunch--dinner). Early night; Day 2 starts before dawn.
 
 ---
 
 ## Day 2 — Sunday
 
-> **Leave 5:00 am** → **Fingal Bay sunrise + rock shelf** → **Zenith Beach** → breakfast → **Gan Gan (optional)** → **back to Morpeth (check out)** → **south-bound stop** → **Strathfield**
+> **Catherine Hill Bay sunrise** → **back to Lambton (check out)** → **Memorial Walk** → **Bogey Hole (low tide)** → **King Edward Park Lookout** → breakfast → **Strathfield**
 
 ### Sun & Tide Planning (Day 2)
 
@@ -256,264 +288,241 @@ A short natural headland stretch between Bar Beach and Dixon Park — **rock pla
 | ------------------- | ------------- |
 | Sunrise             | 6:28 am       |
 | Sunset              | 6:57 pm       |
-| Morning golden hour | ~6:30–7:30 am |
+| Morning golden hour | ~6:30–7:45 am |
 
-**Tides — Sun 4 Oct 2026 (Port Stephens / Newcastle, approx., AEDT):**
+**Tides — Sun 4 Oct 2026 (Newcastle, approx., AEDT):**
 
-|      | Port Stephens        | Newcastle            |
-| ---- | -------------------- | -------------------- |
-| Low  | **8:34 am (0.22 m)** | **8:51 am (0.25 m)** |
-| High | 3:18 pm (1.26 m)     | 3:34 pm (1.16 m)     |
-| Low  | 10:25 pm (−0.01 m)   | 10:41 pm (−0.01 m)   |
+|        | Time                 |
+| ------ | -------------------- |
+| **Low** | **8:51 am (0.25 m)** |
+| High   | 3:34 pm (1.16 m)     |
+| Low    | 10:41 pm (−0.01 m)   |
 
-> 🌄 **This is the light moment of the trip:** a **coastal sunrise at Fingal Bay** (east-facing), with the **morning low (~8:34 am)** exposing the **rock shelf** right after. Plan: **leave Morpeth at 5:00 am** (~1 hr drive) to be in place ~6:00 am for the 6:28 am sunrise, then **come back to Morpeth to check out** and head south. **Note the 2 am clock change** — sunrise is at 6:28 am AEDT.
+> 🌄 **The light of the trip:** **sunrise at Catherine Hill Bay** — the long jetty into an east-facing sea — then back to check out, and a linear run **north up the Newcastle coast**, with the **~8:51 am low tide** for the **Bogey Hole rock pool**.
 
 **Day 2 flow:**
 
 ```
-5:00 am          Depart Morpeth (pre-dawn, ~1 hr drive)
-6:00–6:28 am     Arrive Fingal Bay — sunrise 6:28 am
-6:30–8:45 am     Fingal Bay — sunrise, spit + Point Stephens, rock shelf (low ~8:34 am)
-8:45–9:10 am     Zenith Beach (12 min away)
-9:15–10:00 am    Breakfast — Shoal Bay / Nelson Bay
-10:00–10:30 am   Gan Gan Lookout (optional drive-up)
-10:30–11:30 am   Drive back to Morpeth (~1 hr)
-11:30–11:50 am   Check out — The Royal Hotel Morpeth
-11:50 am         Depart Morpeth → south (toll-free)
-1:30–2:45 pm     Optional south-bound stop + lunch — The Skillion (Terrigal) / Catherine Hill Bay
-~4:30–5:30 pm    Arrive Strathfield
+5:15 am            Depart Lambton (50 min south)
+6:05–6:30 am       Arrive Catherine Hill Bay — sunrise 6:28 am
+6:30–7:45 am       Catherine Hill Bay — jetty + beach at sunrise
+7:45–8:40 am       Drive back to Lambton
+8:45–9:00 am       Check out — Lambton Park Hotel (load the car, take your bags)
+9:00–9:15 am       Drive to Newcastle
+9:15–9:50 am       Newcastle Memorial Walk — clifftop
+10:00–10:40 am     Bogey Hole — rock pool (low tide was 8:51 am)
+10:40–11:00 am     King Edward Park Lookout
+11:10 am–12:10 pm  Breakfast — Newcastle East / Darby Street
+12:30 pm           Depart → Strathfield (toll-free, ~2 hr)
 ```
 
-_Trim order if behind: Gan Gan first, then Zenith. Never trim the Fingal Bay sunrise or the rock shelf._
-
-> **Want to be back sooner?** Skip Gan Gan and keep breakfast quick → check out ~10:30 am. If you'd rather not drive ~2 hr for the round trip at all, the closest good sunrise is **Newcastle (Merewether Baths)**, ~40 min each way — but you'll have seen that coast on Day 1.
-
 ---
 
-### Pre-Dawn Drive — Sunrise Run
+### [Catherine Hill Bay — Sunrise](https://www.google.com/search?tbm=isch&q=Catherine+Hill+Bay+jetty+sunrise)
 
-**Drive Morpeth → Fingal Bay: ~65 km, ~1 hr (toll-free)** via Raymond Terrace / Nelson Bay Rd. **Leave at 5:00 am** to be in place before the **6:28 am** sunrise. Bring a jacket, a torch and water (and coffee if anywhere's open).
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Catherine_hill_bay_wharf_sunrise_(7185085512).jpg?width=400" width="400" alt="Sunrise at the Catherine Hill Bay jetty">\
+[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Catherine+Hill+Bay+jetty+sunrise)
 
----
+The main event — **first light over the sea** with the long **Wallarah Jetty** cutting across the frame. Yesterday's scout pays off.
 
-### [Fingal Bay — Sunrise & Rock Shelf](https://www.google.com/search?tbm=isch&q=Fingal+Bay+sunrise+Point+Stephens+lighthouse)
-
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Fingal_Bay_-_panoramio.jpg?width=400" width="400" alt="Fingal Bay, Port Stephens">\
-[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Fingal+Bay+sunrise+Point+Stephens+lighthouse)
-
-The sunrise spot: **Fingal Bay faces east/north-east** across the bay to the **sand spit and Point Stephens Lighthouse** — first light on the water, the spit and the headland is the best frame of the weekend. Then, as the tide bottoms out, the **rock shelf and tidal pools** open up.
-
-- **Photo style:** sunrise over the bay, the spit and lighthouse silhouette, rock-shelf and tidal-pool detail, wet-sand reflections, beachgoers and dogs
-- **Best time:** 🌅 **sunrise ~6:28 am**, then the **low ~8:34 am** for the rock shelf
-- **Safety:** do **not** cross the Fingal Spit on a rising tide or with swell — shoot it from Barry Park instead
-- **Access:** Fingal Bay car park / Barry Park; free
-- **Crowds:** quiet at dawn; busier later
+- **Photo style:** sun rising over the horizon, jetty as a leading line, silhouette and reflection, long-exposure water, wet-sand foregrounds
+- **Best time:** 🌅 **sunrise ~6:28 am** — arrive by **6:10 am** to set up
+- **Access:** Catherine Hill Bay beach car park (off Flowers Drive); short walk onto the sand
+- **⚠️ Jetty note:** structurally unsound and **scheduled for demolition** — **shoot from the beach** (no climbing on the jetty)
 - **Verdict:** ✅ **Must-go — the headline light of the trip**
 
-**Drive Fingal Bay → Zenith Beach: ~12 min.**
+**Drive Catherine Hill Bay → Lambton Park Hotel: ~50 min.**
 
 ---
 
-### [Zenith Beach](https://www.google.com/search?tbm=isch&q=Zenith+Beach+Shoal+Bay+NSW)
+### Back to Lambton — Check Out
 
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Zenith_Beach_-_panoramio.jpg?width=400" width="400" alt="Zenith Beach, Shoal Bay">\
-[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Zenith+Beach+Shoal+Bay+NSW)
+**Drive Catherine Hill Bay → Lambton: ~50 min.** **Check out of Lambton Park Hotel (~8:45 am)**, load the car, and head back to the coast with everything packed — you won't return here.
 
-A tiny, dramatic beach tucked under the Tomaree headland — **sheer rock and swell** framing a sliver of sand. A quick, beautiful stop between Fingal Bay and breakfast.
-
-- **Photo style:** headland shapes framing the bay, rock and swell, early morning mood and shadow detail
-- **Best time:** early morning (east-facing; before the sun climbs)
-- **Access:** small car park off Shoal Bay Rd; short walk down
-- **Crowds:** usually quiet (unpatrolled)
-- **Verdict:** ✅ **Must-go (quick)** — a 20-min framing stop
+**Drive Lambton → Newcastle (Memorial Walk): ~12 min.**
 
 ---
 
-### Breakfast — Shoal Bay / Nelson Bay
+### [Newcastle Memorial Walk](https://www.google.com/search?tbm=isch&q=Newcastle+Memorial+Walk+Anzac)
 
-A proper, relaxed breakfast on the water before the drive back — see [Food](#food--coffee--budget-lunch--dinner) for cafes and bakeries in Shoal Bay and Nelson Bay.
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Newcastle_Memorial_Walk,_December_2025_01.jpg?width=400" width="400" alt="Newcastle Memorial Walk, NSW">\
+[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Newcastle+Memorial+Walk+Anzac)
 
----
+Your requested clifftop walk — a 450 m elevated walkway between **Strzelecki Lookout** and Bar Beach, with the coastline running north to Nobbys.
 
-### [Gan Gan Lookout _(optional)_](https://www.google.com/search?tbm=isch&q=Gan+Gan+Lookout+Port+Stephens)
-
-<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gan_Gan_Lookout_(Viewing_Northeast)_-_panoramio.jpg?width=400" width="400" alt="Gan Gan Lookout, Port Stephens">\
-[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Gan+Gan+Lookout+Port+Stephens)
-
-A **drive-up** lookout over the whole of Port Stephens — bay, islands, boats and layered headlands. It's right by Nelson Bay, so it's a small detour before you turn back toward Morpeth.
-
-- **Photo style:** panoramic bay and islands, boat trails, layered headlands
-- **Best time:** mid-morning light works well here
-- **Access:** Gan Gan Rd, Nelson Bay — sealed road to the car park; short flat path to the platform
-- **Verdict:** ⏭️ **Optional** — add it only if you're running to plan
+- **Photo style:** the walkway as a leading line, layered coastline north to Nobbys, silhouettes at the rail, wide landscape frames
+- **Best time:** morning (soft light, few people)
+- **Access:** Strzelecki Lookout, off Scenic Drive / Bar Beach; free, open 24 hours
+- **Verdict:** ✅ **Must-go** — the big coastal view
 
 ---
 
-### Back to Morpeth — Check Out
+### [Bogey Hole](https://www.google.com/search?tbm=isch&q=Bogey+Hole+Newcastle+NSW)
 
-**Drive Port Stephens → Morpeth: ~50 km, ~1 hr (toll-free).** Arrive back around **11:30 am**, **check out** of The Royal Hotel Morpeth (~11:45 am), load the car and point it south.
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bogey_Hole_in_Newcastle.jpg?width=400" width="400" alt="The Bogey Hole, Newcastle — ocean rock pool">\
+[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=Bogey+Hole+Newcastle+NSW)
+
+A **rock pool** cut into the sandstone at the foot of King Edward Park — the most photogenic pool on the coast. Sunday's **~8:51 am low tide** leaves the rock platform and pool at their best.
+
+- **Photo style:** sandstone texture, water surging over the rim, long-exposure wash (ND filter), bathers, silhouettes against the cliffs
+- **Best time:** 🌊 **calm swell, low–mid tide** — around **10:00–10:40 am** once you arrive from the sunrise
+- **Access:** steps down from King Edward Park / Shortland Esplanade; free
+- **Safety:** only enter in **calm, low–mid tide** — never in a big swell
+- **Verdict:** ✅ **Must-go** — tide-favourable this morning
 
 ---
 
-### South-Bound Stop _(optional)_
+### [King Edward Park Lookout](https://www.google.com/search?tbm=isch&q=King+Edward+Park+Lookout+Newcastle)
 
-On the way home, pick **one** natural, scenic stop (they're all on or near the M1). Given the Sunday high tide (~3:18 pm), headland/beach stops work better than caves:
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/King_Edward_Park_Newcastle_NSW.jpg?width=400" width="400" alt="King Edward Park, Newcastle">\
+[_📷 Google Images_](https://www.google.com/search?tbm=isch&q=King+Edward+Park+Lookout+Newcastle)
 
-| Stop | Type | Why | Tide note |
-| ---- | ---- | --- | --------- |
-| **The Skillion, Terrigal** | Natural headland lookout | Drive-up coastal panorama over Terrigal — easy win | Any tide |
-| **Catherine Hill Bay** | Beach + rock platform | Surf, rock shelf and a photogenic sweep of coast | Works at most tides |
-| **Norah Head** | Rock platform | Wave-washed rock platform and coastal drama | Best at mid/low tide |
+Right above the Bogey Hole — grassy **clifftop parkland** with lookouts over the ocean and down to the pool.
 
-> Pick **one** — adding more turns a relaxed drive home into a rush. **The Skillion** is the easiest (drive-up, no walking), and it's directly on the south-bound run.
+- **Photo style:** clifftop panorama, coastline and rock shelf, the Bogey Hole from above, people on the grass
+- **Best time:** morning
+- **Access:** King Edward Park, Newcastle East; free, drive-up
+- **Verdict:** ⚡ **Go if time** — 2 minutes from the Bogey Hole
+
+---
+
+### Breakfast
+
+A relaxed breakfast in **Newcastle East** or on **Darby Street** — see [Food](#food--coffee--budget-lunch--dinner).
 
 ---
 
 ### Return drive — → Strathfield
 
-**Drive Terrigal / Central Coast → Strathfield: ~1 hr 30 min–2 hr.** Join the M1 south; to stay **toll-free**, exit at **Pennant Hills Rd** before NorthConnex (or switch on **"Avoid tolls"** in Google Maps). Home by early evening.
+**Drive Newcastle → Strathfield: ~160 km, ~2 hr (toll-free).** Join the M1 south; to stay **toll-free**, exit at **Pennant Hills Rd** before NorthConnex (or enable **"Avoid tolls"**). Home by mid-afternoon.
 
 ---
 
 ## Photography Opportunities — Shot List
 
-Genres: **[L]** landscape · **[P]** people · **[S]** street · **[D]** detail/macro. All natural/scenic — no memorial, historic or museum stops.
+Genres: **[L]** landscape · **[P]** people · **[S]** street · **[D]** detail/macro.
 
 | Spot | Genres | What to shoot | Best light / tide |
 | ---- | ------ | ------------- | ----------------- |
-| Bathers Way | L · P · S | Rock platforms, cliffs, walkers, surfers | **Morning** (first on Day 1) |
-| Bogey Hole (rock pool) | L · P | Rock pool, surging water, bathers, cliff line | Calm, low–mid tide |
-| Merewether Ocean Baths | L · P | Symmetry, clean pool lines, reflections, swimmers | Morning / clean afternoon |
-| Bar Beach & Dixon Park headland | L | Rock platform foregrounds, swell and spray | Morning |
-| Mount Sugarloaf (optional) | L | Panoramic Hunter valley, sunset, ridgelines | **Sunset ~5:57 pm** |
-| **Fingal Bay** | L · P | **Sunrise**, spit + lighthouse, rock shelf, pools | **Sunrise 6:28 am + low 8:34 am** |
-| Zenith Beach | L | Headland framing, mood, rock + swell | Early morning |
-| Gan Gan Lookout | L | Sweeping bay, islands, boats | Mid-morning |
-| The Skillion / Catherine Hill Bay | L | Headland panorama, rock shelf, surf | Afternoon |
+| **Catherine Hill Bay jetty** | L · P | **Sunrise**, jetty leading line, silhouette + reflection | 🌅 **Sun 6:28 am** (scout Sat 10:45 am) |
+| Nobbys Beach & Breakwall | L · P | Breakwall + lighthouse, surfers, harbour mouth | Midday |
+| Newcastle Beach | P · L | Surf, beachgoers, pavilion | Midday |
+| Newcastle Ocean Baths | L · P | Pool geometry, pavilion, swimmers | Midday |
+| Darby Street | S · P | Café life, shopfronts, lunch details | Lunchtime |
+| **Fingal Bay** | L · P | Rock shelf, spit + lighthouse, bay panorama | Afternoon (tide mid–high) |
+| **Nelson Bay** | P · S · L | Marina boats, boardwalk life, pelicans, reflections | Late afternoon |
+| **Gan Gan Lookout** | L | **Sunset over the bay**, islands, headlands | 🌇 **Sat 5:55 pm** |
+| Newcastle Memorial Walk | L · P | Walkway leading line, coastline to Nobbys | Morning |
+| Bogey Hole | L · P | Rock pool, surging water, bathers, cliffs | 🌊 **Low ~8:51 am, calm** |
+| King Edward Park Lookout | L | Clifftop panorama, coastline and rock shelf | Morning |
 
-**Detail/macro [D]:** rock-pool life at the Bogey Hole and the Fingal shelf (barnacles, anemones, seaweed, shells); ripple patterns and wet-sand reflections at Fingal and the Newcastle beaches; water reflections in the ocean baths.
+**Detail/macro [D]:** rock-pool life at the Bogey Hole and Fingal Bay; ripple patterns and wet-sand reflections at Catherine Hill Bay; marina reflections at Nelson Bay.
 
 **Light windows (Sat 3 – Sun 4 Oct):**
 
 | Window | Time | Best for |
 | ------ | ---- | -------- |
-| Sunrise | Sat 5:29 am · Sun 6:28 am (AEDT) | **Sun 4 Oct at Fingal Bay**; Newcastle coast (Sat) |
-| Soft morning | ~6–8 am | Rock pools, cliffs, town streets |
-| Clean overhead | 11 am–1 pm | Ocean-bath geometry, rock detail (ND filters) |
-| Golden hour | Sat ~5:10 pm · Sun ~6:20 pm | Mount Sugarloaf (Sat), south-bound stop (Sun) |
-| Sunset | Sat 5:57 pm · Sun 6:57 pm | Mount Sugarloaf / Morpeth (Sat) |
-| Blue hour | After sunset | Hunter River at Morpeth |
+| **Sunrise** | **Sun 6:28 am (AEDT)** | **Catherine Hill Bay jetty** |
+| Golden morning | ~6:30–7:45 am | Jetty, cliffs |
+| Low tide | Sun ~8:51 am | Bogey Hole |
+| Clean midday | 11 am–1 pm | Ocean baths, beaches |
+| Golden hour | ~5:10–5:55 pm | **Port Stephens / Gan Gan Lookout** |
+| **Sunset** | **Sat 5:55 pm** | **Gan Gan Lookout (over the bay)** |
 
-**Gear notes:** wide (16–35 mm) for headlands and the baths; 35/50 mm prime for street/people; **polariser + 3/6-stop ND** for water motion; **tripod** for the sunrise and long exposures; spare batteries + microfibre cloth for salt spray.
+**Gear notes:** wide (16–35 mm); 35/50 mm prime for street; **polariser + 3/6-stop ND**; **tripod** for sunrise/sunset; spare batteries + microfibre cloth.
 
-> 🎯 **Three signature frames not to miss:** ① **Fingal Bay at sunrise** with the spit and Point Stephens Lighthouse, ② the **Bogey Hole rock pool** in soft late-morning light, ③ the **sunset panorama from Mount Sugarloaf**.
+> 🎯 **Three signature frames:** ① **sunrise at the Catherine Hill Bay jetty**, ② **sunset over the bay from Gan Gan Lookout**, ③ the **Bogey Hole** at the low tide.
 
 ---
 
 ## Food & Coffee — Budget Lunch & Dinner
 
-> ⚠️ **Check Sunday/holiday hours before you go** — several Port Stephens kitchens close early on Sundays. Prices are indicative.
-
-### Morpeth & around (base)
-
-| Spot | Type | Where | Approx. |
-| ---- | ---- | ----- | ------- |
-| **The Royal Hotel Morpeth** | Pub bistro | 97 Swan St (your hotel) | $20–28 |
-| **Morpeth cafés & bakery** | Breakfast / coffee | Swan St strip | $8–20 |
-| **Maitland eateries** | Budget lunch/dinner | ~10 min away | $15–25 |
-
-### Newcastle (Day 1 lunch)
+> ⚠️ **Check Sunday hours** before you go. Prices are indicative.
 
 | Spot | Type | Where | Approx. |
 | ---- | ---- | ----- | ------- |
 | **Saddles, Mount White** | Bakery / breakfast | M1 at Mount White | $10–18 |
-| **Serambi** | Indonesian, cheap + delicious | 122 Darby St | $15–20 |
-| **The Etna** | Pizza / pasta | Darby St | $18–25 |
-| **Shams Afghan Kebab** | Kebabs | Newcastle CBD | $9–14 |
-| **Newy Burger Co** | Burgers | Hunter St area | $15–20 |
-| **Sunnyside Tavern / Minmi Hotel** | Pub lunch specials | Newcastle / Minmi | $15–20 |
+| **Darby Street cafés** | Brunch / lunch | Darby St, Cooks Hill | $12–24 |
 | **One Penny Black** | Coffee / brunch | 196 Hunter St | $15–22 |
 | **Estabar** | Coffee / gelato | Newcastle East (opp. beach) | $5–14 |
-
-### Port Stephens (Day 2 breakfast / lunch)
-
-| Spot | Type | Where | Approx. |
-| ---- | ---- | ----- | ------- |
-| **Bub's Famous Fish & Chips** | Fish & chips, takeaway | 1 Teramby Rd, on the water, Nelson Bay | $15–20 |
-| **Red Neds Gourmet Pies** | Pies | Nelson Bay | $8–11 |
-| **Essence Cafe** | Cheap cafe | Nelson Bay | $12–20 |
-| **The Little Nel** | Cafe / brunch | Nelson Bay | $15–24 |
-| **Nelson Bay Golf Club** | Club bistro | Nelson Bay | $18–25 |
-| **Shoal Bay Country Club** | Bistro (good value) | Shoal Bay foreshore | $20–28 |
-| **The Marina Ice Creamery** | Dessert | Nelson Bay | $6–10 |
+| **Serambi** | Indonesian, cheap + delicious | 122 Darby St | $15–20 |
+| **Newy Burger Co** | Burgers | Hunter St area | $15–20 |
+| **Shams Afghan Kebab** | Kebabs | Newcastle CBD | $9–14 |
+| **Nelson Bay fish & chips / cafés** | Lunch / dinner | Nelson Bay foreshore (e.g. Bub's Fish & Chips) | $15–25 |
+| **Shoal Bay Country Club** | Bistro | Shoal Bay foreshore | $20–28 |
+| **Lambton Park Hotel** | Pub bistro | Your hotel | $20–28 |
 
 ---
 
 ## Accommodation — Confirmed Booking
 
-**The Royal Hotel Morpeth** — 97 Swan Street, Morpeth NSW 2321 · 📞 **(02) 4937 4336**
+**Lambton Park Hotel** — 19A Morehead Street, Lambton NSW 2299 · 📞 **(02) 4956 1376**
 
-|               | Details                                                        |
-| ------------- | -------------------------------------------------------------- |
-| **Check-in**  | Sat 3 Oct 2026, from ~2:00 pm (arriving ~3:00 pm)              |
-| **Check-out** | Sun 4 Oct 2026, **~11:45 am** (after the sunrise run)          |
-| **Nights**    | 1                                                              |
-| **Guests**    | 1 adult (solo)                                                 |
-| **Location**  | 97 Swan St, Morpeth NSW 2321 (Hunter River)                    |
-| **Facilities**| Restaurant, bar, garden, free WiFi                              |
+|               | Details                                             |
+| ------------- | --------------------------------------------------- |
+| **Check-in**  | Sat 3 Oct 2026, from ~2:00 pm (arriving ~7:30 pm)  |
+| **Check-out** | Sun 4 Oct 2026, **~8:45 am** (straight after the Catherine Hill Bay sunrise) |
+| **Nights**    | 1                                                   |
+| **Guests**    | 1 adult (solo)                                      |
+| **Location**  | 19A Morehead St, Lambton NSW 2299                   |
+| **Facilities**| Pub, bistro, free WiFi, parking                     |
 
-Central to the whole loop — a **~40 min drive to Newcastle** and **~1 hr to Fingal Bay**, so it works as a comfortable base for both a coast day and a coast sunrise.
+Placed for the whole loop — **~12 min to Newcastle East**, **~1 hr to Port Stephens** (Day 1 north), and **~50 min to Catherine Hill Bay** (Day 2 south).
 
-> **Tips:** ask for a **quiet room away from the bar**; park on Swan Street (free). Keep gear light for the pre-dawn run (you're coming back to pack). Tell reception you'll be out before dawn and back to check out late morning. If plans change, budget fallbacks near Port Stephens include **Seabreeze Hotel, Nelson Bay** (~8.2, ~$105–130) and **Admiral Nelson Motor Inn** (~$113–150).
+> **Tip:** keep gear light for the pre-dawn run. Ask for a **quiet room away from the pub**; tell them you'll be **out before dawn** and **back to check out ~8:45 am** (and that you may check in late on Saturday after Port Stephens).
 
 ---
 
 ## Master Stop List — All Places with Priority Ratings
 
-_Use this table to decide on the go. Must-go stops are the photography priorities; the rest can be trimmed. **All stops are natural/scenic.**_
-
-| #   | Place                                                                                                        | Day | Best light / tide                        | Priority      | Why                                                                          |
-| --- | ------------------------------------------------------------------------------------------------------------ | --- | ---------------------------------------- | ------------- | ---------------------------------------------------------------------------- |
-| 1   | [Saddles (Mount White)](https://www.google.com/search?tbm=isch&q=Saddles+Mount+White+bakery)                 | 1   | Breakfast ~9 am                          | ✅ Must-go    | The M1 breakfast stop — the first stop of Day 1                              |
-| 2   | [Bathers Way](https://www.google.com/search?tbm=isch&q=Bathers+Way+Newcastle)                                | 1   | **Morning** (first coast stop)           | ✅ Must-go    | Best **natural coast + people** stretch — cliffs, rock platforms             |
-| 3   | [Bogey Hole](https://www.google.com/search?tbm=isch&q=Bogey+Hole+Newcastle+NSW)                              | 1   | Calm, low–mid tide · late morning        | ✅ Must-go    | **Signature rock pool** — sandstone, surging water, bathers                  |
-| 4   | [Merewether Ocean Baths](https://www.google.com/search?tbm=isch&q=Merewether+Ocean+Baths)                   | 1   | Morning / clean early afternoon          | ✅ Must-go    | Huge ocean pool — lines, symmetry, reflections, swimmers                     |
-| 5   | [Bar Beach & Dixon Park headland](https://www.google.com/search?tbm=isch&q=Bar+Beach+Dixon+Park+Newcastle)   | 1   | Morning                                  | ⚡ Go if time | Natural rock-platform foregrounds and spray                                  |
-| 6   | [Mount Sugarloaf Lookout](https://www.google.com/search?tbm=isch&q=Mount+Sugarloaf+Lookout+Newcastle)        | 1   | **Sunset ~5:57 pm**                      | ⏭️ Optional   | Drive-up **mountain** panorama over the Hunter                              |
-| 7   | [Fingal Bay](https://www.google.com/search?tbm=isch&q=Fingal+Bay+sunrise+Point+Stephens+lighthouse)         | 2   | 🌅 **Sunrise 6:28 am + low ~8:34 am**     | ✅ Must-go    | **Headline light** — sunrise, spit + lighthouse, rock shelf                  |
-| 8   | [Zenith Beach](https://www.google.com/search?tbm=isch&q=Zenith+Beach+Shoal+Bay+NSW)                          | 2   | Early morning                            | ✅ Must-go    | Dramatic headland framing; mood over a flat beach                            |
-| 9   | [Gan Gan Lookout](https://www.google.com/search?tbm=isch&q=Gan+Gan+Lookout+Port+Stephens)                    | 2   | Mid-morning                              | ⏭️ Optional   | **Drive-up** panoramic bay                                                  |
-| 10  | [The Skillion, Terrigal](https://www.google.com/search?tbm=isch&q=The+Skillion+Terrigal)                    | 2   | Afternoon                                | ⚡ Go if time | Drive-up headland panorama on the way home                                   |
-| 11  | [Catherine Hill Bay](https://www.google.com/search?tbm=isch&q=Catherine+Hill+Bay+NSW)                       | 2   | Afternoon                                | ⏭️ Optional   | Rock shelf + surf on the way home                                           |
-| 12  | Anna Bay dune driving                                                                                        | —   | —                                        | ❌ Dropped    | Adventure sport — not wanted                                                 |
-| 13  | Seal Rocks / Sugarloaf Point                                                                                 | —   | —                                        | ❌ Out of range | ~3 h 20 m — too far                                                        |
+| #   | Place                                                                                                        | Day | Best light / tide                       | Priority      | Why                                                       |
+| --- | ------------------------------------------------------------------------------------------------------------ | --- | --------------------------------------- | ------------- | --------------------------------------------------------- |
+| 1   | [Saddles (Mount White)](https://www.google.com/search?tbm=isch&q=Saddles+Mount+White+bakery)                 | 1   | Breakfast ~9 am                         | ✅ Must-go    | The M1 breakfast stop                                     |
+| 2   | [Catherine Hill Bay jetty](https://www.google.com/search?tbm=isch&q=Catherine+Hill+Bay+jetty+sunrise)        | 1 · 2 | **Scout Sat & sunrise Sun 6:28**      | ✅ Must-go    | **Sunrise headline** — long jetty into an east-facing sea |
+| 3   | [Nobbys Beach & Breakwall](https://www.google.com/search?tbm=isch&q=Nobbys+Beach+Breakwall+Newcastle)        | 1   | Midday                                  | ✅ Must-go    | Breakwall + lighthouse; people/street                     |
+| 4   | [Newcastle Ocean Baths](https://www.google.com/search?tbm=isch&q=Newcastle+Ocean+Baths)                      | 1   | Midday                                  | ✅ Must-go    | Iconic ocean pool + pavilion                              |
+| 5   | [Darby Street](https://www.google.com/search?tbm=isch&q=Darby+Street+Newcastle+cafe)                         | 1   | Lunch                                   | ✅ Must-go    | Best café strip — food + street                           |
+| 6   | [Fingal Bay](https://www.google.com/search?tbm=isch&q=Fingal+Bay+Port+Stephens)                              | 1   | Afternoon                               | ⏭️ Optional   | Port Stephens rock shelf + spit + lighthouse (skip if short on time) |
+| 7   | [Nelson Bay](https://www.google.com/search?tbm=isch&q=Nelson+Bay+Port+Stephens+marina)                       | 1   | Late afternoon                          | ⏭️ Optional   | Marina, boardwalk, pelicans, boats                        |
+| 8   | [Gan Gan Lookout](https://www.google.com/search?tbm=isch&q=Gan+Gan+Lookout+Port+Stephens)                    | 1   | 🌇 **Sunset 5:55 pm**                   | ⏭️ Optional   | **Sunset over the bay** (if you go to Port Stephens)      |
+| 9   | [Newcastle Memorial Walk](https://www.google.com/search?tbm=isch&q=Newcastle+Memorial+Walk+Anzac)              | 2   | Morning                                 | ✅ Must-go    | Clifftop walk + coastline panorama                        |
+| 10  | [Bogey Hole](https://www.google.com/search?tbm=isch&q=Bogey+Hole+Newcastle+NSW)                              | 2   | 🌊 **Low ~8:51 am, calm**               | ✅ Must-go    | Rock pool at the favourable tide                          |
+| 11  | [Newcastle Beach](https://www.google.com/search?tbm=isch&q=Newcastle+Beach+NSW)                              | 1   | Midday                                  | ⚡ Quick stop | On the way to the ocean baths                             |
+| 12  | [King Edward Park Lookout](https://www.google.com/search?tbm=isch&q=King+Edward+Park+Lookout+Newcastle)      | 2   | Morning                                 | ⚡ Go if time | 2 min from the Bogey Hole                                 |
+| 13  | [Tomaree Head Summit](https://www.google.com/search?tbm=isch&q=Tomaree+Head+Summit+Port+Stephens)            | 1   | Sunrise/morning                         | ⏭️ Optional   | Port Stephens panorama — only if you have time            |
+| 14  | [Newcastle Foreshore / Honeysuckle](https://www.google.com/search?tbm=isch&q=Newcastle+Foreshore+Honeysuckle) | 1 | Sunset 5:57 pm                          | ⏭️ Optional   | Your sunset **if you skip Port Stephens**                 |
 
 ### Priority summary
 
-|                  | Count | What                                                                                     |
-| ---------------- | ----- | ---------------------------------------------------------------------------------------- |
-| ✅ Must-go       | **6** | Saddles (breakfast), Bathers Way, Bogey Hole, Merewether Baths, Fingal Bay (sunrise), Zenith Beach |
-| ⚡ Go if time    | **2** | Bar Beach headland, The Skillion (Terrigal)                                              |
-| ⏭️ Optional      | **3** | Mount Sugarloaf, Gan Gan Lookout, Catherine Hill Bay                                     |
-| ❌ Dropped / far | **2** | Anna Bay dune driving, Seal Rocks                                                        |
+|            | Count | What                                                                                                       |
+| ---------- | ----- | ---------------------------------------------------------------------------------------------------------- |
+| ✅ Must-go | **7** | Saddles, Catherine Hill Bay (scout + sunrise), Nobbys, Ocean Baths, Darby St, Memorial Walk, Bogey Hole |
+| ⚡ Quick   | **2** | Newcastle Beach, King Edward Park Lookout                                                                  |
+| ⏭️ Optional| **5** | Fingal Bay, Nelson Bay, Gan Gan Lookout, Tomaree Head, Newcastle Foreshore |
 
-> **Key light & tide check:** **Sat** — low 6:31 am, high 1:18 pm, low 8:26 pm; **shoot Newcastle's coast first** (morning light), Bogey Hole late morning on a calm mid tide, then Morpeth → **Mount Sugarloaf sunset (5:57 pm)**. **Sun** — leave Morpeth **5:00 am** for the **Fingal Bay sunrise (6:28 am)** and the **low (8:34 am)** for the rock shelf; breakfast, optional Gan Gan, **back to Morpeth to check out (~11:45 am)**, then south with one stop. Remember the **2 am clock change**.
+> **Key light & tide check:** **Sat** — coast/city by midday, then **Port Stephens (optional)** in the afternoon and **sunset at Gan Gan Lookout (5:55 pm)**. **Sun** — **Catherine Hill Bay sunrise 6:28 am (AEDT)**, **back to Lambton to check out (~8:45 am)**, then the **Memorial Walk**, the **Bogey Hole on the ~8:51 am low**, King Edward Park Lookout, breakfast, home. Remember the **2 am clock change**.
+
+---
+
+## Optional — Extra Ideas
+
+- **Tomaree Head Summit** (Port Stephens): a short, steep 1–1.5 hr return walk to 161 m for the best bay panorama — slot it into Day 1 only if you're ahead of time.
+- **Newcastle Foreshore / Honeysuckle**: the west-facing **sunset over the harbour** — do this instead of Port Stephens if you'd rather keep Day 1 short.
+- **Zenith Beach** (Port Stephens): a tiny dramatic cove near Fingal Bay — a quick 20-min add if you have time.
 
 ---
 
 ## Practical Notes
 
-- **One necessary return, otherwise one-way:** Day 1 runs Sydney → Newcastle → Morpeth; Day 2 runs out to Port Stephens for the sunrise and **back to Morpeth to check out** — then straight south. No other detours.
-- **Natural & scenic only:** no memorials, historic sites or museums; no forest or waterfall walks; no adventure sports.
-- **🚗 Toll-free routing:** Pennant Hills Rd → **M1 Pacific Motorway** → **Hunter Expressway** → Morpeth; return via the M1 and exit at Pennant Hills Rd before NorthConnex (or enable **"Avoid tolls"** in Google Maps). No tolls anywhere north of Sydney.
-- **Tides:** Bogey Hole ≈ **calm, low–mid tide**; **Fingal Bay rock shelf ≈ low tide (~8:34 am Sunday)**. Do **not** cross the **Fingal Spit** on a rising tide or with swell.
-- **Time change:** **Daylight Saving starts 2 am Sunday 4 Oct 2026** — sunrise is at **6:28 am AEDT**, so leave Morpeth at **5:00 am**.
-- **Weather:** early spring on the coast — mild (roughly 12–24°C), possible coastal cloud and wind. Check [BOM — Newcastle](http://www.bom.gov.au/nsw/forecasts/newcastle.shtml) and [BOM — Port Stephens](http://www.bom.gov.au/nsw/forecasts/portstephens.shtml) before leaving.
-- **Driving:** the M1 is sealed and easy. **Day 2 is ~5 hr of driving** (the sunrise return to Morpeth plus the run home) — so plan the south-bound stop as *one* only, and keep the pace steady.
-- **Fuel:** plenty on the M1, at Morpeth/Maitland, Newcastle and Nelson Bay. Fuel up in Nelson Bay or Raymond Terrace before the run south.
+- **Two big days, one long one:** **Day 1 is the big driving day** (~5 hr, because Port Stephens is ~1 hr north of Newcastle) — but it rewards you with the bay sunset. Day 2 is ~4 hr 30 min including the sunrise return.
+- **Toll-free:** map links use **`avoid=tolls`**; the M1 and Hunter Expressway are toll-free.
+- **Tides:** **Bogey Hole ≈ calm, low–mid tide** (Sunday ~8:51 am low); **Fingal Bay shelf ≈ low tide** (Saturday is mid–high, so a partial shelf).
+- **Time change:** **Daylight Saving starts 2 am Sunday 4 Oct 2026** — sunrise is **6:28 am AEDT**, so leave Lambton ~5:15 am.
+- **⚠️ Catherine Hill Bay jetty:** structurally unsound and **scheduled for demolition** — shoot from the beach (no climbing).
+- **Weather:** early spring — mild (roughly 12–24°C), possible coastal wind. Check [BOM — Newcastle](http://www.bom.gov.au/nsw/forecasts/newcastle.shtml) and [BOM — Port Stephens](http://www.bom.gov.au/nsw/forecasts/portstephens.shtml) before leaving.
+- **Fuel:** plenty on the M1 and through Newcastle/Nelson Bay; fill before the pre-dawn run.
 - **What to bring:** sturdy shoes for rock platforms, sunscreen, water, warm layer + torch for the sunrise, tripod, polariser + ND filter, spare batteries, microfibre cloth.
-- **Phone signal:** good in towns; patchy on some headlands — download offline maps before leaving.
-- **Budget:** the trip is free except fuel, food and one night's accommodation — **no park fees, no permits, no tolls**.
+- **Budget:** free except fuel, food and one night's accommodation — **no park fees, no permits, no tolls**.
 
 ---
 
@@ -521,32 +530,34 @@ _Use this table to decide on the go. Must-go stops are the photography prioritie
 
 ### Official / Practical
 
-| Resource                          | Link                                                                                                                       | What it's for                                       |
-| --------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------- |
-| City of Newcastle — Bathers Way   | [newcastle.nsw.gov.au](https://newcastle.nsw.gov.au/explore/things-to-do/walking-and-cycling/bathers-way)                  | Walk map, distances, access points                  |
-| City of Newcastle — Ocean Baths   | [newcastle.nsw.gov.au](https://newcastle.nsw.gov.au/explore/recreation/beaches-and-baths/ocean-baths)                      | Merewether baths hours, lifeguard times             |
-| Ocean Pools NSW — Bogey Hole      | [oceanpoolsnsw.net.au](https://oceanpoolsnsw.net.au/newcastle-bogey-hole-newcastle-nsw/)                                   | Access and safe-tide guidance                       |
-| Tides — Newcastle                 | [Tideschart](https://www.tideschart.com/Australia/New-South-Wales/Newcastle/)                                              | High/low times for the Bogey Hole window            |
-| Tides — Port Stephens             | [Tideschart](https://www.tideschart.com/Australia/New-South-Wales/Port-Stephens-Shire/Port-Stephens/)                      | High/low times for Fingal Bay & the spit            |
-| Sunrise/sunset — Sydney (Oct 2026) | [timeanddate.com](https://www.timeanddate.com/sun/australia/sydney?month=10&year=2026)                                     | Golden-hour & blue-hour windows                     |
-| BOM weather — Newcastle           | [bom.gov.au](http://www.bom.gov.au/nsw/forecasts/newcastle.shtml)                                                          | Wind, swell direction, rain before the shoot        |
-| The Royal Hotel Morpeth           | [Booking.com](https://www.booking.com/hotel/au/the-royal-morpeth.html)                                                     | Your confirmed accommodation                        |
-| Google Maps (Day 1 route)         | [🗺️ Day 1 — Google Map (toll-free)](https://www.google.com/maps/dir/?api=1&origin=Strathfield%20NSW%202135&destination=97%20Swan%20St%2C%20Morpeth%20NSW%202321&waypoints=Saddles%20Mount%20White%20NSW%202250%7CBathers%20Way%20Newcastle%20NSW%7CBogey%20Hole%20Newcastle%20East%20NSW%7CMerewether%20Ocean%20Baths%20NSW%202291%7C97%20Swan%20St%2C%20Morpeth%20NSW%202321%7CMount%20Sugarloaf%20Lookout%20Seahampton%20NSW%202286&travelmode=driving&avoid=tolls) | Turn-by-turn navigation with all waypoints |
-| Google Maps (Day 2 route)         | [🗺️ Day 2 — Google Map (toll-free)](https://www.google.com/maps/dir/?api=1&origin=97%20Swan%20St%2C%20Morpeth%20NSW%202321&destination=Strathfield%20NSW%202135&waypoints=Fingal%20Bay%20NSW%202315%7CZenith%20Beach%20Shoal%20Bay%20NSW%202315%7CGan%20Gan%20Lookout%2C%20Lily%20Hill%20Rd%2C%20Nelson%20Bay%20NSW%202315%7C97%20Swan%20St%2C%20Morpeth%20NSW%202321%7CCatherine%20Hill%20Bay%20NSW%202281%7CThe%20Skillion%20Terrigal%20NSW%202260&travelmode=driving&avoid=tolls) | Turn-by-turn navigation with all waypoints |
+| Resource                            | Link                                                                                                                       | What it's for                                  |
+| ----------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
+| City of Newcastle — Ocean Baths     | [newcastle.nsw.gov.au](https://newcastle.nsw.gov.au/explore/recreation/beaches-and-baths/ocean-baths)                      | Newcastle & Merewether baths hours             |
+| City of Newcastle — Bathers Way     | [newcastle.nsw.gov.au](https://newcastle.nsw.gov.au/explore/things-to-do/walking-and-cycling/bathers-way)                  | Coastal walk map (Nobbys → Merewether)         |
+| Ocean Pools NSW — Bogey Hole        | [oceanpoolsnsw.net.au](https://oceanpoolsnsw.net.au/newcastle-bogey-hole-newcastle-nsw/)                                   | Access and safe-tide guidance                  |
+| Tides — Newcastle                   | [Tideschart](https://www.tideschart.com/Australia/New-South-Wales/Newcastle/)                                              | High/low times for the Bogey Hole              |
+| Tides — Port Stephens               | [Tideschart](https://www.tideschart.com/Australia/New-South-Wales/Port-Stephens-Shire/Port-Stephens/)                      | High/low times for Fingal Bay                  |
+| Catherine Hill Bay jetty (Have Your Say) | [haveyoursay.nsw.gov.au](https://www.haveyoursay.nsw.gov.au/catherine-hill-bay-jetty)                                 | Jetty condition and demolition status          |
+| Visit NSW — Port Stephens           | [visitnsw.com](https://www.visitnsw.com/destinations/north-coast/port-stephens)                                            | Nelson Bay, Fingal Bay, Gan Gan info           |
+| Sunrise/sunset — Sydney (Oct 2026)  | [timeanddate.com](https://www.timeanddate.com/sun/australia/sydney?month=10&year=2026)                                     | Golden-hour & blue-hour windows                |
+| BOM weather — Newcastle             | [bom.gov.au](http://www.bom.gov.au/nsw/forecasts/newcastle.shtml)                                                          | Wind and rain before the shoot                 |
+| Lambton Park Hotel                  | [Booking.com](https://www.booking.com/hotel/au/lambton-park.html)                                                          | Your confirmed accommodation                   |
+| Google Maps (Day 1 route)           | [🗺️ Day 1 — Google Map (toll-free)](https://www.google.com/maps/dir/?api=1&origin=Strathfield%20NSW%202135&destination=Lambton%20Park%20Hotel%2C%2019A%20Morehead%20St%2C%20Lambton%20NSW%202299&waypoints=Saddles%20Mount%20White%20NSW%202250%7CCatherine%20Hill%20Bay%20NSW%202281%7CNobbys%20Beach%2C%20Newcastle%20NSW%7CDarby%20Street%2C%20Cooks%20Hill%20NSW%7CFingal%20Bay%20NSW%202315%7CNelson%20Bay%20NSW%202315%7CGan%20Gan%20Lookout%2C%20Lily%20Hill%20Rd%2C%20Nelson%20Bay%20NSW%202315&travelmode=driving&avoid=tolls) | Turn-by-turn navigation |
+| Google Maps (Day 2 route)           | [🗺️ Day 2 — Google Map (toll-free)](https://www.google.com/maps/dir/?api=1&origin=Lambton%20Park%20Hotel%2C%2019A%20Morehead%20St%2C%20Lambton%20NSW%202299&destination=Strathfield%20NSW%202135&waypoints=Catherine%20Hill%20Bay%20NSW%202281%7CLambton%20Park%20Hotel%2C%2019A%20Morehead%20St%2C%20Lambton%20NSW%202299%7CNewcastle%20Memorial%20Walk%2C%20NSW%7CBogey%20Hole%2C%20Newcastle%20East%20NSW%7CKing%20Edward%20Park%2C%20Newcastle%20NSW%202300&travelmode=driving&avoid=tolls) | Turn-by-turn navigation |
 
 ### Photography Blogs & Guides
 
-| Blog / Guide                       | Link                                                                                              | Why useful                                                     |
-| ---------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
-| Visit NSW — Port Stephens          | [visitnsw.com](https://www.visitnsw.com/destinations/north-coast/port-stephens)                   | Official tourism info, natural spots, sunrise locations       |
-| Visit Newcastle                    | [visitnewcastle.com.au](https://visitnewcastle.com.au/)                                           | City beaches, ocean baths and coastal walks                   |
-| Australian Photography             | [australianphotography.com](https://www.australianphotography.com/photo-tips/guide-to-seascape-photography) | Seascape technique — long exposures, ND filters, wave timing |
-| Love Central Coast                 | [lovecentralcoast.com](https://www.lovecentralcoast.com/)                                         | South-bound stop ideas (Terrigal, Norah Head, the lakes)      |
+| Blog / Guide            | Link                                                                                              | Why useful                                                     |
+| ----------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
+| Visit Newcastle         | [visitnewcastle.com.au](https://visitnewcastle.com.au/)                                           | Beaches, ocean baths, coastal walks, food                     |
+| Visit NSW — Newcastle   | [visitnsw.com](https://www.visitnsw.com/destinations/north-coast/newcastle)                       | Official tourism info and events                              |
+| Australian Photography  | [australianphotography.com](https://www.australianphotography.com/photo-tips/guide-to-seascape-photography) | Seascape technique — long exposures, ND filters, wave timing |
+| Love Central Coast      | [lovecentralcoast.com](https://www.lovecentralcoast.com/)                                         | Catherine Hill Bay / Lake Macquarie area info                 |
 
 ### Image Sources
 
-Embedded photographs are sourced from [Wikimedia Commons](https://commons.wikimedia.org/) under free licences via the **Special:FilePath** endpoint (`?width=400`), matching the other trip files. No free image is available for **Mount Sugarloaf**, so that spot uses a Google Images link only. Click any location heading to open a **Google Images search** for that specific place.
+Embedded photographs are sourced from [Wikimedia Commons](https://commons.wikimedia.org/) under free licences via the **Special:FilePath** endpoint (`?width=400`), matching the other trip files. No free image exists for **Darby Street** or **Saddles**, so those use Google Images links only. Click any location heading to open a **Google Images search** for that specific place.
 
 ---
 
-> **Final note:** A natural-and-scenic 2-day trip, toll-free the whole way. **Day 1:** breakfast at **Saddles (Mount White)**, then the **Newcastle coast in the morning light** — **Bathers Way** → **Bogey Hole** → **Merewether Ocean Baths** — then check in at **Morpeth** and drive up **Mount Sugarloaf** for the **sunset** (5:57 pm) before dinner at the hotel. **Day 2:** leave at **5:00 am** for the **Fingal Bay sunrise (6:28 am)** and the **rock shelf at the ~8:34 am low**, a quick look at **Zenith Beach**, breakfast on the water, optional **Gan Gan Lookout**, then **back to Morpeth to check out**, and one scenic south-bound stop (The Skillion or Catherine Hill Bay) on the way home. Six must-go stops, a handful of easy optionals — check the tide, remember the clock change, and enjoy the coast.
+> **Final note:** A 2-day Newcastle **and Port Stephens** trip from a **Lambton Park Hotel** base, toll-free throughout. **Day 1:** breakfast at **Saddles**, a **daylight scout of the Catherine Hill Bay jetty**, the **Newcastle East** coast (**Nobbys**, **Newcastle Beach**, **Ocean Baths**), lunch on **Darby Street**, then **optionally north to Port Stephens** — **Fingal Bay**, **Nelson Bay**, and the **Gan Gan Lookout sunset (5:55 pm)** — before checking in at Lambton. **Day 2:** back to **Catherine Hill Bay for the sunrise**, return to **check out**, then the **Memorial Walk**, the **Bogey Hole on the low tide**, **King Edward Park Lookout**, breakfast, and home. Seven must-go stops, five optional — check the tide, remember the clock change, and take your time.

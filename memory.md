@@ -175,3 +175,38 @@ This file stores a persistent record of our conversations, decisions, preference
   - Driving: Day 1 ~3h30m; Day 2 ~5h (incl. sunrise return).
   - **Saddles (Mount White) breakfast restored** to Day 1 (was dropped by mistake during the reorder). Day 1 now: depart 8:00 → **Saddles breakfast ~9:00** → Newcastle coast (Bathers Way → Bogey Hole → Merewether) → Morpeth check-in → Mount Sugarloaf sunset → dinner. Day 1 map updated to include Saddles.
   - **Google Map links converted to the Maps URL API with `avoid=tolls`** (e.g. `https://www.google.com/maps/dir/?api=1&origin=...&destination=...&waypoints=...&travelmode=driving&avoid=tolls`) so toll avoidance is built into the link — no manual toggle and no fake Pennant Hills Rd waypoint. Waypoints joined with `%7C`.
+
+---
+
+## Session 7 — 2026-09-30 (hotel moved to Lambton Park Hotel; Newcastle-focused redesign)
+- **New hotel: Lambton Park Hotel** — 19A Morehead St, Lambton NSW 2299 · (02) 4956 1376 · Booking ~7.8 (309 reviews). ~10 min to Merewether, ~12 min to Newcastle East, ~12 min to the Foreshore.
+- **New places the user wants (from their WhatsApp list):** Memorial Walk, King Edward Park Lookout, Newcastle Beach, Newcastle Ocean Baths, Nobbys Beach, Darby Street, Merewether Ocean Baths, Merewether Beach, Newcastle Forehore. (Memorial Walk re-added despite the earlier "no memorials" rule — user explicitly requested it.)
+- **User guidance:** don't need to cover all; remove uninteresting ones; **no rush — few places, enjoy them.**
+- **Redesigned `Newcastle & Port Stephens Trip.md` as a Newcastle-focused relaxed planner** (file kept, title now "Newcastle Trip — Final Planner"):
+  - **Day 1 (Sat):** Strathfield → Saddles (Mount White) breakfast → **Nobbys Beach → Newcastle Beach → Newcastle Ocean Baths** → **Darby Street** lunch/street → **Lambton Park Hotel** check-in → **Newcastle Foreshore / Honeysuckle sunset** (west-facing; replaces Mount Sugarloaf) → dinner.
+  - **Day 2 (Sun):** **Merewether Beach + Ocean Baths sunrise (6:28 am AEDT)** → **Memorial Walk** → **Bogey Hole** at the **~8:51 am low tide** (calm) → **King Edward Park Lookout** → breakfast → check out Lambton → Strathfield.
+  - Dropped: Bar Beach (overlaps), Mount Sugarloaf (wrong aspect), **Port Stephens deferred** (1 hr north of Lambton — moved to an "optional extension" section).
+  - All new spots have embedded Wikimedia images (Special:FilePath, verified 200) + Google Images links, except Darby Street/Saddles (no free image → link only).
+- **File name note:** file is still `Newcastle & Port Stephens Trip.md` though the trip is now Newcastle-only — offered to rename to `Newcastle Trip.md`.
+- **UPDATE 2026-10-01 — Catherine Hill Bay added:** user recalled the "long jetty" place and confirmed it should be the **Day 2 sunrise** spot.
+  - **Catherine Hill Bay** (Wallarah Jetty, Lake Macquarie) = long coal jetty into an **east-facing** sea → **sunrise**. ⚠️ Jetty is **structurally unsound and scheduled for demolition** — never climb on it; shoot from the beach.
+  - **Also added as a Day 1 daylight scout** (the user asked) — it sits **on the drive from Sydney to Newcastle**, so it's a no-detour stop for a recce before the sunrise.
+  - New Day 2: Lambton → **Catherine Hill Bay sunrise (6:28 am)** → north to **Memorial Walk** → **Bogey Hole (low ~8:51 am)** → **King Edward Park Lookout** → breakfast → Lambton check-out → Strathfield.
+  - Day 1 now also includes **Merewether Beach & Ocean Baths** (afternoon) and the Catherine Hill Bay scout; maps updated (both days include Catherine Hill Bay); added a Wikimedia sunrise-at-the-jetty image (verified 200).
+  - Reminder note: **Long Jetty (Central Coast, Tuggerah Lake)** is the long jetty but faces **west → sunset**, so it was not used for sunrise.
+- **UPDATE 2026-10-01 (later) — Port Stephens kept as an on-the-day optional add-on:**
+  - User: "I'm not going to climb the jetty, I will be taking photos from the beach" → jetty wording updated to a **beach shoot** (no climbing).
+  - User wanted Port Stephens **kept in the plan** but as something they can **skip on the day**. Added **"Optional add-on — Port Stephens (skip if you can't make it)"** notes to **both** Day 1 and Day 2 flow sections, plus full spot sections (Fingal Bay, Zenith Beach, Gan Gan Lookout, Tomaree) with images. Master Stop List row updated to ⏭️ Optional.
+  - Confirmed the **Lambton Park Hotel** IS in the doc (meta, check-in/check-out sections, accommodation table, references). User couldn't see updates — re-opened the file via browser preview.
+  - File H1 restored to **"Newcastle & Port Stephens Trip — Final Planner"** to match the filename.
+- **UPDATE 2026-10-01 (later still) — Day 2 checkout moved to after the sunrise:**
+  - User: "from Catherine Hill Bay I'll back to the hotel checkout and then continue rest of the trip."
+  - **New Day 2:** Lambton → **Catherine Hill Bay sunrise (6:28)** → **back to Lambton Park Hotel (check out ~8:45)** → Newcastle Memorial Walk → Bogey Hole (low ~8:51) → King Edward Park Lookout → breakfast → home.
+  - Updated: Day 2 flow/timeline, Day 2 Google Map (Lambton now appears as the **first waypoint** after Catherine Hill Bay), TOC order, new **"Back to Lambton — Check Out"** section, removed the old end-of-day checkout section, accommodation check-out time (**~8:45 am**), key-tide check and final note.
+- **UPDATE 2026-10-01 (final) — Port Stephens added to Day 1 as an OPTIONAL leg (in plan + map):**
+  - User: "Mark it as optional but do add it... Do add in the map as well. I think day one would be good."
+  - **Day 1 now includes (optional):** after Darby St lunch → **Fingal Bay → Nelson Bay → Gan Gan Lookout (sunset over the bay)** → then Lambton check-in (~7:30 pm).
+  - Kept **in the Day 1 Google Map** (waypoints: Saddles, Catherine Hill Bay, Nobbys, Darby St, Fingal Bay, Nelson Bay, Gan Gan).
+  - Marked **⏭️ Optional** everywhere (headings, verdicts, Day 1 flow `[optional]`, Master Stop List, priority summary). Priority summary now: **7 must-go, 2 quick, 5 optional**.
+  - Fixed a stray corrupted link in the Master Stop List (Memorial Walk URL had a stray CJK string) → `Newcastle+Memorial+Walk+Anzac`.
+  - Note: if they **skip** Port Stephens, the alternative Day 1 sunset is **Newcastle Foreshore / Honeysuckle** (west over the harbour).
