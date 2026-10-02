@@ -155,7 +155,6 @@ This file stores a persistent record of our conversations, decisions, preference
 - **Budget food:** Newcastle — Saddles (Mt White), One Penny Black, Estabar, Serambi (Darby St), The Etna, Shams Afghan Kebab, Newy Burger Co, pub lunch specials. Port Stephens — Bub's Famous Fish & Chips, Red Neds Pies, Essence Cafe, The Little Nel, Nelson Bay Golf Club, Shoal Bay Country Club.
 - **Final shape:** Day 1 = Saddles breakfast → Bogey Hole → Bathers Way + Memorial Walk → Merewether Baths → Shoal Bay (overnight, sunset). Day 2 = Tomaree (optional) → Zenith → Fingal Bay (low ~8:34 am) → long lunch → Gan Gan Lookout → home. 9 must-go; Tomaree + Norah Head optional; Anna Bay dunes + Seal Rocks dropped.
 - **Trip folder now:** `Blue Mountain Trip.md`, `South Coast Trip.md`, `Northern Sydney & Central Coast Trip.md` (alternates), `Newcastle & Port Stephens Trip.md` (final), `memory.md`, `SKILLS.md`, `Car.xlsx`.
-
 ---
 
 ## Session 6 — 2026-09-29 (Newcastle/Port Stephens planner revised: Morpeth base, toll-free, natural-only)
@@ -210,3 +209,49 @@ This file stores a persistent record of our conversations, decisions, preference
   - Marked **⏭️ Optional** everywhere (headings, verdicts, Day 1 flow `[optional]`, Master Stop List, priority summary). Priority summary now: **7 must-go, 2 quick, 5 optional**.
   - Fixed a stray corrupted link in the Master Stop List (Memorial Walk URL had a stray CJK string) → `Newcastle+Memorial+Walk+Anzac`.
   - Note: if they **skip** Port Stephens, the alternative Day 1 sunset is **Newcastle Foreshore / Honeysuckle** (west over the harbour).
+
+---
+
+## Session 8 — 2026-10-03 (Royal National Park — one-day trip)
+- User asked whether **Royal National Park** could be done as a **one-day trip** from Strathfield (morning start, home by ~9 pm, driving). Answer: **yes**.
+- **Created `Royal National Park Trip.md`** — set to **Sunday 4 October 2026**, depart Strathfield **8:00 am**, home ~9 pm. (I first drafted it for Sat 10 Oct; overwrote with the correct 4 Oct date.)
+- User asked for **walking trails with distances** and **parking spots** — both added (Walking Trails table + Parking table + per-spot parking lines).
+- **Key facts captured:**
+  - **DST starts 2:00 am Sun 4 Oct 2026** (clocks +1 h) → sunrise **6:28 am**, sunset **6:59 pm** (AEDT).
+  - Port Hacking tides Sun 4 Oct: **low ~8:48 am**, high ~3:31 pm, low ~10:37 pm → **daytime low is early morning; afternoon is high tide**.
+  - Park hours **7 am–8:30 pm**, **$12/vehicle/day**, Visitor Centre Audley 02 9542 0648. Deer-control closures are **Mon–Thu overnight** (Sunday fine).
+  - **Figure Eight Pools not practical this date** (needs mid-day low tide + low swell; would require leaving Sydney ~5:30 am) → marked optional/another-day.
+- **Route:** Strathfield → **Bald Hill Lookout (Stanwell Tops)** → **Otford Lookout** → **Garie Beach** → **Wattamolla** → **WALK Wattamolla → Eagle Rock & Curracurrong Falls (2.3 km each way)** → **Governor Game Lookout** → **sunset at Stanwell Tops (6:59 pm)** → dinner → home. Google Map link built with `avoid=tolls`.
+- Alternatives listed for other days: **Wedding Cake Rock** (Bundeena, fenced, 5 km return), **Karloo Pools** (Heathcote, 5 km return), Bundeena–Marley, Curra Moors, Bungoona.
+- Images: Wikimedia (Special:FilePath, verified) for Figure Eight Pools, Wedding Cake Rock, Wattamolla, Garie, Eagle Rock, Otford; **Bald Hill has no free Commons image** (Google Images link only).
+- **Trip folder now also includes:** `Royal National Park Trip.md`.
+
+### Update — RNP plan expanded (Bundeena side + user's extra spots)
+- User asked to add **Bundeena Beach, Jibbon Head, Shelley Beach** and "some other nice places".
+- Added the **Bundeena side** to the plan: **Horderns Beach + Bundeena village**, the **Jibbon Loop Track** (~5 km, ~2 hr, easy — Jibbon Beach → Jibbon Head → Shelley Beach → Aboriginal engravings), and **sunset over Port Hacking** (Bundeena faces **west** — a real sunset over water).
+- Confirmed **Wattamolla ↔ Bundeena is only ~25 min by car** (both branch off the main park road near Audley) — so both sides fit one day.
+- User asked if **Marley Beach, Wedding Cake Rock, Eagle Rock** are worth it "just to hang out alone":
+  - **Eagle Rock & Curracurrong** — best hangout (clifftop drama), 2.3 km each way from **Wattamolla**; cliff edges.
+  - **Marley Beach** — the true "be alone" spot (wild, empty, no facilities/patrols), ~4 km each way from **Bundeena Drive**; **don't swim** (rips).
+  - **Wedding Cake Rock** — worth seeing once but **fenced off** and a 10–15 min viewpoint (2.5 km each way from **Bundeena**), not a hangout; busy weekends.
+- Added all three to the file (Walking Trails table + sections + parking). Advised picking **one** long walk.
+- **Figure Eight Pools remains impractical for Sun 4 Oct** (daytime low ~8:48 am).
+- **UPDATE (later) — user can only start after 8:00 am; wants Figure Eight Pools at the right tide:**
+  - Confirmed **Sun 4 Oct does NOT work**: low ~8:48 am (8 am start → arrive pools ~11:30 am on a rising tide; evening low ~10:37 pm after park closes).
+  - **Shifted the plan to Sunday 11 October 2026** (low ~3:39 pm) — 8 am start *and* Figure Eight Pools at low tide. **Sat 10 Oct (low ~2:55 pm)** is an equal option. Added “Why the Date Changed” section.
+  - User wants: **breakfast in Bundeena** (Driftwood Cafe, Cafe Manna, Earth Thingz from 6 am) and to just “visit, sit, come back”.
+  - **Sunset answer: Bundeena, not Bald Hill** — Bundeena faces **west over Port Hacking** (sun sets over water); **Bald Hill faces east** → sunrise/afterglow only.
+  - New Day flow (Sun 11 Oct): 8 am depart → **Bundeena breakfast + Horderns Beach/village** (optional Jibbon stroll) → lunch → drive to **Garawarra Farm** → **Figure Eight Pools walk (6 km return) at the ~3:39 pm low** → back → **sunset at Bundeena (7:05 pm)** → dinner Cronulla → home ~9:30 pm.
+- **FINAL UPDATE (this session) — user settled on 8 am start + full "menu" format:**
+  - User: start **8 am from Strathfield**, **Bundeena breakfast first**, keep **Figure Eight Pools** in at its best time, **don't enter if water is high**, **map the car parks**, and in the detail give **walking/trekking distance + difficulty**; list **all** places so they can decide at run time what to skip.
+  - Rewrote `Royal National Park Trip.md` as a **menu-style planner** (date back to **Sun 4 Oct**, 8 am):
+    - New **"All Places — the Full Menu (parking + walking)"** table — every spot with its **parking** and **walk/trek distance + difficulty**.
+    - **Google Map rebuilt to point at CAR PARKS**: Bundeena → Wattamolla car park → Garie Beach car park → Garawarra Farm car park → Bald Hill car park.
+    - Per-place sections with **Walk / Parking / Difficulty / Verdict**, plus a **Suggested Core Route** (treat as menu).
+    - **Sunset = Bundeena** (west over Port Hacking); Bald Hill noted as sunrise-only.
+    - **Figure Eight Pools**: best time = low tide + low swell; **on 4 Oct the low is ~8:48 am** (too early after breakfast) → best done **10/11 Oct (afternoon low)**; explicitly "if the water is high, don't go down".
+    - Added: Jibbon Beach, Jibbon Head Loop (incl. Shelley Beach), Wedding Cake Rock, Marley Beach, Bonnie Vale, Wattamolla, Eagle Rock, Garie, lookouts, Karloo Pools.
+  - **FIX (user flagged confusion):** my "car park" waypoint names had reduced the map to only 5 dots. Restored **TWO maps**:
+    - **Map 1 — Full route (every place)** — all places as visible waypoints: Bundeena, Jibbon Beach, Wedding Cake Rock, Marley Beach, Bonnie Vale, Wattamolla, Garie, Figure Eight Pools, Bald Hill.
+    - **Map 2 — Car parks (parking version)** — same trip by car-park names for accurate nav (Bundeena ferry wharf, Jibbon St, Beachcomber Ave, Bundeena Drive car park, Wattamolla car park, Garie Beach car park, Garawarra Farm car park, Bald Hill car park).
+    - Both `avoid=tolls`. Also added a "How the maps work" note at the top of the file.
