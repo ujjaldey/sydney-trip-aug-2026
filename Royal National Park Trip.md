@@ -45,17 +45,19 @@
 ### 🗺️ Map 1 — Full route (every place)
 All the places in one link, so you can see the whole day and jump to any of them.
 
-➡️ **[Open Map 1 — Full route (every place)](https://www.google.com/maps/dir/?api=1&origin=Strathfield%20NSW%202135&destination=Strathfield%20NSW%202135&waypoints=Bundeena%20NSW%202230%7CJibbon%20Beach%2C%20Bundeena%20NSW%202230%7CWedding%20Cake%20Rock%2C%20Bundeena%20NSW%7CMarley%20Beach%2C%20Royal%20National%20Park%20NSW%7CBonnie%20Vale%20Beach%2C%20Bundeena%20NSW%202230%7CWattamolla%20picnic%20area%20NSW%7CGarie%20Beach%2C%20Royal%20National%20Park%20NSW%7CFigure%208%20Pools%20NSW%7CBald%20Hill%20Lookout%2C%20Stanwell%20Tops%20NSW%202508&travelmode=driving&avoid=tolls)**
+➡️ **[Open Map 1 — Full route (every place)](https://www.google.com/maps/dir/?api=1&origin=Strathfield%20NSW%202135&destination=Strathfield%20NSW%202135&waypoints=Bundeena%20NSW%202230%7CJibbon%20Beach%2C%20Jibbon%20Street%2C%20Bundeena%20NSW%202230%7CWedding%20Cake%20Rock%2C%20Bundeena%20NSW%7CMarley%20Beach%2C%20Royal%20National%20Park%20NSW%7CBonnie%20Vale%20Beach%2C%20Bundeena%20NSW%202230%7CWattamolla%20picnic%20area%20NSW%7CGarie%20Beach%2C%20Royal%20National%20Park%20NSW%7CFigure%208%20Pools%20NSW%7CBald%20Hill%20Lookout%2C%20Stanwell%20Tops%20NSW%202508&travelmode=driving&avoid=tolls)**
 
 **Order:** Strathfield → **Bundeena** → **Jibbon Beach** → **Wedding Cake Rock** → **Marley Beach** → **Bonnie Vale** → **Wattamolla** → **Garie Beach** → **Figure Eight Pools** → **Bald Hill Lookout** → Strathfield.
 _Also on the trip: **Horderns Beach** (in Bundeena), **Jibbon Head** + **Shelley Beach** (on the Jibbon loop), **Eagle Rock** (walk from Wattamolla), **Otford Lookout** (on the way in), **Karloo Pools** (other day)._
+
+> **Tip — if a beach won't resolve in Google Maps:** plain beach names often fail because they're not businesses. Anchor them to a street or point — e.g. **"Jibbon Beach, Jibbon Street, Bundeena NSW 2230"** (works), rather than **"Jibbon Beach, Bundeena NSW"** (sometimes fails). Same idea for Wattamolla → **"Wattamolla picnic area NSW"**, Figure Eight Pools → **"Figure 8 Pools NSW"**, Wedding Cake Rock → **"Wedding Cake Rock, Bundeena NSW"**.
 
 ### 🗺️ Map 2 — Car parks (the parking version)
 Same trip, but each waypoint is the **car park name** so the nav drops you at the parking.
 
 ➡️ **[Open Map 2 — Car parks](https://www.google.com/maps/dir/?api=1&origin=Strathfield%20NSW%202135&destination=Strathfield%20NSW%202135&waypoints=Bundeena%20ferry%20wharf%20car%20park%2C%20Bundeena%20NSW%202230%7CJibbon%20Street%2C%20Bundeena%20NSW%202230%7CBeachcomber%20Avenue%2C%20Bundeena%20NSW%202230%7CBundeena%20Drive%20car%20park%2C%20Royal%20National%20Park%20NSW%7CWattamolla%20car%20park%2C%20Royal%20National%20Park%20NSW%7CGarie%20Beach%20car%20park%2C%20Royal%20National%20Park%20NSW%7CGarawarra%20Farm%20car%20park%2C%20Royal%20National%20Park%20NSW%7CBald%20Hill%20car%20park%2C%20Stanwell%20Tops%20NSW%202508&travelmode=driving&avoid=tolls)**
 
-> Both links use **`avoid=tolls`**. Open on your phone → **"Send to phone"** for turn-by-turn. If a link ever garbles, the fix is the same names without "Royal National Park" — use **"Bundeena NSW 2230"**, **"Wedding Cake Rock, Bundeena NSW"**, **"Wattamolla picnic area NSW"** and **"Figure 8 Pools NSW"**.
+> Both links use **`avoid=tolls`**. Open on your phone → **"Send to phone"** for turn-by-turn. If a link ever garbles, the fix is the same idea — use street/landmark names rather than bare beach names: **"Bundeena NSW 2230"**, **"Jibbon Beach, Jibbon Street, Bundeena NSW 2230"**, **"Wedding Cake Rock, Bundeena NSW"**, **"Wattamolla picnic area NSW"**, **"Figure 8 Pools NSW"**.
 
 ---
 
