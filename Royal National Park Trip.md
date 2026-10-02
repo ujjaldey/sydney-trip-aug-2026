@@ -2,7 +2,7 @@
 
 > **Traveller:** Ujjal — solo
 > **Photography focus:** **Landscape + People + Street**
-> **Trip window:** **Sunday 4 October 2026** — depart Strathfield **8:00 am**, home by **~9:30 pm**
+> **Trip window:** **Sunday 4 October 2026** — depart **Strathfield Station 8:00 am**, return to Strathfield Station by **~9:30 pm**
 > **Style:** Relaxed — drive, look, sit, come back. **All places are kept as a menu; decide on the day what to do and what to skip.**
 > **Driving:** ~250 km return. **Park entry:** $12 per vehicle (in the park).
 
@@ -45,19 +45,22 @@
 ### 🗺️ Map 1 — Full route (every place)
 All the places in one link, so you can see the whole day and jump to any of them.
 
-➡️ **[Open Map 1 — Full route (every place)](https://www.google.com/maps/dir/?api=1&origin=Strathfield%20NSW%202135&destination=Strathfield%20NSW%202135&waypoints=Bundeena%20NSW%202230%7C-34.0806%2C151.1657%7CWedding%20Cake%20Rock%2C%20Bundeena%20NSW%7CMarley%20Beach%2C%20Royal%20National%20Park%20NSW%7CBonnie%20Vale%20Beach%2C%20Bundeena%20NSW%202230%7CWattamolla%20picnic%20area%20NSW%7CGarie%20Beach%2C%20Royal%20National%20Park%20NSW%7CFigure%208%20Pools%20NSW%7CBald%20Hill%20Lookout%2C%20Stanwell%20Tops%20NSW%202508&travelmode=driving&avoid=tolls)**
+➡️ **[Open Map 1 — Full route (every place)](https://www.google.com/maps/dir/?api=1&origin=Strathfield%20Station%2C%20Strathfield%20NSW%202135&destination=Strathfield%20Station%2C%20Strathfield%20NSW%202135&waypoints=Bundeena%20NSW%202230%7C-34.0806%2C151.1657%7CWedding%20Cake%20Rock%2C%20Bundeena%20NSW%7CMarley%20Beach%2C%20Royal%20National%20Park%20NSW%7CBonnie%20Vale%20Beach%2C%20Bundeena%20NSW%202230%7CWattamolla%20picnic%20area%20NSW%7CGarie%20Beach%2C%20Royal%20National%20Park%20NSW%7CFigure%208%20Pools%20NSW%7CBald%20Hill%20Lookout%2C%20Stanwell%20Tops%20NSW%202508&travelmode=driving&avoid=tolls)**
 
-**Order:** Strathfield → **Bundeena** → **Jibbon Beach** → **Wedding Cake Rock** → **Marley Beach** → **Bonnie Vale** → **Wattamolla** → **Garie Beach** → **Figure Eight Pools** → **Bald Hill Lookout** → Strathfield.
+**Start / finish:** **Strathfield Station, Strathfield NSW 2135.**
+**Order:** Strathfield Station → **Bundeena** → **Jibbon Beach** → **Wedding Cake Rock** → **Marley Beach** → **Bonnie Vale** → **Wattamolla** → **Garie Beach** → **Figure Eight Pools** → **Bald Hill Lookout** → **Strathfield Station**.
 _Also on the trip: **Horderns Beach** (in Bundeena), **Jibbon Head** + **Shelley Beach** (on the Jibbon loop), **Eagle Rock** (walk from Wattamolla), **Otford Lookout** (on the way in), **Karloo Pools** (other day)._
 
-> **⚠️ About Jibbon Beach in the map:** Google Maps doesn't have a reliable entry for **"Jibbon Beach, Bundeena"**, and there is **no Jibbon Street in Bundeena** — the only Jibbon Street is in **Cronulla**, which is what Google will wrongly suggest. So the waypoint uses **exact coordinates: `-34.0806,151.1657`** (verified — that's Jibbon Beach, Bundeena). Don't use "Jibbon Street, Bundeena".
+> **Note on Jibbon Beach:** the waypoint uses exact coordinates **`-34.0806,151.1657`** (Jibbon Beach, Bundeena) — more reliable than a name for a beach.
 
 ### 🗺️ Map 2 — Car parks (the parking version)
 Same trip, but each waypoint is the **car park name** so the nav drops you at the parking.
 
-➡️ **[Open Map 2 — Car parks](https://www.google.com/maps/dir/?api=1&origin=Strathfield%20NSW%202135&destination=Strathfield%20NSW%202135&waypoints=Bundeena%20ferry%20wharf%20car%20park%2C%20Bundeena%20NSW%202230%7CJibbon%20Street%2C%20Bundeena%20NSW%202230%7CBeachcomber%20Avenue%2C%20Bundeena%20NSW%202230%7CBundeena%20Drive%20car%20park%2C%20Royal%20National%20Park%20NSW%7CWattamolla%20car%20park%2C%20Royal%20National%20Park%20NSW%7CGarie%20Beach%20car%20park%2C%20Royal%20National%20Park%20NSW%7CGarawarra%20Farm%20car%20park%2C%20Royal%20National%20Park%20NSW%7CBald%20Hill%20car%20park%2C%20Stanwell%20Tops%20NSW%202508&travelmode=driving&avoid=tolls)**
+➡️ **[Open Map 2 — Car parks](https://www.google.com/maps/dir/?api=1&origin=Strathfield%20Station%2C%20Strathfield%20NSW%202135&destination=Strathfield%20Station%2C%20Strathfield%20NSW%202135&waypoints=Bundeena%20ferry%20wharf%20car%20park%2C%20Bundeena%20NSW%202230%7C-34.0806%2C151.1657%7CBeachcomber%20Avenue%2C%20Bundeena%20NSW%202230%7CBundeena%20Drive%20car%20park%2C%20Royal%20National%20Park%20NSW%7CWattamolla%20car%20park%2C%20Royal%20National%20Park%20NSW%7CGarie%20Beach%20car%20park%2C%20Royal%20National%20Park%20NSW%7CGarawarra%20Farm%20car%20park%2C%20Royal%20National%20Park%20NSW%7CBald%20Hill%20car%20park%2C%20Stanwell%20Tops%20NSW%202508&travelmode=driving&avoid=tolls)**
 
-> Both links use **`avoid=tolls`**. Open on your phone → **"Send to phone"** for turn-by-turn. If a name ever mis-resolves, prefer a landmark or exact coordinates over a bare beach name — e.g. **Jibbon Beach = `-34.0806,151.1657`**, **"Wattamolla picnic area NSW"**, **"Figure 8 Pools NSW"**, **"Wedding Cake Rock, Bundeena NSW"**, **"Bundeena NSW 2230"**.
+**Start / finish:** **Strathfield Station.** Waypoints are the car parks (Jibbon Beach is the coordinate `-34.0806,151.1657` — the parking by the beach).
+
+> Both links use **`avoid=tolls`**. Open on your phone → **"Send to phone"** for turn-by-turn. If a name ever mis-resolves, prefer a landmark or exact coordinates over a bare beach name — e.g. **Jibbon Beach = `-34.0806,151.1657`**, **"Wattamolla picnic area NSW"**, **"Figure 8 Pools NSW"**.
 
 ---
 
@@ -95,8 +98,8 @@ _Decide on the day. “Walk” = from where you park. Times are one way unless s
 | ----- | ------- | ----------- | ---- | ---------- |
 | **Bundeena** (breakfast, village) | Street: **Brighton St / Beachcomber Ave**; car park at **ferry wharf** | None — village seafront | — | Easy |
 | **Horderns Beach** | Bundeena village parking | Flat foreshore stroll | 5–15 min | Easy |
-| **Jibbon Beach** | **Jibbon St**, Bundeena | 800 m each way | 20 min | Easy |
-| **Jibbon Head Loop** (incl. **Shelley Beach** + engravings) | **Jibbon St / Beachcomber Ave**, Bundeena | **5 km loop** | ~2 hr | **Easy** |
+| **Jibbon Beach** | Bundeena end of **Jibbon Beach** (near Bundeena township) | 800 m each way | 20 min | Easy |
+| **Jibbon Head Loop** (incl. **Shelley Beach** + engravings) | Bundeena (near **Beachcomber Ave**) | **5 km loop** | ~2 hr | **Easy** |
 | **Wedding Cake Rock** | **Beachcomber Ave**, Bundeena | 2.5 km each way | 1 hr each way | Moderate |
 | **Marley Beach** | **Bundeena Drive car park** | ~4 km each way | 1.5 hr each way | Moderate |
 | **Bonnie Vale Beach** | **Bonnie Vale car park** (Bundeena Dr) | Short | 10 min | Easy |
@@ -132,7 +135,7 @@ A relaxed **village on the southern shore of Port Hacking**. **Horderns Beach** 
 
 An **800 m crescent beach** at the eastern end of Bundeena — the start of the coastal walks, usually quiet.
 
-- **Walk:** 800 m each way — **Easy** · **Parking:** **Jibbon St**, Bundeena
+- **Walk:** 800 m each way — **Easy** · **Parking:** Bundeena end of Jibbon Beach (near the township)
 - **Photo style:** the crescent beach, calm water, boats, reflections
 - **Verdict:** ✅ **Must-go** — an easy, lovely stroll
 
@@ -145,7 +148,7 @@ An **800 m crescent beach** at the eastern end of Bundeena — the start of the 
 
 An easy loop around **Jibbon Head** linking **Jibbon Beach**, the headland lookouts, **Shelley Beach** and an extensive **Aboriginal rock-engraving site**.
 
-- **Walk:** **~5 km loop — ~2 hr — Easy** · **Parking:** **Jibbon St / Beachcomber Ave**, Bundeena
+- **Walk:** **~5 km loop — ~2 hr — Easy** · **Parking:** Bundeena (near **Beachcomber Ave**)
 - **You'll pass:** Jibbon Beach → **Jibbon Head / Port Hacking Point** → **Shelley Beach** → engravings → Bundeena
 - **Photo style:** clifftop ocean views, Shelley Beach, engravings, coastal heath, sea-eagles
 - **Note:** engravings are a protected cultural site — **look, don't touch**
@@ -286,7 +289,7 @@ A **drive-up lookout** over the Hacking River valley and escarpment.
 ## Suggested Core Route (treat as a menu)
 
 ```
-8:00 am   Depart Strathfield (~1 hr 15 min)
+8:00 am   Depart Strathfield Station (~1 hr 15 min)
 9:20 am   BUNDEENA — breakfast (Driftwood Cafe / Cafe Manna)
 10:15 am  Horderns Beach + village — wander, sit
 10:45 am  WALK: Jibbon Beach (800 m) or Jibbon Head Loop (5 km, ~2 hr)      [Easy]
@@ -388,4 +391,4 @@ Embedded photographs are from [Wikimedia Commons](https://commons.wikimedia.org/
 
 ---
 
-> **Final note:** An 8:00 am start into **Royal National Park** — **breakfast in Bundeena**, then your pick from the menu: **Jibbon Beach / Jibbon Head**, **Wedding Cake Rock**, **Marley Beach**, **Bonnie Vale**, **Wattamolla**, **Eagle Rock**, **Garie Beach**, the lookouts, and **Figure Eight Pools** (best at low tide — morning on the 4th is too early; 10/11 Oct is ideal). Finish with the **sunset over Port Hacking at Bundeena (6:59 pm)** and dinner on the way home. Every stop lists its **parking** and its **walk/trek** — decide on the day. Check the tide and swell, pack water, and remember the gates close at 8:30 pm.
+> **Final note:** An 8:00 am start from **Strathfield Station** into **Royal National Park** — **breakfast in Bundeena**, then your pick from the menu: **Jibbon Beach / Jibbon Head**, **Wedding Cake Rock**, **Marley Beach**, **Bonnie Vale**, **Wattamolla**, **Eagle Rock**, **Garie Beach**, the lookouts, and **Figure Eight Pools** (best at low tide — morning on the 4th is too early; 10/11 Oct is ideal). Finish with the **sunset over Port Hacking at Bundeena (6:59 pm)** and dinner on the way home. Every stop lists its **parking** and its **walk/trek** — decide on the day. Check the tide and swell, pack water, and remember the gates close at 8:30 pm.
