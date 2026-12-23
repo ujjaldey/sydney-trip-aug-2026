@@ -255,3 +255,19 @@ This file stores a persistent record of our conversations, decisions, preference
     - **Map 1 — Full route (every place)** — all places as visible waypoints: Bundeena, Jibbon Beach, Wedding Cake Rock, Marley Beach, Bonnie Vale, Wattamolla, Garie, Figure Eight Pools, Bald Hill.
     - **Map 2 — Car parks (parking version)** — same trip by car-park names for accurate nav (Bundeena ferry wharf, Jibbon St, Beachcomber Ave, Bundeena Drive car park, Wattamolla car park, Garie Beach car park, Garawarra Farm car park, Bald Hill car park).
     - Both `avoid=tolls`. Also added a "How the maps work" note at the top of the file.
+
+---
+
+## Session 9 — 2026-12-23 (Girrakool & Hunter Lavender Farm one-day trip — DRAFT planner)
+- User asked for a new markdown planner for a **Sunday 27 December 2026** day trip from **Sydney Olympic Park (8:00 am)**: breakfast on the way → **Girrakool picnic area, Brisbane Water NP** → lunch → **Hunter Lavender Farm** (stay 2 hrs) → drive home; no set home time. Wants small detours suited to their interests and a sunset stop.
+- **Created `Girrakool & Hunter Lavender Farm Trip.md`** — full day planner with booking checklist, toll-free maps, sun/light plan, hour-by-hour timeline, detailed stop notes, detours table, photo shot list, food, contingencies, practical notes and references.
+- **Key planning facts:**
+  - **Sunset is ~8:05 pm at Long Jetty**, not 8:30 pm (Broke 8:06 pm; Sydney Olympic Park 8:08 pm); civil twilight to ~8:35 pm. Plan puts them at Long Jetty 7:20–7:30 pm, for sunset 8:05 and colour until ~8:35.
+  - **Saddles, Mount White** — 20 Ashbrookes Rd; Sunday 8am–5pm, breakfast to ~10:30; 10% weekend surcharge; booked as 9:00 am breakfast stop.
+  - **Girrakool** — carpark 7am–8pm (DST); **$8/vehicle/day** via card machine or Park'nPay; Girrakool Loop **2 km, Grade 3, 30 min–1 hr**; Piles Creek Loop **partly closed** (west side between suspension bridge and Bundilla Lookout) while Girrakool Loop/picnic area stay open. Noted Girrakool is the one forest/waterfall stop, against their usual preference.
+  - **Hunter Lavender Farm is at Broke** (125 Adams Peak Rd, not Pokolbin): open daily 10am–5pm, 5 Dec 2026–3 Jan 2027, closed 24/25/31 Dec and 1 Jan; **$16 adult / $9 child**, timed sessions (reported 60 min) → to stay 2 hrs book **two consecutive sessions** or confirm with farm. Official bloom update (18–22 Dec): largest field slow, **Riverina Field** blooming.
+  - **Wollombi lunch** — **Myrtle & Stone** (2877 Wollombi Rd; Sunday 8am–2pm, book 12:45) primary; **Wollombi Tavern** backup (lunch to 3pm); **Wollombi General Store closed 25–27 Dec**. Magoony's in Broke closed 15 Dec–6 Jan.
+  - **Sunset stop = Long Jetty wharf**, Tuggerah Parade (351 m jetty, west-facing; sunset 8:05 pm); early dinner 6:25–7:20 pm at Long Jetty Hotel / The Savoy / Jolly Good Indian (The Pelican closes 6pm Sunday). Backup: **Brooklyn** on Hawkesbury River (shorter drive home) or Broke at sunset.
+  - **Toll-free loop ~390 km / ~6 hr driving**, route: SOP → Saddles → Girrakool → Wollombi → Lavender → Long Jetty → SOP; return exits M1 at Pennant Hills Rd before NorthConnex.
+  - **Small detours:** Wollombi village/Brook Walk, Broke Village + McNamara Park (4 min from farm), Watkin's/Parry's Jetties for quieter sunset, Fernances Crossing optional, Brooklyn backup.
+- **Next step:** user to book lavender farm (2:30–4:30 pm, two sessions or farm confirmation), lunch (Myrtle & Stone 12:45), and confirm holiday hours on 26 Dec.
