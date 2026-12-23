@@ -33,6 +33,7 @@
     5. [Hunter Lavender Farm, Broke — 2 Hours](#5-hunter-lavender-farm-broke--2-hours)
     6. [Broke Village & McNamara Park — Optional 15-Minute Detour](#6-broke-village--mcnamara-park--optional-15-minute-detour)
     7. [Long Jetty Wharf — Sunset & Early Dinner](#7-long-jetty-wharf--sunset--early-dinner)
+    8. [Hill Sunset Alternative — Mount Sugarloaf Lookout](#8-hill-sunset-alternative--mount-sugarloaf-lookout)
 6. [Small Detours & Photo Stops — At a Glance](#small-detours--photo-stops--at-a-glance)
 7. [Photography Shot List](#photography-shot-list)
 8. [Food & Coffee — Where to Eat](#food--coffee--where-to-eat)
@@ -81,6 +82,7 @@ Toll-free loop (~390 km, ~6 hr driving + stops)
 - **[Morning map — SOP → Saddles → Girrakool → Wollombi](https://www.google.com/maps/dir/?api=1&origin=Sydney%20Olympic%20Park%20NSW%202127&destination=Wollombi%20NSW%202325&waypoints=Saddles%20Mount%20White%20NSW%202250%7CGirrakool%20Picnic%20Area%20Somersby%20NSW%202250&travelmode=driving&avoid=tolls)**
 - **[Afternoon & sunset map — Wollombi → Lavender → Broke → Long Jetty → home](https://www.google.com/maps/dir/?api=1&origin=Wollombi%20NSW%202325&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330%7CBroke%20Village%20Store%2C%204%20Wollombi%20Rd%2C%20Broke%20NSW%202330%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls)**
 - **[Backup sunset map — Lavender → Brooklyn → home](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Brooklyn%20NSW%202083&travelmode=driving&avoid=tolls)** (shorter run home if you are tired)
+- **[Hill sunset map — Lavender → Mount Sugarloaf → home](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286&travelmode=driving&avoid=tolls)** (replaces Long Jetty with a 412 m hilltop sunset)
 
 > **Toll note:** all links use Google Maps' **`avoid=tolls`** setting. From Sydney Olympic Park the toll-free route runs via the A3/A1 to the M1 north of Wahroonga; the return exits the M1 at Pennant Hills Road before NorthConnex. The M1 north of Sydney, Tourist Drive 33 and the Hunter Expressway are toll-free.
 
@@ -282,6 +284,32 @@ The 351-metre **Long Jetty** reaches straight into **Tuggerah Lake**, facing **w
 
 ---
 
+### 8. Hill Sunset Alternative — Mount Sugarloaf Lookout
+
+**Mount Sugarloaf Lookout, Mount Sugarloaf Rd, West Wallsend NSW 2286** · [Google Maps](https://www.google.com/maps/search/?api=1&query=Mount+Sugarloaf+Lookout+Mount+Sugarloaf+Rd+West+Wallsend+NSW+2286) · [Hill sunset map](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286&travelmode=driving&avoid=tolls)
+
+If the idea of a **hilltop sunset** appeals more than a lake jetty, swap Long Jetty for **Mount Sugarloaf** — a 412 m summit on the western edge of Lake Macquarie with a sealed drive-up road and panoramic views over Lake Macquarie, Newcastle, Cessnock, Maitland and the Hunter Valley. It is the easiest true hill sunset on this route, and it replaces Long Jetty without making the day longer overall.
+
+- **Why it works:** Sealed road all the way to the summit car park; free entry; picnic tables, free barbecues and toilets at the top; short steep stairs from the car park to the main viewing area. It is an open, grassy/heathy hilltop — no forest walk.
+- **Timing:** Leave the lavender farm at **4:30 pm** → **~70 km / 1 hr 03 min** → arrive **~5:35–5:45 pm**. That gives time for a picnic dinner and exploring the summit before **sunset ~8:05 pm**. Stay for the afterglow until **~8:30 pm**, then **~144 km / 1 hr 54 min** home → **~10:25–10:35 pm**.
+- **Food:** There are no shops at the summit. Pick up picnic food/drinks at **Broke Village Store** before leaving Broke, or have an early dinner in **Cessnock/Lovedale** on the way (the route passes Cessnock, ~35–40 min before the summit). The summit has barbecues and picnic tables — a hilltop picnic is the point.
+- **Photo style:** Big west/south-west views over the valley and distant ranges at sunset; layered ridgelines; silhouettes of the transmitters and picnickers; then the **city lights of Newcastle and Lake Macquarie** coming on to the east/north-east during blue hour. Wide zoom + telephoto for compressed layers; tripod; jacket for the exposed, windy summit.
+- **Road / access:** Via **Hunter Expressway M15 → George Booth Dr → Mount Sugarloaf Rd** (sealed). Watch for kangaroos/wallabies on the summit road after dark. Check NPWS alerts for Sugarloaf State Conservation Area before you go: parts of the park are closed for mining subsidence/remediation and some roads have roadworks, but the summit road/lookout was not on the closed list when checked on 23 Dec 2026. Stay on formed tracks and observe all barriers.
+- **Trade-off vs Long Jetty:** Similar total driving (~3 hr from lavender to home via either sunset stop), but Mount Sugarloaf is **elevated and panoramic** rather than over-water; you lose the jetty leading-line shot and the easy Long Jetty restaurant dinner. Long Jetty gets you home ~20–25 min earlier.
+- **Verdict:** ⛰️ **Best hill sunset alternative — swap it in for Long Jetty, don’t try to do both.**
+
+#### Other scenic hill lookouts — and why they are not in the main plan
+
+| Lookout | What it offers | Why it’s not in the main plan |
+|---------|----------------|-------------------------------|
+| **Bimbadeen Lookout**, Mount View | ~350 m vineyard/valley views over Cessnock and the Hunter; sunset is lovely; open 24 hr, free. | ~50 min from the lavender farm; access includes unsealed road, basic/no facilities, and reviews are mixed. Possible scenic detour if you want a vineyard-valley view, but Mount Sugarloaf is easier and stronger for sunset. |
+| **Mount Bright / Pokolbin Mountains Road lookouts** | Higher, sweeping vineyard-valley panoramas; popular sunset spots. | Rough/unsealed access; some sections need AWD/4WD or a walk. Not a relaxed after-lavender stop. |
+| **Finchley Lookout / Finchley Trig**, Yengo NP | One of the best 360° hilltop sunsets in the region. | ~10+ km of unsealed, potholed forest road; NPWS warns roads are not suitable for 2WD vehicles after flooding and recommends 4WD. Skip unless you have a high-clearance 4WD and daylight to spare. |
+| **Warrah Lookout**, Patonga | Spectacular clifftop views over Broken Bay and the Hawkesbury River. | Warrah Trig Road is closed to vehicles; the walk is ~3.2 km return from Patonga or ~4.9 km from Pearl Beach. Too much for a sunset after this full day — save it for a dedicated Brisbane Water day. |
+| **Crackneck Point**, Forresters Beach | Easy drive-up elevated coastal lookout near Long Jetty; great ocean/headland panorama. | Faces east — the sun sets behind you, so it is an afterglow/blue-hour spot rather than a direct sunset. Could be a 15-min add-on after Long Jetty if you want a coastal night frame, but it delays home by ~25 min. |
+
+---
+
 ## Small Detours & Photo Stops — At a Glance
 
 | Detour / stop | Where it fits | Time | Extra drive | Why it suits you |
@@ -290,6 +318,9 @@ The 351-metre **Long Jetty** reaches straight into **Tuggerah Lake**, facing **w
 | **Broke Village + McNamara Park** | 4:30–4:45 pm, after lavender | 15 min | ~2–4 km / 4 min | Quiet brook, paddocks, Brokenback Range; petrol and cold drinks at Broke Village Store. |
 | **Watkin’s or Parry’s Jetty** | Sunset, instead of crowded Long Jetty | 20–30 min | 0 — walk 650 m–1.2 km south | Same west-facing lake sunset with fewer people and cleaner compositions. |
 | **Fernances Crossing** | On Tourist Drive 33 between Bucketty and Wollombi | 5 min | 0 — roadside stop | 1830s stone culvert on the convict-built Great North Road; quick detail/landscape frame. Skip if you dislike historic stops. |
+| **Mount Sugarloaf Lookout (hill sunset)** | Swap for Long Jetty, after lavender | 2–3 hr incl. sunset | +0 min total vs Long Jetty; home ~10:30 pm | 412 m drive-up hilltop; panoramic west/south-west sunset, then city lights; picnic/barbecue/toilets at summit. |
+| **Bimbadeen Lookout (vineyard hill)** | Optional scenic detour only | 20 min | +45 min from lavender | Vineyard/valley views; unsealed access, basic facilities; not as easy as Mount Sugarloaf. |
+| **Crackneck Point (elevated coast)** | Optional blue-hour add-on after Long Jetty | 20–25 min | +15 min from Long Jetty | Great coastal panorama, but east-facing — afterglow only, not direct sunset. |
 | **Brooklyn / Hawkesbury River (backup sunset)** | Only if you leave Broke late or feel tired | 30–45 min | Saves ~25 min vs Long Jetty | West-facing river light and a shorter drive home (~50 min from Brooklyn). Less “iconic jetty”, more quiet river. |
 | **Broke at sunset (skip Long Jetty)** | Only if you’re done driving | 30 min | Saves ~40 min total | Brokenback Range glows at sunset; but food options are limited and you still have a ~2.5 hr drive home. |
 
@@ -310,10 +341,11 @@ Genres: **[L]** landscape · **[P]** people · **[S]** street · **[D]** detail/
 | **Hunter Lavender Farm** | L · P · D | Lavender rows + Brokenback Range, backlit flower heads, bees (telephoto/macro), Labyrinth path, portraits, gelato still life | 2:30–4:30 pm; polariser, wide + 70–200 mm |
 | **Broke / McNamara Park** | L · D | Paddocks, brook, sandstone escarpment warming up | 4:30–4:45 pm |
 | **Long Jetty wharf** | L · P · S · D | Jetty leading line into the sun, silhouettes, lake reflections, afterglow colour, fisherfolk | Golden hour 7:30–8:05 pm; blue-hour afterglow to 8:35 pm |
+| **Mount Sugarloaf (optional swap)** | L · P | 412 m panoramic hilltop sunset over the Hunter Valley; layered ridgelines; city lights of Newcastle/Lake Macquarie at blue hour | Arrive 5:40–6:00 pm; sunset ~8:05 pm; blue hour to ~8:35 pm |
 
-**Gear notes:** wide zoom (16–35 mm), 35/50 mm prime for street and people, 70–200 mm for lavender/bees and compressed sunset layers; **polariser + 6-stop ND** for waterfalls and lake long exposures; **tripod** for Girrakool and Long Jetty; spare batteries and microfiber cloth; rocket blower for lavender pollen/dust.
+**Gear notes:** wide zoom (16–35 mm), 35/50 mm prime for street and people, 70–200 mm for lavender/bees and compressed sunset layers; **polariser + 6-stop ND** for waterfalls and lake long exposures; **tripod** for Girrakool, Long Jetty and Mount Sugarloaf; spare batteries and microfiber cloth; rocket blower for lavender pollen/dust.
 
-> 🎯 **Four signature frames:** ① the Girrakool engraving/lookout in soft forest light, ② a quiet verandah/brook frame in Wollombi, ③ lavender rows with the Brokenback Range behind, ④ the Long Jetty boardwalk leading into the 8:05 pm sunset.
+> 🎯 **Four signature frames:** ① the Girrakool engraving/lookout in soft forest light, ② a quiet verandah/brook frame in Wollombi, ③ lavender rows with the Brokenback Range behind, ④ the Long Jetty boardwalk leading into the 8:05 pm sunset — **or the hilltop panorama from Mount Sugarloaf if you swap the sunset stop.**
 
 ---
 
