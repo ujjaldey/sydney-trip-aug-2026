@@ -2,9 +2,9 @@
 
 > **Photography focus:** Landscape · People · Street
 > **Date:** Sunday 27 December 2026 (Christmas long weekend)
-> **Start / finish:** Sydney Olympic Park NSW 2127
+> **Start / finish:** 7 Australia Ave, Sydney Olympic Park NSW 2127
 > **Departure:** 8:00 am · **Home:** ~10:05 pm (no hard deadline)
-> **Route:** Sydney Olympic Park → The Old Road Cafe, Mount White (breakfast) → Girrakool picnic area → Wollombi (lunch + brook) → Hunter Lavender Farm, Broke (2 hrs) → **Mount Sugarloaf Lookout → Long Jetty Wharf** (sunset) → **The Lakehouse / The Entrance** (dinner) → Sydney Olympic Park
+> **Route:** 7 Australia Ave, Sydney Olympic Park → The Old Road Cafe, Mount White (breakfast) → Girrakool picnic area → Wollombi (lunch + brook) → Hunter Lavender Farm, Broke (2 hrs) → **Mount Sugarloaf Lookout → Long Jetty Wharf** (sunset) → **The Lakehouse / The Entrance** (dinner) → 7 Australia Ave, Sydney Olympic Park
 > **Style:** Relaxed, photography-focused road trip - one easy waterfall loop, a character village, lavender fields, a hilltop panorama, a west-facing lake sunset and a casual dinner in The Entrance. No beach stops and no far detours.
 > **Driving:** Toll-free route (Google Maps links use `avoid=tolls`) · **~383 km / ~5 hr 50 min driving** for the core loop
 > **Status:** ✅ Day plan - book the lavender farm and lunch first (see [Before You Go](#before-you-go---lock-these-in-first))
@@ -65,7 +65,7 @@
 ```
 Toll-free relaxed loop (~383 km, ~5 hr 50 min driving + stops)
 
-8:00 am   Sydney Olympic Park
+8:00 am   7 Australia Ave, Sydney Olympic Park
 8:55 am   The Old Road Cafe, Mount White - breakfast
 9:45 am   Drive to Girrakool (15.6 km, ~12 min)
 10:00 am  Girrakool picnic area, Brisbane Water NP - easy loop + waterfall
@@ -78,27 +78,27 @@ Option A (Sugarloaf only):   ~5:25 pm Mount Sugarloaf (A) -> 8:05 pm hilltop sun
 Option B (Long Jetty only):  ~6:05 pm The Entrance / dinner -> 7:20 pm Long Jetty (B) sunset
 Combo A then B (map route):  ~5:25 pm Mount Sugarloaf (A) -> ~7:00 pm Long Jetty (B) -> 8:05 pm sunset
 Dinner:                      The Lakehouse / The Entrance (4 min from Long Jetty) or Long Jetty
-Home:                        ~10:05 pm Sydney Olympic Park
+Home:                        ~10:05 pm 7 Australia Ave, Sydney Olympic Park
 ```
 
 ### 🗺️ Maps (toll-free)
 
-- **[Full route map - breakfast → Girrakool → Wollombi → Lavender → Mount Sugarloaf → Long Jetty → home](https://www.google.com/maps/dir/?api=1&origin=Sydney%20Olympic%20Park%20NSW%202127&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=The%20Old%20Road%20Cafe%2C%20170%20Pacific%20Hwy%2C%20Mount%20White%20NSW%202250%7CGirrakool%20Picnic%20Area%2C%20Somersby%20NSW%202250%7CWollombi%20NSW%202325%7CHunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330%7CMount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls)**
-  Sydney Olympic Park → The Old Road Cafe → Girrakool → Wollombi → Hunter Lavender Farm → **Mount Sugarloaf Lookout → Long Jetty Wharf** → Sydney Olympic Park.
-- **[Morning map - SOP → The Old Road Cafe → Girrakool → Wollombi](https://www.google.com/maps/dir/?api=1&origin=Sydney%20Olympic%20Park%20NSW%202127&destination=Wollombi%20NSW%202325&waypoints=The%20Old%20Road%20Cafe%2C%20170%20Pacific%20Hwy%2C%20Mount%20White%20NSW%202250%7CGirrakool%20Picnic%20Area%2C%20Somersby%20NSW%202250&travelmode=driving&avoid=tolls)**
-- **[Afternoon map - Wollombi → Lavender Farm → Long Jetty → home](https://www.google.com/maps/dir/?api=1&origin=Wollombi%20NSW%202325&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls)**
-- **[Sunset combo map - Lavender Farm → Mount Sugarloaf → Long Jetty → home](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls)** (A: Sugarloaf first, then B: Long Jetty, then home)
-- **[Hill sunset alternative map - Lavender Farm → Mount Sugarloaf → home](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286&travelmode=driving&avoid=tolls)** (Alternative A - Mount Sugarloaf only)
-- **[Dinner map - Long Jetty → The Lakehouse, The Entrance → home](https://www.google.com/maps/dir/?api=1&origin=Long%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=The%20Lakehouse%20Pizza%20Bar%20and%20Grill%2C%2027%20The%20Entrance%20Rd%2C%20The%20Entrance%20NSW%202261&travelmode=driving&avoid=tolls)**
-- **[Sunset combo + dinner map - Lavender Farm → Sugarloaf → Long Jetty → The Lakehouse → home](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261%7CThe%20Lakehouse%20Pizza%20Bar%20and%20Grill%2C%2027%20The%20Entrance%20Rd%2C%20The%20Entrance%20NSW%202261&travelmode=driving&avoid=tolls)**
+- **[Full route map - breakfast → Girrakool → Wollombi → Lavender → Mount Sugarloaf → Long Jetty → home](https://www.google.com/maps/dir/?api=1&origin=7%20Australia%20Ave%2C%20Sydney%20Olympic%20Park%20NSW%202127&destination=7%20Australia%20Ave%2C%20Sydney%20Olympic%20Park%20NSW%202127&waypoints=The%20Old%20Road%20Cafe%2C%20170%20Pacific%20Hwy%2C%20Mount%20White%20NSW%202250%7CGirrakool%20Picnic%20Area%2C%20Somersby%20NSW%202250%7CWollombi%20NSW%202325%7CHunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330%7CMount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls)**
+  7 Australia Ave, Sydney Olympic Park → The Old Road Cafe → Girrakool → Wollombi → Hunter Lavender Farm → **Mount Sugarloaf Lookout → Long Jetty Wharf** → 7 Australia Ave, Sydney Olympic Park.
+- **[Morning map - SOP → The Old Road Cafe → Girrakool → Wollombi](https://www.google.com/maps/dir/?api=1&origin=7%20Australia%20Ave%2C%20Sydney%20Olympic%20Park%20NSW%202127&destination=Wollombi%20NSW%202325&waypoints=The%20Old%20Road%20Cafe%2C%20170%20Pacific%20Hwy%2C%20Mount%20White%20NSW%202250%7CGirrakool%20Picnic%20Area%2C%20Somersby%20NSW%202250&travelmode=driving&avoid=tolls)**
+- **[Afternoon map - Wollombi → Lavender Farm → Long Jetty → home](https://www.google.com/maps/dir/?api=1&origin=Wollombi%20NSW%202325&destination=7%20Australia%20Ave%2C%20Sydney%20Olympic%20Park%20NSW%202127&waypoints=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls)**
+- **[Sunset combo map - Lavender Farm → Mount Sugarloaf → Long Jetty → home](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=7%20Australia%20Ave%2C%20Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls)** (A: Sugarloaf first, then B: Long Jetty, then home)
+- **[Hill sunset alternative map - Lavender Farm → Mount Sugarloaf → home](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=7%20Australia%20Ave%2C%20Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286&travelmode=driving&avoid=tolls)** (Alternative A - Mount Sugarloaf only)
+- **[Dinner map - Long Jetty → The Lakehouse, The Entrance → home](https://www.google.com/maps/dir/?api=1&origin=Long%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&destination=7%20Australia%20Ave%2C%20Sydney%20Olympic%20Park%20NSW%202127&waypoints=The%20Lakehouse%20Pizza%20Bar%20and%20Grill%2C%2027%20The%20Entrance%20Rd%2C%20The%20Entrance%20NSW%202261&travelmode=driving&avoid=tolls)**
+- **[Sunset combo + dinner map - Lavender Farm → Sugarloaf → Long Jetty → The Lakehouse → home](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=7%20Australia%20Ave%2C%20Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261%7CThe%20Lakehouse%20Pizza%20Bar%20and%20Grill%2C%2027%20The%20Entrance%20Rd%2C%20The%20Entrance%20NSW%202261&travelmode=driving&avoid=tolls)**
 
-> **Toll note:** all links use Google Maps' **`avoid=tolls`** setting. From Sydney Olympic Park the toll-free route runs via the A3/A1 to the M1 north of Wahroonga; the return exits the M1 at Pennant Hills Road before NorthConnex. The M1 north of Sydney, Tourist Drive 33 and the Hunter Expressway are toll-free.
+> **Toll note:** all links use Google Maps' **`avoid=tolls`** setting. From 7 Australia Ave, Sydney Olympic Park the toll-free route runs via the A3/A1 to the M1 north of Wahroonga; the return exits the M1 at Pennant Hills Road before NorthConnex. The M1 north of Sydney, Tourist Drive 33 and the Hunter Expressway are toll-free.
 
 ### Driving Legs
 
 | Leg | Distance | Pure driving | Notes |
 |-----|----------|--------------|-------|
-| Sydney Olympic Park → The Old Road Cafe, Mount White | ~53 km | ~55 min | Toll-free via A3/A1/M1. Arrive ~8:55 am. |
+| 7 Australia Ave, Sydney Olympic Park → The Old Road Cafe, Mount White | ~53 km | ~55 min | Toll-free via A3/A1/M1. Arrive ~8:55 am. |
 | The Old Road Cafe → Girrakool picnic area | 15.6 km | ~12 min | Back onto the M1 north, exit at Calga/Peats Ridge, then Quarry Rd through the tunnel. |
 | Girrakool → Wollombi | 72 km | ~1 hr 07 min | Fastest is the scenic route: Peats Ridge Rd → George Downes Dr → Great North Rd (Tourist Drive 33). Sealed but narrow and winding in places. |
 | Wollombi → Hunter Lavender Farm | 33 km | ~31 min | Paynes Crossing Rd → Wollombi Rd → Milbrodale Rd → Adams Peak Rd; some rough patches possible. |
@@ -106,9 +106,9 @@ Home:                        ~10:05 pm Sydney Olympic Park
 | Hunter Lavender Farm → Mount Sugarloaf Lookout | 70.5 km | ~55 min | Hunter Expressway M15 → George Booth Dr → Mount Sugarloaf Rd (sealed). |
 | Mount Sugarloaf → Long Jetty Wharf | 72 km | ~53 min | M1 south; this is the combo route - Sugarloaf first, then Long Jetty. |
 | Long Jetty Wharf → The Lakehouse, The Entrance | 2.3 km | ~4 min | Oakland Ave; tiny detour from the jetty, not a beach run. |
-| The Lakehouse → Sydney Olympic Park | ~98 km | ~1 hr 25 min - 1 hr 33 min | Via M1 south, exit Pennant Hills Rd before NorthConnex; toll-free. |
-| Mount Sugarloaf → Sydney Olympic Park | ~144 km | ~1 hr 54 min toll-free | Via M1, exit Pennant Hills Rd before NorthConnex. |
-| Long Jetty → Sydney Olympic Park | 96 km | ~1 hr 29 min | M1 south, exit Pennant Hills Rd before NorthConnex; toll-free. |
+| The Lakehouse → 7 Australia Ave, Sydney Olympic Park | ~98 km | ~1 hr 25 min - 1 hr 33 min | Via M1 south, exit Pennant Hills Rd before NorthConnex; toll-free. |
+| Mount Sugarloaf → 7 Australia Ave, Sydney Olympic Park | ~144 km | ~1 hr 54 min toll-free | Via M1, exit Pennant Hills Rd before NorthConnex. |
+| Long Jetty → 7 Australia Ave, Sydney Olympic Park | 96 km | ~1 hr 29 min | M1 south, exit Pennant Hills Rd before NorthConnex; toll-free. |
 | **Sunset combo total** | **~239 km from the farm** | **~3 hr 17 min driving after the farm** | Farm → Sugarloaf (~55 min) → 30-40 min at lookout → Long Jetty (~53 min) → sunset → home (~1 hr 29 min). Adds only ~28 km and ~10-20 min over the Long Jetty-only drive, plus the lookout stop. |
 | **Core loop total (Long Jetty option)** | **~383 km** | **~5 hr 50 min** | Add ~15-20 min buffer per leg for traffic, parking and photos. |
 
@@ -122,7 +122,7 @@ Home:                        ~10:05 pm Sydney Olympic Park
 
 | Location | Sunrise | Sunset | Evening golden hour | Civil twilight ends |
 |----------|---------|--------|----------------------|---------------------|
-| Sydney Olympic Park | 5:44 am | 8:08 pm | ~7:15-8:08 pm | ~8:37 pm |
+| 7 Australia Ave, Sydney Olympic Park | 5:44 am | 8:08 pm | ~7:15-8:08 pm | ~8:37 pm |
 | Girrakool | 5:45 am | 8:07 pm | ~7:15-8:07 pm | ~8:36 pm |
 | Wollombi / Broke | 5:47 am | 8:06 pm | ~7:15-8:06 pm | ~8:35 pm |
 | **Mount Sugarloaf (sunset alternative A)** | **5:44 am** | **~8:05 pm** | **~7:15-8:05 pm** | **~8:35 pm** |
@@ -150,7 +150,7 @@ Home:                        ~10:05 pm Sydney Olympic Park
 
 | Time | What | Notes |
 |------|------|-------|
-| **8:00 am** | Depart Sydney Olympic Park | Toll-free A3/A1/M1. Fuel up before leaving. |
+| **8:00 am** | Depart 7 Australia Ave, Sydney Olympic Park | Toll-free A3/A1/M1. Fuel up before leaving. |
 | **8:55-9:45 am** | Breakfast at The Old Road Cafe, Mount White | Casual, good-value breakfast - egg rolls, bacon rolls, burgers, big breakfast, coffee. Sun 7am-5pm. |
 | **9:45-10:00 am** | Drive The Old Road Cafe → Girrakool | 15.6 km, ~12 min. |
 | **10:00-11:35 am** | Girrakool picnic area | Pay $8 entry. 45-60 min easy Girrakool Loop + 20-25 min picnic/wildlife/relax. See the Girrakool menu below for waterfall and easy-trek details. |
@@ -163,9 +163,9 @@ Home:                        ~10:05 pm Sydney Olympic Park
 | **6:10-7:05 pm** | Early dinner in The Entrance (Option B - Long Jetty only) | **The Lakehouse** (27 The Entrance Rd; 4 min from Long Jetty) or The Lakes Hotel / The Entrance Social Club / The Greens. |
 | **7:10-7:30 pm** | Drive to Long Jetty Wharf | 4 min / 2.3 km from The Lakehouse; park and walk the jetty. |
 | **7:30-8:35 pm** | **Sunset at Long Jetty wharf** | Sunset **8:05 pm**; stay for the afterglow until ~8:35 pm. |
-| **8:35-10:05 pm** | Drive home → Sydney Olympic Park | ~96 km, ~1 hr 29 min, toll-free. Home around 10:05 pm. |
+| **8:35-10:05 pm** | Drive home → 7 Australia Ave, Sydney Olympic Park | ~96 km, ~1 hr 29 min, toll-free. Home around 10:05 pm. |
 
-> **Sugarloaf-first combo (the map route):** leave the farm at **4:30 pm** → **Mount Sugarloaf Lookout** (~70.5 km, ~55 min; arrive ~5:25 pm) → stay 30-40 min → **Long Jetty Wharf** (~72 km, ~53 min; arrive ~7:00 pm) → sunset 8:05 pm → home ~10:05 pm. See the [Sunset combo map](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls).
+> **Sugarloaf-first combo (the map route):** leave the farm at **4:30 pm** → **Mount Sugarloaf Lookout** (~70.5 km, ~55 min; arrive ~5:25 pm) → stay 30-40 min → **Long Jetty Wharf** (~72 km, ~53 min; arrive ~7:00 pm) → sunset 8:05 pm → home ~10:05 pm. See the [Sunset combo map](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=7%20Australia%20Ave%2C%20Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls).
 >
 > **Combo + dinner at The Lakehouse:** leave Mount Sugarloaf by ~5:55 pm → The Lakehouse ~6:50 pm → order pizza/grill quickly (6:50-7:35 pm) → Long Jetty 4 min away by ~7:40 pm. Tight but doable; otherwise eat at Long Jetty or after sunset.
 >
@@ -187,7 +187,7 @@ A relaxed, good-value roadside cafe on the old Pacific Highway at Mount White - 
 - **Rating / price:** **4.4 stars / 722 Google reviews**; **$1-20 per person** (Google price band). Much cheaper than a $40+ restaurant breakfast.
 - **Hours:** Open daily from **7am**; Sunday **7am-5pm**. Check 27 Dec holiday hours on (02) 4370 1122.
 - **What to order:** Bacon and egg roll, egg roll, big breakfast plate, burgers, sandwiches, coffee and milkshakes - all day breakfast/lunch style.
-- **On the way:** ~53 km / ~55 min toll-free from Sydney Olympic Park; only **12 min / 15.6 km** to Girrakool. Arrive ~8:55 am, eat 8:55-9:45 am, still at Girrakool for 10:00 am.
+- **On the way:** ~53 km / ~55 min toll-free from 7 Australia Ave, Sydney Olympic Park; only **12 min / 15.6 km** to Girrakool. Arrive ~8:55 am, eat 8:55-9:45 am, still at Girrakool for 10:00 am.
 - **Photo style:** Verandah and outdoor tables in soft morning light, coffee and breakfast plates, candid people/road-trip frames, bushland backdrop.
 - **Parking:** On-site parking; easy stop.
 - **Verdict:** ✅ **Best-value breakfast stop on the route.**
@@ -334,9 +334,9 @@ _Photo: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mt_sugarloaf
 | 6:05-7:00 pm | Drive to Long Jetty Wharf | 72 km, ~53 min via M1 |
 | 7:00-7:55 pm | Long Jetty foreshore + quick dinner/takeaway | Arrive ~7:00 pm - the jetty is still quiet before sunset |
 | 8:05-8:35 pm | **Sunset + afterglow at Long Jetty** | 8:05 pm sunset |
-| 8:35-10:05 pm | Drive home to Sydney Olympic Park | ~96 km, ~1 hr 29 min toll-free |
+| 8:35-10:05 pm | Drive home to 7 Australia Ave, Sydney Olympic Park | ~96 km, ~1 hr 29 min toll-free |
 
-- **[🗺️ Sunset combo map - Lavender → Mount Sugarloaf → Long Jetty → home](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls)**
+- **[🗺️ Sunset combo map - Lavender → Mount Sugarloaf → Long Jetty → home](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=7%20Australia%20Ave%2C%20Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls)**
 - **Verdict:** ✅ **Best of both** - extra driving is modest and Long Jetty still works for sunset, but you must leave the farm right at 4:30 pm and keep the Sugarloaf stop to ~35-40 min.
 
 ---
@@ -367,7 +367,7 @@ _Photo: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Long_Jetty_%
 **Best fit for a relaxed day:**
 - **If you are NOT doing Mount Sugarloaf:** leave the farm at 4:30 pm → The Lakehouse around 6:00 pm → relaxed dinner 6:10-7:05 pm → Long Jetty by 7:10-7:15 pm for the 8:05 pm sunset.
 - **If you ARE doing the Sugarloaf combo:** eat at Long Jetty before/after the sunset, or leave Mount Sugarloaf by ~5:55 pm for a quick pizza at The Lakehouse around 6:50-7:35 pm, then 4 min to Long Jetty. After sunset, The Lakehouse closes at 9pm - call ahead if arriving ~8:40 pm; **The Lakes Hotel** and **The Greens** are safer late options.
-- **Dinner map:** [Long Jetty → The Lakehouse → home](https://www.google.com/maps/dir/?api=1&origin=Long%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=The%20Lakehouse%20Pizza%20Bar%20and%20Grill%2C%2027%20The%20Entrance%20Rd%2C%20The%20Entrance%20NSW%202261&travelmode=driving&avoid=tolls) · [Combo + dinner map](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261%7CThe%20Lakehouse%20Pizza%20Bar%20and%20Grill%2C%2027%20The%20Entrance%20Rd%2C%20The%20Entrance%20NSW%202261&travelmode=driving&avoid=tolls)
+- **Dinner map:** [Long Jetty → The Lakehouse → home](https://www.google.com/maps/dir/?api=1&origin=Long%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&destination=7%20Australia%20Ave%2C%20Sydney%20Olympic%20Park%20NSW%202127&waypoints=The%20Lakehouse%20Pizza%20Bar%20and%20Grill%2C%2027%20The%20Entrance%20Rd%2C%20The%20Entrance%20NSW%202261&travelmode=driving&avoid=tolls) · [Combo + dinner map](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=7%20Australia%20Ave%2C%20Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261%7CThe%20Lakehouse%20Pizza%20Bar%20and%20Grill%2C%2027%20The%20Entrance%20Rd%2C%20The%20Entrance%20NSW%202261&travelmode=driving&avoid=tolls)
 
 #### [The Lakehouse Pizza Bar & Grill](https://www.google.com/search?tbm=isch&q=The+Lakehouse+Pizza+Bar+and+Grill+The+Entrance) ⭐
 
@@ -378,7 +378,7 @@ _Photo: [The Lakehouse Pizza Bar & Grill](https://thelakehouseentrance.com.au/) 
 
 - **Why it fits:** Casual, relaxed pizza/grill restaurant with wood-fired/artisan pizzas, burgers, steaks, pastas and share plates. **4.2 stars / 743 Google reviews**, **$20-40 per person** (Google price band) - much cheaper than fine dining and an easy, low-key end to the day.
 - **Hours:** Sunday **11am-9pm**; closed Monday and Tuesday; Wednesday-Saturday 11am-9pm. Check 27 Dec holiday hours and last kitchen orders when booking.
-- **Location / detour:** 4 min / 2.3 km from Long Jetty Wharf; ~1 hr 32 min from Hunter Lavender Farm; ~98 km / ~1 hr 33 min toll-free to Sydney Olympic Park.
+- **Location / detour:** 4 min / 2.3 km from Long Jetty Wharf; ~1 hr 32 min from Hunter Lavender Farm; ~98 km / ~1 hr 33 min toll-free to 7 Australia Ave, Sydney Olympic Park.
 - **Order:** Shared wood-fired pizza + garlic bread/salad, or a burger/steak; casual and family-friendly.
 - **Booking:** Book a table online for 6:00-6:10 pm if you want to eat before the sunset; if coming after sunset (~8:40 pm), call first to confirm the kitchen is still serving.
 - **Photo style:** Warm dining room, pizza and grill plates, hands sharing food, relaxed people/street frames, night lights on The Entrance Road.
@@ -567,9 +567,9 @@ Genres: **[L]** landscape · **[P]** people · **[S]** street · **[D]** detail/
 - [PIXEO - Long Jetty Wharf photo spot](https://pixeoapp.com/photography-guides/oceania/australia/long-jetty-wharf) - composition, best light, what to expect.
 - [Coasties Magazine - Long Jetty guide](https://coastiesmag.com.au/ultimate-long-jetty-neighbourhood-guide) - food and local context.
 - [Visit Wollombi Valley](https://www.visitwollombi.com.au/) - village and brook information.
-- [Google Maps - full toll-free route (breakfast → Girrakool → Wollombi → Lavender → Sugarloaf → Long Jetty → home)](https://www.google.com/maps/dir/?api=1&origin=Sydney%20Olympic%20Park%20NSW%202127&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=The%20Old%20Road%20Cafe%2C%20170%20Pacific%20Hwy%2C%20Mount%20White%20NSW%202250%7CGirrakool%20Picnic%20Area%2C%20Somersby%20NSW%202250%7CWollombi%20NSW%202325%7CHunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330%7CMount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls)
-- [Google Maps - sunset combo (Lavender → Sugarloaf → Long Jetty → home)](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls)
-- [Google Maps - dinner option (Long Jetty → The Lakehouse, The Entrance → home)](https://www.google.com/maps/dir/?api=1&origin=Long%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=The%20Lakehouse%20Pizza%20Bar%20and%20Grill%2C%2027%20The%20Entrance%20Rd%2C%20The%20Entrance%20NSW%202261&travelmode=driving&avoid=tolls)
+- [Google Maps - full toll-free route (breakfast → Girrakool → Wollombi → Lavender → Sugarloaf → Long Jetty → home)](https://www.google.com/maps/dir/?api=1&origin=7%20Australia%20Ave%2C%20Sydney%20Olympic%20Park%20NSW%202127&destination=7%20Australia%20Ave%2C%20Sydney%20Olympic%20Park%20NSW%202127&waypoints=The%20Old%20Road%20Cafe%2C%20170%20Pacific%20Hwy%2C%20Mount%20White%20NSW%202250%7CGirrakool%20Picnic%20Area%2C%20Somersby%20NSW%202250%7CWollombi%20NSW%202325%7CHunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330%7CMount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls)
+- [Google Maps - sunset combo (Lavender → Sugarloaf → Long Jetty → home)](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=7%20Australia%20Ave%2C%20Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls)
+- [Google Maps - dinner option (Long Jetty → The Lakehouse, The Entrance → home)](https://www.google.com/maps/dir/?api=1&origin=Long%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&destination=7%20Australia%20Ave%2C%20Sydney%20Olympic%20Park%20NSW%202127&waypoints=The%20Lakehouse%20Pizza%20Bar%20and%20Grill%2C%2027%20The%20Entrance%20Rd%2C%20The%20Entrance%20NSW%202261&travelmode=driving&avoid=tolls)
 
 ### Image Sources
 

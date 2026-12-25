@@ -307,3 +307,6 @@ This file stores a persistent record of our conversations, decisions, preference
 
 ## Session 11 update - sunset labels
 - User clarified order: **Sugarloaf first (A), then Long Jetty (B)**. Swapped planner labels and section order: Section 6 is now **Sunset Alternative A - Mount Sugarloaf Lookout**; Section 7 is **Sunset Alternative B - Long Jetty Wharf**. Updated TOC, loop summary, sun/light table, timeline Option B, Core Stops table, photo shot list and final note to match A then B.
+
+## Session 11 update - home address
+- User set start/end (home) to **7 Australia Avenue, Sydney Olympic Park NSW 2127**. Updated header, route, loop times, all Google Maps origin/destination links, driving legs, sun/light table, timeline, sections and references to use 7 Australia Ave. Map link verified resolving to "Home (7 Australia Ave)".
