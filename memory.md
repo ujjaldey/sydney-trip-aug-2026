@@ -290,3 +290,17 @@ This file stores a persistent record of our conversations, decisions, preference
   - Updated sun/light plan with Mount Sugarloaf row and note, shot list, food table, contingencies, practical notes, references and final note.
   - Error fixed: combo driving totals (239 km / 3 hr 17 min; not 334 km / 4 hr 15 min), Mount Sugarloaf-only home leg restored to ~144 km / 1 hr 54 min toll-free, Bulgandry Google Images link fixed, Wikimedia parentheses URLs encoded.
 - **Next step:** user to book lavender farm/lunch, decide sunset option (Long Jetty, Mount Sugarloaf, or combo), and confirm 27 Dec holiday hours.
+
+---
+
+## Session 11 - 2026-12-26 (Girrakool planner: cheaper breakfast, dinner in The Entrance, skip far detours)
+- User said **Saddles Mount White is too expensive** - find a local cafe with good ratings for breakfast, anywhere on the way. Also asked to **add dinner at The Lakehouse Pizza Bar & Grill or another nice/cheap restaurant in The Entrance or on the way home**.
+- User then said **beaches are too far** and to **focus on Girrakool picnic area, Hunter Lavender Farm, Mount Sugarloaf and The Entrance**; **skip additional places - want a relaxed tour**.
+- Rewrote `Girrakool & Hunter Lavender Farm Trip.md` as a relaxed core day:
+  - **Breakfast:** replaced Saddles with **The Old Road Cafe**, 170 Pacific Hwy, Mount White; (02) 4370 1122; 4.4/722 Google reviews; $1-20; Sunday 7am-5pm; ~53 km / ~55 min from SOP and 12 min / 15.6 km to Girrakool. Backup: **47 Oaks Cafe**, 1109 Peats Ridge Rd, Peats Ridge; 0497 650 281; 4.2/420 reviews; $1-20; Sun 7am-2:30pm; 14 min from Old Road Cafe. Both with verified photos and Google Images links.
+  - **Removed all extra detour places:** Somersby Falls, Staples Lookout, Bulgandry Art Site, Warrah/Patonga/Pearl Beach, Krinklewood Estate, Baiame Cave, Finchley Cultural Walk/Lookout, Brooklyn backup, other hill lookouts. Removed their photos, links and references. No beach stops.
+  - **Dinner added:** The Lakehouse Pizza Bar & Grill, 27 The Entrance Rd, The Entrance; 0432 307 375; 4.2/743 reviews; $20-40; Sunday 11am-9pm; 4 min / 2.3 km from Long Jetty. Alternatives with photos: The Lakes Hotel (201 The Entrance Rd; (02) 4332 2166; Sun 10am-12am; late pub), The Entrance Social Club (87 The Entrance Rd; (02) 4332 2001; bistro Sun 11:30am-8:30pm), The Greens/Theo's (10 Warrigal St; (02) 4327 3000; 4.5/476; Sun 10am-11pm). Long Jetty options retained (Long Jetty Hotel, The Savoy, Jolly Good Indian).
+  - **Maps updated (all avoid=tolls):** Full route now uses The Old Road Cafe; still **Mount Sugarloaf first -> Long Jetty -> home** (verified with 7 destinations; 5h32 in Maps). Added **Dinner map - Long Jetty -> The Lakehouse -> home** (verified 1h23 / 98.9 km) and **Sunset combo + dinner map - Lavender -> Sugarloaf -> Long Jetty -> Lakehouse -> home** (verified ~3h11). Removed add-ons and Brooklyn maps.
+  - **Timeline / Food / References / Photography list / Contingencies / Practical notes** rewritten to core relaxed plan; no em dashes or en dashes (all "-").
+  - **Images:** 12 images, all verified 200 with source + Google Images links.
+- **Next step:** confirm 27 Dec holiday hours for The Old Road Cafe/47 Oaks and The Lakehouse/dinner pick on 26 Dec; book lavender farm, Myrtle & Stone (12:45) and The Lakehouse (6:00-6:10 if pre-sunset).

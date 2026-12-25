@@ -4,19 +4,19 @@
 > **Date:** Sunday 27 December 2026 (Christmas long weekend)
 > **Start / finish:** Sydney Olympic Park NSW 2127
 > **Departure:** 8:00 am · **Home:** ~10:05 pm (no hard deadline)
-> **Route:** Sydney Olympic Park → Saddles, Mount White (breakfast) → Girrakool picnic area → Wollombi (lunch + brook) → Hunter Lavender Farm, Broke (2 hrs) → **Mount Sugarloaf Lookout and/or Long Jetty Wharf (sunset)** → Sydney Olympic Park
-> **Style:** Photography-focused road trip - open countryside, a character village, lavender fields, and two sunset alternatives (west-facing lake jetty or 412 m hilltop). One short forest/waterfall stop at Girrakool, included at your request.
-> **Driving:** Toll-free route (Google Maps links use `avoid=tolls`) · **~390 km / ~6 hr driving** for the whole loop
+> **Route:** Sydney Olympic Park → The Old Road Cafe, Mount White (breakfast) → Girrakool picnic area → Wollombi (lunch + brook) → Hunter Lavender Farm, Broke (2 hrs) → **Mount Sugarloaf Lookout → Long Jetty Wharf** (sunset) → **The Lakehouse / The Entrance** (dinner) → Sydney Olympic Park
+> **Style:** Relaxed, photography-focused road trip - one easy waterfall loop, a character village, lavender fields, a hilltop panorama, a west-facing lake sunset and a casual dinner in The Entrance. No beach stops and no far detours.
+> **Driving:** Toll-free route (Google Maps links use `avoid=tolls`) · **~383 km / ~5 hr 50 min driving** for the core loop
 > **Status:** ✅ Day plan - book the lavender farm and lunch first (see [Before You Go](#before-you-go---lock-these-in-first))
 
 ---
 
 ## ⚠️ Four Things to Know Before You Go
 
-1. **Sunset is ~8:05 pm, not 8:30 pm.** At Long Jetty the sun sets at **8:05 pm** (Broke 8:06 pm; Sydney Olympic Park 8:08 pm). Civil twilight - the soft afterglow - lasts until about **8:36 pm**. The plan therefore puts you at the jetty by **7:20-7:30 pm** for the 8:05 pm sunset, and keeps you there until ~8:35 pm for the colour.
-2. **Hunter Lavender Farm is open on 27 Dec, but the bloom is patchy this season.** The official farm update (photos taken 18-22 Dec 2026) says the largest field is flowering more slowly than expected; the smaller **Riverina Field** is carrying the best blooms. There are still gardens, the lavender labyrinth, honey tasting, distillation sessions and the Lavender Bar - but go with realistic expectations and check their Instagram/site on 26 Dec.
+1. **Sunset is ~8:05 pm, not 8:30 pm.** At Long Jetty the sun sets at **8:05 pm** (Broke 8:06 pm; Sydney Olympic Park 8:08 pm). Civil twilight - the soft afterglow - lasts until about **8:35 pm**. The plan puts you at Long Jetty by **7:20-7:30 pm** for the 8:05 pm sunset, and keeps you there until ~8:35 pm for the colour.
+2. **Hunter Lavender Farm is open on 27 Dec, but the bloom is patchy this season.** The official farm update (photos taken 18-22 Dec 2026) says the largest field is flowering more slowly than expected; the smaller **Riverina Field** is carrying the best blooms. There are still gardens, the lavender labyrinth, honey tasting, distillation sessions and the Lavender Bar - go with realistic expectations and check their Instagram/site on 26 Dec.
 3. **Two hours at the lavender farm needs a double booking - or a call to the farm.** Tickets are sold as **timed sessions (reported as 60 minutes)**, and the farm says tickets are valid for a specific time and date. To get your full 2 hours, book **two consecutive sessions** (e.g. 2:30 pm + 3:30 pm; $16 per adult per session) **or contact the farm first** and ask if one entry allows a longer stay in the gardens/Lavender Bar. Do this before paying.
-4. **Two sunset alternatives - both sunset at ~8:05 pm.** **Long Jetty Wharf** is the west-facing lake jetty (classic over-water sunset, early dinner in Long Jetty). **Mount Sugarloaf Lookout** is a 412 m drive-up hilltop with a panoramic west/south-west sunset and city lights after dark. You can pick one, or chain them: **Mount Sugarloaf first (~5:25 pm), then Long Jetty (~7:00 pm), then home** - see the [Sunset combo map](#route-overview--maps).
+4. **Two sunset alternatives - and a relaxed dinner plan.** **Mount Sugarloaf Lookout** (412 m drive-up hilltop) and **Long Jetty Wharf** (west-facing lake jetty) are both around **8:05 pm** sunset. You can pick one, or chain them: **Mount Sugarloaf first (~5:25 pm), then Long Jetty (~7:00 pm), then home**. Dinner is easy: **The Lakehouse Pizza Bar & Grill** and other casual options in **The Entrance** are only **4 min / 2.3 km** from Long Jetty, or eat at Long Jetty itself. No beach detours needed.
 
 ---
 
@@ -27,20 +27,20 @@
 3. [Sun & Light Plan](#sun--light-plan)
 4. [Hour-by-Hour Timeline](#hour-by-hour-timeline)
 5. [The Stops in Detail](#the-stops-in-detail)
-    1. [Saddles, Mount White - Breakfast](#1-saddles-mount-white---breakfast)
+    1. [The Old Road Cafe, Mount White - Breakfast](#1-the-old-road-cafe-mount-white---breakfast)
     2. [Girrakool Picnic Area - Picnic, Waterfall & Easy Loop](#2-girrakool-picnic-area---picnic-waterfall--easy-loop)
     3. [The Scenic Drive - Peats Ridge to Wollombi](#3-the-scenic-drive---peats-ridge-to-wollombi)
     4. [Wollombi - Lunch & Brook Wander](#4-wollombi---lunch--brook-wander)
     5. [Hunter Lavender Farm, Broke - 2 Hours](#5-hunter-lavender-farm-broke---2-hours)
     6. [Sunset Alternative A - Long Jetty Wharf](#6-sunset-alternative-a---long-jetty-wharf)
     7. [Sunset Alternative B - Mount Sugarloaf Lookout](#7-sunset-alternative-b---mount-sugarloaf-lookout)
-6. [Nearby & On-the-Way Detours - Little Extras](#nearby--on-the-way-detours---little-extras)
-7. [Small Detours & Photo Stops - At a Glance](#small-detours--photo-stops---at-a-glance)
-8. [Photography Shot List](#photography-shot-list)
-9. [Food & Coffee - Where to Eat](#food--coffee---where-to-eat)
-10. [Contingencies - If You Fall Behind or Get Tired](#contingencies---if-you-fall-behind-or-get-tired)
-11. [Practical Notes & Packing](#practical-notes--packing)
-12. [References & Further Reading](#references--further-reading)
+    8. [Dinner - The Lakehouse & The Entrance](#8-dinner---the-lakehouse--the-entrance)
+6. [Core Stops & Timing - At a Glance](#core-stops--timing---at-a-glance)
+7. [Photography Shot List](#photography-shot-list)
+8. [Food & Coffee - Where to Eat](#food--coffee---where-to-eat)
+9. [Contingencies - If You Fall Behind or Get Tired](#contingencies---if-you-fall-behind-or-get-tired)
+10. [Practical Notes & Packing](#practical-notes--packing)
+11. [References & Further Reading](#references--further-reading)
 
 ---
 
@@ -50,42 +50,47 @@
 |---|------|---------|--------|
 | 1 | **Book Hunter Lavender Farm** | 125 Adams Peak Rd, Broke NSW 2330. Open daily 10am-5pm, 5 Dec 2026 - 3 Jan 2027. **Closed 24, 25, 31 Dec and 1 Jan.** $16 adults / $9 children 5-12. Target arrival **2:20-2:30 pm**; book **2:30-4:30 pm as two consecutive sessions** (or confirm longer stay with the farm). | [Book here](https://hunterlavenderfarm.com.au/products/lavenderfieldwalk) · 0430 402 594 |
 | 2 | **Book lunch in Wollombi** | Target **12:45-1:45 pm**. **Myrtle & Stone** (2877 Wollombi Rd) is the pick - Sunday hours 8am-2pm, so book a table for 12:45 and order promptly. **Backup:** Wollombi Tavern (2994 Great North Rd), open 10am-10pm, lunch until 3pm. **Do not rely on Wollombi General Store - it is closed 25-27 Dec.** | Myrtle & Stone: (02) 4998 3220 · Tavern: (02) 4998 3261 |
-| 3 | **Pay Girrakool entry** | **$8 per vehicle per day**, payable by card at the on-site machine or via the **Park'nPay app**. Carpark open **7am-8pm** during daylight saving. Same park fee covers Somersby Falls picnic area on the same day. | [Park'nPay](https://parknpay.nsw.gov.au/) |
-| 4 | **Book breakfast (optional but smart)** | Saddles opens 8am; Sunday breakfast is busy. A table at **9:00 am** removes the wait. There is a **10% weekend surcharge**. | (02) 4370 1152 · [Book](https://www.saddlesmountwhite.com.au/book) |
-| 5 | **Check alerts the night before / morning of** | NPWS alerts for Brisbane Water NP and Yengo NP; NSW Traffic; BOM fire weather and forecast. **Piles Creek Loop is partly closed** (west side between the suspension bridge and Bundilla Lookout) - the picnic area, Girrakool Loop, Great North Walk, Somersby Falls, Staples Lookout and Bulgandry remain open. Baiame Cave and Finchley access tracks are unsealed - check after rain. | [Brisbane Water alerts](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/brisbane-water-national-park/local-alerts) · [Yengo alerts](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/yengo-national-park/local-alerts) · [Live Traffic](https://www.livetraffic.com/) |
+| 3 | **Pay Girrakool entry** | **$8 per vehicle per day**, payable by card at the on-site machine or via the **Park'nPay app**. Car park open **7am-8pm** during daylight saving. | [Park'nPay](https://parknpay.nsw.gov.au/) |
+| 4 | **Breakfast - The Old Road Cafe** | **170 Pacific Hwy, Mount White NSW 2250** · (02) 4370 1122. Sunday **7am-5pm**; open daily from 7am. **4.4 stars / 722 Google reviews**, $1-20 per person. No expensive set menu; casual, walk-in friendly. Target arrival **8:55 am**. Backup: **47 Oaks Cafe**, Peats Ridge (Sun 7am-2:30pm). | Call to check 27 Dec holiday hours: (02) 4370 1122 |
+| 5 | **Confirm bookings / holiday hours** | 27 Dec is the Sunday of the Christmas long weekend (Monday 28 Dec is the additional Boxing Day public holiday). Call the farm, Myrtle & Stone and your dinner pick on **26 Dec**. Check **The Lakehouse** hours/closing time if eating after sunset. | Call ahead on 26 Dec |
 | 6 | **Know the two-hour farm constraint** | If only morning/earlier slots are left, take the **2:00 pm** slot and trim Girrakool by 20 minutes or grab lunch to go in Wollombi. If only a 3:00 pm slot is available, leave Wollombi as soon as lunch ends and skip the brook wander. | Decide after booking |
-| 7 | **Choose at most one add-on** | The main timeline is already full. See [Nearby & On-the-Way Detours](#nearby--on-the-way-detours---little-extras): Somersby Falls, Staples Lookout, Bulgandry, Krinklewood, Baiame Cave and Finchley all need extra time. | Decide the night before |
+| 7 | **Keep it relaxed** | No beach stops and no far detours. The core day is breakfast, Girrakool, Wollombi lunch, lavender, Mount Sugarloaf and/or Long Jetty, and dinner in The Entrance. If you are running late, skip a lookout or the brook wander - not lunch or the farm. | Decide on the day |
 
-> **Holiday-hours warning:** 27 Dec is the Sunday of the Christmas long weekend (Monday 28 Dec is the additional Boxing Day public holiday). Call the farm and lunch venue on **26 Dec** to confirm they are trading and that your booking is held. Krinklewood is open on **27 Dec only** (10am-5pm) and Cézan there is 11am-2pm only.
+> **Holiday-hours warning:** Call the breakfast cafe, farm, lunch venue and dinner venue on **26 Dec** to confirm they are trading. National park gates at Girrakool lock at 8pm.
 
 ---
 
 ## Route Overview & Maps
 
 ```
-Toll-free loop (~390 km, ~6 hr driving + stops)
+Toll-free relaxed loop (~383 km, ~5 hr 50 min driving + stops)
 
 8:00 am   Sydney Olympic Park
-9:00 am   Saddles, Mount White - breakfast
-10:10 am  Girrakool picnic area, Brisbane Water NP - picnic + easy loop walk
+8:55 am   The Old Road Cafe, Mount White - breakfast
+9:45 am   Drive to Girrakool (15.6 km, ~12 min)
+10:00 am  Girrakool picnic area, Brisbane Water NP - easy loop + waterfall
+11:35 am  Drive to Wollombi (72 km, ~1 hr 07 min)
 12:45 pm  Wollombi - lunch + brook wander
-2:20 pm   Hunter Lavender Farm, Broke - 2 hours
+1:45 pm   Drive to Hunter Lavender Farm (33 km, ~31 min)
+2:30 pm   Hunter Lavender Farm, Broke - 2 hours
 4:30 pm   Depart Broke
-Option A (Long Jetty):  6:25 pm early dinner -> 8:05 pm sunset -> home ~10:05 pm
-Option B (Sugarloaf):   5:25 pm hilltop -> 8:05 pm sunset -> home ~10:30 pm
-Combo (both, map route): Sugarloaf 5:25 pm -> Long Jetty 7:00 pm -> 8:05 pm sunset -> home ~10:05 pm
+Option A (Long Jetty only):  ~6:05 pm The Entrance / dinner -> 7:20 pm Long Jetty sunset
+Option B (Sugarloaf only):   ~5:25 pm Mount Sugarloaf -> 8:05 pm hilltop sunset
+Combo (map route):           ~5:25 pm Mount Sugarloaf -> ~7:00 pm Long Jetty -> 8:05 pm sunset
+Dinner:                      The Lakehouse / The Entrance (4 min from Long Jetty) or Long Jetty
+Home:                        ~10:05 pm Sydney Olympic Park
 ```
 
 ### 🗺️ Maps (toll-free)
 
-- **[Full route map - every stop, Sugarloaf first, then Long Jetty, then home](https://www.google.com/maps/dir/?api=1&origin=Sydney%20Olympic%20Park%20NSW%202127&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Saddles%20Mount%20White%20NSW%202250%7CGirrakool%20Picnic%20Area%20Somersby%20NSW%202250%7CWollombi%20NSW%202325%7CHunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330%7CMount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls)**
-  Sydney Olympic Park → Saddles → Girrakool → Wollombi → Hunter Lavender Farm → **Mount Sugarloaf Lookout → Long Jetty Wharf** → Sydney Olympic Park.
-- **[Morning map - SOP → Saddles → Girrakool → Wollombi](https://www.google.com/maps/dir/?api=1&origin=Sydney%20Olympic%20Park%20NSW%202127&destination=Wollombi%20NSW%202325&waypoints=Saddles%20Mount%20White%20NSW%202250%7CGirrakool%20Picnic%20Area%2C%20Somersby%20NSW%202250&travelmode=driving&avoid=tolls)**
+- **[Full route map - breakfast → Girrakool → Wollombi → Lavender → Mount Sugarloaf → Long Jetty → home](https://www.google.com/maps/dir/?api=1&origin=Sydney%20Olympic%20Park%20NSW%202127&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=The%20Old%20Road%20Cafe%2C%20170%20Pacific%20Hwy%2C%20Mount%20White%20NSW%202250%7CGirrakool%20Picnic%20Area%2C%20Somersby%20NSW%202250%7CWollombi%20NSW%202325%7CHunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330%7CMount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls)**
+  Sydney Olympic Park → The Old Road Cafe → Girrakool → Wollombi → Hunter Lavender Farm → **Mount Sugarloaf Lookout → Long Jetty Wharf** → Sydney Olympic Park.
+- **[Morning map - SOP → The Old Road Cafe → Girrakool → Wollombi](https://www.google.com/maps/dir/?api=1&origin=Sydney%20Olympic%20Park%20NSW%202127&destination=Wollombi%20NSW%202325&waypoints=The%20Old%20Road%20Cafe%2C%20170%20Pacific%20Hwy%2C%20Mount%20White%20NSW%202250%7CGirrakool%20Picnic%20Area%2C%20Somersby%20NSW%202250&travelmode=driving&avoid=tolls)**
 - **[Afternoon map - Wollombi → Lavender Farm → Long Jetty → home](https://www.google.com/maps/dir/?api=1&origin=Wollombi%20NSW%202325&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls)**
-- **[Sunset combo map - Lavender Farm → Mount Sugarloaf → Long Jetty → home](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls)** (this is the requested order: Sugarloaf first, then Long Jetty, then home)
+- **[Sunset combo map - Lavender Farm → Mount Sugarloaf → Long Jetty → home](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls)** (Sugarloaf first, then Long Jetty, then home)
 - **[Hill sunset alternative map - Lavender Farm → Mount Sugarloaf → home](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286&travelmode=driving&avoid=tolls)** (Mount Sugarloaf only)
-- **[Backup sunset map - Lavender Farm → Brooklyn → home](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Brooklyn%20NSW%202083&travelmode=driving&avoid=tolls)** (shorter run home if you are tired)
-- **[Girrakool nearby add-ons map - Girrakool → Somersby Falls → Staples Lookout → Bulgandry → Wollombi](https://www.google.com/maps/dir/?api=1&origin=Girrakool%20Picnic%20Area%2C%20Somersby%20NSW&destination=Wollombi%20NSW%202325&waypoints=Somersby%20Falls%20Picnic%20Area%2C%20Somersby%20NSW%7CStaples%20Lookout%2C%20Kariong%20NSW%7CBulgandry%20Art%20Site%2C%20Kariong%20NSW&travelmode=driving&avoid=tolls)** (only if you have time for more than one add-on)
+- **[Dinner map - Long Jetty → The Lakehouse, The Entrance → home](https://www.google.com/maps/dir/?api=1&origin=Long%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=The%20Lakehouse%20Pizza%20Bar%20and%20Grill%2C%2027%20The%20Entrance%20Rd%2C%20The%20Entrance%20NSW%202261&travelmode=driving&avoid=tolls)**
+- **[Sunset combo + dinner map - Lavender Farm → Sugarloaf → Long Jetty → The Lakehouse → home](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261%7CThe%20Lakehouse%20Pizza%20Bar%20and%20Grill%2C%2027%20The%20Entrance%20Rd%2C%20The%20Entrance%20NSW%202261&travelmode=driving&avoid=tolls)**
 
 > **Toll note:** all links use Google Maps' **`avoid=tolls`** setting. From Sydney Olympic Park the toll-free route runs via the A3/A1 to the M1 north of Wahroonga; the return exits the M1 at Pennant Hills Road before NorthConnex. The M1 north of Sydney, Tourist Drive 33 and the Hunter Expressway are toll-free.
 
@@ -93,17 +98,19 @@ Combo (both, map route): Sugarloaf 5:25 pm -> Long Jetty 7:00 pm -> 8:05 pm suns
 
 | Leg | Distance | Pure driving | Notes |
 |-----|----------|--------------|-------|
-| Sydney Olympic Park → Saddles, Mount White | 57 km | ~55 min | Toll-free via A3/A1/M1. Arrive ~9:00 am. |
-| Saddles → Girrakool picnic area | 17 km | ~16 min | M1 north, exit at Calga/Peats Ridge, then Quarry Rd through the tunnel. |
+| Sydney Olympic Park → The Old Road Cafe, Mount White | ~53 km | ~55 min | Toll-free via A3/A1/M1. Arrive ~8:55 am. |
+| The Old Road Cafe → Girrakool picnic area | 15.6 km | ~12 min | Back onto the M1 north, exit at Calga/Peats Ridge, then Quarry Rd through the tunnel. |
 | Girrakool → Wollombi | 72 km | ~1 hr 07 min | Fastest is the scenic route: Peats Ridge Rd → George Downes Dr → Great North Rd (Tourist Drive 33). Sealed but narrow and winding in places. |
 | Wollombi → Hunter Lavender Farm | 33 km | ~31 min | Paynes Crossing Rd → Wollombi Rd → Milbrodale Rd → Adams Peak Rd; some rough patches possible. |
 | Hunter Lavender Farm → Long Jetty Wharf | 113 km | ~1 hr 30 min - 1 hr 43 min | Via Broke Rd → Wine Country Dr → M1 south → Wyong Rd. Easy highway run after a long day. |
 | Hunter Lavender Farm → Mount Sugarloaf Lookout | 70.5 km | ~55 min | Hunter Expressway M15 → George Booth Dr → Mount Sugarloaf Rd (sealed). |
 | Mount Sugarloaf → Long Jetty Wharf | 72 km | ~53 min | M1 south; this is the combo route - Sugarloaf first, then Long Jetty. |
+| Long Jetty Wharf → The Lakehouse, The Entrance | 2.3 km | ~4 min | Oakland Ave; tiny detour from the jetty, not a beach run. |
+| The Lakehouse → Sydney Olympic Park | ~98 km | ~1 hr 25 min - 1 hr 33 min | Via M1 south, exit Pennant Hills Rd before NorthConnex; toll-free. |
 | Mount Sugarloaf → Sydney Olympic Park | ~144 km | ~1 hr 54 min toll-free | Via M1, exit Pennant Hills Rd before NorthConnex. |
 | Long Jetty → Sydney Olympic Park | 96 km | ~1 hr 29 min | M1 south, exit Pennant Hills Rd before NorthConnex; toll-free. |
-| **Sunset combo total** | **~239 km from the farm** | **~3 hr 17 min driving after the farm** | Farm → Sugarloaf (~55 min) → 30-40 min at lookout → Long Jetty (~53 min) → sunset → home (~1 hr 29 min). Adds only ~28 km and ~10-20 min over the Long Jetty-only drive, plus the 30-40 min lookout stop. |
-| **Total (Long Jetty option)** | **~388 km** | **~6 hr 02 min** | Add ~15-20 min buffer per leg for traffic, parking and photos. |
+| **Sunset combo total** | **~239 km from the farm** | **~3 hr 17 min driving after the farm** | Farm → Sugarloaf (~55 min) → 30-40 min at lookout → Long Jetty (~53 min) → sunset → home (~1 hr 29 min). Adds only ~28 km and ~10-20 min over the Long Jetty-only drive, plus the lookout stop. |
+| **Core loop total (Long Jetty option)** | **~383 km** | **~5 hr 50 min** | Add ~15-20 min buffer per leg for traffic, parking and photos. |
 
 > **Scenic-route note:** Google may route Girrakool → Wollombi via the M1/Hunter Expressway and Wollombi Road instead of Tourist Drive 33. Both are about the same time; if you want the Peats Ridge-Bucketty-Wollombi drive, add **Kulnura NSW** as a waypoint. The back roads are popular with motorcyclists and kangaroos are active at dusk - drive to the conditions and do not rush the afternoon.
 
@@ -121,18 +128,20 @@ Combo (both, map route): Sugarloaf 5:25 pm -> Long Jetty 7:00 pm -> 8:05 pm suns
 | **Long Jetty (sunset stop)** | **5:44 am** | **8:05 pm** | **~7:15-8:05 pm** | **~8:35 pm** |
 | **Mount Sugarloaf (sunset alternative B)** | **5:44 am** | **~8:05 pm** | **~7:15-8:05 pm** | **~8:35 pm** |
 
-> 🌅 **Your sunset is at ~8:05 pm at both stops** - Long Jetty at **8:05 pm**, Mount Sugarloaf at about the same time (a few minutes earlier as it is further west). It is about 25 minutes earlier than the 8:30 pm you had in mind, but the sky stays luminous until ~8:35 pm. For Long Jetty, arrive by **7:20-7:30 pm** to park, walk the jetty and find your composition; for Mount Sugarloaf, arrive by **6:00 pm** for a picnic and pick your spot.
+> 🌅 **Your sunset is at ~8:05 pm at both stops** - Long Jetty at **8:05 pm**, Mount Sugarloaf at about the same time (a few minutes earlier as it is further west). The sky stays luminous until ~8:35 pm. For Long Jetty, arrive by **7:20-7:30 pm** to park, walk the jetty and find your composition; for Mount Sugarloaf, arrive by **6:00 pm** for a picnic and to pick your spot.
 
 **Light through the day:**
 
 | Window | Where you are | What the light is doing |
 |--------|---------------|------------------------|
-| 8:00-10:00 am | Saddles / drive | Soft morning light; low sun on the Saddles gardens and homestead. |
-| 10:10 am-12:00 pm | Girrakool | Bright, dappled forest light. Waterfall long exposures work well with an ND filter. |
+| 8:00-8:55 am | Drive to Mount White | Soft morning light; low sun on the highway and bushland. |
+| 8:55-9:45 am | The Old Road Cafe | Morning light on the verandah and outdoor tables; good for coffees, breakfast plates and candid people frames. |
+| 9:45-10:10 am | Drive to Girrakool | Bright morning light through the trees. |
+| 10:10 am-11:35 am | Girrakool | Bright, dappled forest light. Waterfall long exposures work well with an ND filter. |
 | 12:30-2:00 pm | Wollombi | Harsh midday sun - shoot in the shade of verandahs, along the brook, or focus on people/street details. |
 | 2:30-4:30 pm | Hunter Lavender Farm | Strong afternoon sun; use backlight and polariser, shoot the lavender rows with the Brokenback Range behind. Light softens toward 4:30. |
-| 6:25-7:30 pm | Long Jetty foreshore | Warm lead-in; good time for an early dinner and a walk along the lake. |
-| 5:25-6:05 pm | Mount Sugarloaf (alternative B) | Late afternoon sun across the Hunter Valley; good for the panorama before the light softens. |
+| 5:25-6:05 pm | Mount Sugarloaf (combo or alternative B) | Late afternoon sun across the Hunter Valley; good for the panorama before the light softens. |
+| 6:25-7:30 pm | Long Jetty / The Entrance | Warm lead-in; good time for early dinner and a walk along the lake. |
 | **7:30-8:35 pm** | **Long Jetty wharf** | **Golden hour → 8:05 pm sunset → pink/purple afterglow.** Reflections on the lake are best when the wind drops. |
 
 ---
@@ -142,43 +151,59 @@ Combo (both, map route): Sugarloaf 5:25 pm -> Long Jetty 7:00 pm -> 8:05 pm suns
 | Time | What | Notes |
 |------|------|-------|
 | **8:00 am** | Depart Sydney Olympic Park | Toll-free A3/A1/M1. Fuel up before leaving. |
-| **8:58-9:00 am** | Arrive Saddles, Mount White | Park in the main car park; 1-2 min walk to the restaurant. |
-| **9:00-9:50 am** | Breakfast at Saddles | Order pastries/coffee + a cooked breakfast. 10% Sunday surcharge. |
-| **9:50-10:10 am** | Drive Saddles → Girrakool | 17 km, ~16 min. |
-| **10:10-11:35 am** | Girrakool picnic area | Pay $8 entry. 45-60 min Girrakool Loop (easy) + 20-25 min picnic/wildlife/relax. See the expanded Girrakool menu for waterfall and easy-trek options. |
+| **8:55-9:45 am** | Breakfast at The Old Road Cafe, Mount White | Casual, good-value breakfast - egg rolls, bacon rolls, burgers, big breakfast, coffee. Sun 7am-5pm. |
+| **9:45-10:00 am** | Drive The Old Road Cafe → Girrakool | 15.6 km, ~12 min. |
+| **10:00-11:35 am** | Girrakool picnic area | Pay $8 entry. 45-60 min easy Girrakool Loop + 20-25 min picnic/wildlife/relax. See the Girrakool menu below for waterfall and easy-trek details. |
 | **11:35 am-12:45 pm** | Drive Girrakool → Wollombi | ~72 km, ~1 hr 07 min via Peats Ridge / George Downes Dr. |
 | **12:45-1:45 pm** | Lunch in Wollombi | Myrtle & Stone (book; closes 2pm) or Wollombi Tavern. Short brook/main-street wander. |
 | **1:45-2:20 pm** | Drive Wollombi → Hunter Lavender Farm | 33 km, ~31 min. |
 | **2:20-2:30 pm** | Arrive farm, check in | 10 min early for your 2:30 pm session; hat, water, camera. |
 | **2:30-4:30 pm** | Hunter Lavender Farm - **2 hours** | Field + photo trail, Labyrinth, gardens, honey tasting, distillation, gelato at the Lavender Bar. |
-| **4:30 pm** | Leave Hunter Lavender Farm | Begin drive to your chosen sunset stop. **Latest safe departure ~5:35 pm** for Long Jetty. |
-| **6:25-7:20 pm** | Early dinner at Long Jetty (Option A) | Long Jetty Hotel, The Savoy, or Jolly Good Indian. |
-| **7:20-8:35 pm** | **Sunset at Long Jetty wharf** | Sunset **8:05 pm**; stay for the afterglow until ~8:35 pm. |
+| **4:30 pm** | Leave Hunter Lavender Farm | Choose Long Jetty only, Mount Sugarloaf only, or the Sugarloaf-first combo. |
+| **6:10-7:05 pm** | Early dinner in The Entrance (Option A) | **The Lakehouse** (27 The Entrance Rd; 4 min from Long Jetty) or The Lakes Hotel / The Entrance Social Club / The Greens. |
+| **7:10-7:30 pm** | Drive to Long Jetty Wharf | 4 min / 2.3 km from The Lakehouse; park and walk the jetty. |
+| **7:30-8:35 pm** | **Sunset at Long Jetty wharf** | Sunset **8:05 pm**; stay for the afterglow until ~8:35 pm. |
 | **8:35-10:05 pm** | Drive home → Sydney Olympic Park | ~96 km, ~1 hr 29 min, toll-free. Home around 10:05 pm. |
 
-> **Sugarloaf-first combo (the map route):** If you want both sunset stops, leave the farm at **4:30 pm** → **Mount Sugarloaf Lookout** (~70.5 km, ~55 min; arrive ~5:25 pm) → stay 30-40 min → **Long Jetty Wharf** (~72 km, ~53 min; arrive ~7:00 pm) → sunset 8:05 pm → home ~10:05 pm. See the [Sunset combo map](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls).
+> **Sugarloaf-first combo (the map route):** leave the farm at **4:30 pm** → **Mount Sugarloaf Lookout** (~70.5 km, ~55 min; arrive ~5:25 pm) → stay 30-40 min → **Long Jetty Wharf** (~72 km, ~53 min; arrive ~7:00 pm) → sunset 8:05 pm → home ~10:05 pm. See the [Sunset combo map](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls).
 >
-> **Total day:** ~14 hours door-to-door; ~6 hours of driving and ~8 hours of stops, food and walking. No fixed return deadline, so if lunch or the farm runs long, the sunset still works as long as you leave Broke by ~5:35 pm for Long Jetty, or ~4:45 pm if adding Mount Sugarloaf first.
+> **Combo + dinner at The Lakehouse:** leave Mount Sugarloaf by ~5:55 pm → The Lakehouse ~6:50 pm → order pizza/grill quickly (6:50-7:35 pm) → Long Jetty 4 min away by ~7:40 pm. Tight but doable; otherwise eat at Long Jetty or after sunset.
+>
+> **Total day:** ~14 hours door-to-door; ~6 hours driving and ~8 hours of stops, food and walking. No fixed return deadline, so if lunch or the farm runs long, the sunset still works as long as you leave Broke by ~5:35 pm for Long Jetty, or ~4:30 pm if adding Mount Sugarloaf first.
 
 ---
 
 ## The Stops in Detail
 
-### 1. [Saddles, Mount White - Breakfast](https://www.google.com/search?tbm=isch&q=Saddles+Mount+White+restaurant)
+### 1. [The Old Road Cafe, Mount White - Breakfast](https://www.google.com/search?tbm=isch&q=The+Old+Road+Cafe+Mount+White)
 
-**20 Ashbrookes Rd, Mount White NSW 2250** · (02) 4370 1152 · [Website](https://www.saddlesmountwhite.com.au/) · [Google Maps](https://www.google.com/maps/search/?api=1&query=Saddles+Mount+White+20+Ashbrookes+Rd+Mount+White+NSW+2250)
+**170 Pacific Hwy, Mount White NSW 2250** · (02) 4370 1122 · [Love Central Coast listing](https://www.lovecentralcoast.com/the-old-road-cafe) · [Google Maps](https://www.google.com/maps/search/?api=1&query=The+Old+Road+Cafe+170+Pacific+Hwy+Mount+White+NSW+2250)
 
-<a href="https://www.saddlesmountwhite.com.au/"><img src="https://images.squarespace-cdn.com/content/v1/6a5af476ef0ac07627a5f195/17122d27-aeaa-4931-8d1d-dd825f5ea3e0/slide-03.jpg?format=500w" width="400" alt="Saddles, Mount White dining room"></a>\
-_Photo: [Saddles, Mount White](https://www.saddlesmountwhite.com.au/) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=Saddles+Mount+White+restaurant)_
+<a href="https://www.lovecentralcoast.com/the-old-road-cafe"><img src="https://www.lovecentralcoast.com/sites/default/files/styles/large/public/The%20Old%20Road%20Cafe.jpg?itok=379QkFBd" width="400" alt="The Old Road Cafe, Mount White"></a>\
+_Photo: [Love Central Coast - The Old Road Cafe](https://www.lovecentralcoast.com/the-old-road-cafe) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=The+Old+Road+Cafe+Mount+White)_
 
-The civilised way to start the drive: a destination bakehouse/restaurant on 28 acres at Mount White, just off the M1. It is far better than a servo stop - and it sets the tone for a relaxed day.
+A relaxed, good-value roadside cafe on the old Pacific Highway at Mount White - the sensible swap for an expensive destination breakfast. It is **1 min from the M1 turn-off**, on the way to Girrakool, with indoor and outdoor seating, friendly service and generous breakfast rolls, burgers and coffee.
 
-- **Hours:** Open daily from 8:00 am; Sunday 8:00 am-5:00 pm. Breakfast service until ~10:30 am.
-- **Order:** Coffee + a pastry from the bakehouse, or the full breakfast menu (porridge, avocado on toast, pastrami and egg roll, the Saddles breakfast). Menu prices looked like $12-32 before the 10% weekend surcharge.
-- **Photo style:** Homestead architecture, the nursery/garden, tables in soft morning light, candid people/street frames. Great place for a "slow morning" opening frame.
-- **Best time:** 9:00-9:50 am - early enough to beat the Sunday brunch rush, late enough for full breakfast service.
-- **Access / parking:** On-site car park, free.
-- **Verdict:** ✅ **Must-go - breakfast stop.** Book a table if you can; otherwise arrive right at 9:00.
+- **Rating / price:** **4.4 stars / 722 Google reviews**; **$1-20 per person** (Google price band). Much cheaper than a $40+ restaurant breakfast.
+- **Hours:** Open daily from **7am**; Sunday **7am-5pm**. Check 27 Dec holiday hours on (02) 4370 1122.
+- **What to order:** Bacon and egg roll, egg roll, big breakfast plate, burgers, sandwiches, coffee and milkshakes - all day breakfast/lunch style.
+- **On the way:** ~53 km / ~55 min toll-free from Sydney Olympic Park; only **12 min / 15.6 km** to Girrakool. Arrive ~8:55 am, eat 8:55-9:45 am, still at Girrakool for 10:00 am.
+- **Photo style:** Verandah and outdoor tables in soft morning light, coffee and breakfast plates, candid people/road-trip frames, bushland backdrop.
+- **Parking:** On-site parking; easy stop.
+- **Verdict:** ✅ **Best-value breakfast stop on the route.**
+
+#### Backup breakfast - [47 Oaks Cafe, Peats Ridge](https://www.google.com/search?tbm=isch&q=47+Oaks+Cafe+Peats+Ridge)
+
+**1109 Peats Ridge Rd, Peats Ridge NSW 2250** · 0497 650 281 · [Official site](https://www.47oaks.store) · [Google Maps](https://www.google.com/maps/search/?api=1&query=47+Oaks+Cafe+1109+Peats+Ridge+Rd+Peats+Ridge+NSW+2250)
+
+<a href="https://www.47oaks.store"><img src="https://images.squarespace-cdn.com/content/v1/664589f8e5fae513be2fdde6/6bdfd94f-04c9-4885-a4e2-5875beee3b4f/IMG_2551.jpeg?format=500w" width="400" alt="47 Oaks Cafe, Peats Ridge"></a>\
+_Photo: [47 Oaks Cafe](https://www.47oaks.store) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=47+Oaks+Cafe+Peats+Ridge)_
+
+- **Rating / price:** **4.2 stars / 420 Google reviews**; **$1-20 per person**.
+- **Hours:** Open 7 days; Sunday **7am-2:30pm** (kitchen closes 2pm; coffee and cakes until 2:30pm). Walk-ins only - no reservations.
+- **On the way:** 14 min / 19.6 km from The Old Road Cafe, then 16 min / 21.7 km to Girrakool. Use it if The Old Road Cafe is closed or packed.
+- **What to order:** All-day breakfast and lunch menu, big burgers, coffee, cakes.
+- **Verdict:** ⚡ **Good backup - a few minutes further, still cheap and well rated.**
 
 ---
 
@@ -204,20 +229,20 @@ A grassy, well-equipped picnic ground in the northern part of Brisbane Water Nat
 | **Piles Creek waterfall side trip** | ~70 m from Illoura Lookout, 10-15 min | Moderate; wooden steps, stepping stones, unfenced top | Top of the big Piles Creek drop into a pool; the waterfall is also seen from Illoura and Andamira lookouts | Stay well back from the cliff edge; creek crossing can be impassable after rain |
 | **Piles Creek Loop** | **4 km loop**, 2 hr 30 min-3 hr | **Grade 5**; challenging | Deep gorge, waterfall, suspension bridge, Bundilla Lookout, dry eucalypt forest | **Partly closed** (checked 23 Dec 2026): west side between the suspension bridge and Bundilla Lookout closed for rockfall works. Do not enter barriers; too long for today |
 | **Mooney Mooney Nature Walk** | **4.2 km one-way**, 2 hr 30 min-3 hr 30 min | **Grade 4**; hard | Creek crossings, rock platforms, rainforest pockets, lookouts, suspension bridge | Starts from Girrakool; a half-day walk, not for today |
-| **Great North Walk access** | From the car park | Hard, long | Connects to the Wondabyne and Patonga sections | Signposted from the picnic area; not for today |
+| **Great North Walk access** | From the car park | Hard, long | Connects to the Wondabyne section | Signposted from the picnic area; not for today |
 
 **The waterfall:** The main waterfall is **Piles Creek waterfall**, a large drop into a pool below the picnic area. The best view of the upper half is from the fenced **Illoura Lookout** and **Andamira Lookout** on the Girrakool Loop; Andamira also looks over the ferny **Leaskes Creek waterfall** amphitheatre. Trees have grown up around the lookouts, so the waterfall is partly filtered - it is best after rain and with a zoom lens. A side trip from Illoura crosses Piles Creek on stepping stones to the unfenced rock platform at the top of the falls - stay well back from the edge, especially on wet rock.
 
 **The easy trek:** The **Girrakool Loop Track** is the easy walk to do. Allow 45-60 min: 5 min at the Aboriginal engraving site, 25-30 min around the lookouts, 10 min for the cascades/waterfall side trips, and 10 min back. If you only have 20-30 min, do the **Aboriginal engraving site + Illoura/Andamira lookouts** and skip the side trips. The full loop is short but has steps and uneven sections - it is not a flat boardwalk. **Piles Creek Loop** is the challenging 4 km / 2.5-3 hr walk - not an easy trek, and partly closed.
 
 - **Opening hours:** Car park open **7:00 am-8:00 pm** during daylight saving; gates locked at closing time.
-- **Entry fee:** **$8 per vehicle per day** - card at the on-site machine or Park'nPay. The same fee covers Somersby Falls picnic area if you visit it the same day (same park).
+- **Entry fee:** **$8 per vehicle per day** - card at the on-site machine or Park'nPay.
 - **Facilities:** Free gas/electric BBQs, picnic tables, flush toilets, drinking water, accessible parking and step-free access around most of the picnic ground.
 - **Wildflowers & wildlife:** Wallabies on the grass, water dragons, kookaburras and black cockatoos; wildflowers peak late winter-spring (not December), but the forest and creek are green in summer. Do not feed wildlife.
 - **Photo style:** Aboriginal engravings (documentary/respectful, no climbing), long-exposure waterfall from Andamira/Illoura (tripod + ND/polariser), Piles Creek cascades and rocks, wallabies on the grass, picnic-table still lifes, light through eucalypts.
 - **Reality check:** This is the one forest/waterfall stop of the day and the brief normally leans to open coast, rock and water. Keep to ~1.5 hours and front-load the engraving site and lookouts.
 - **Parking:** On-site car park including one accessible space; a wooden beam runs along part of the car park. Step-free access around the picnic area and accessible toilets.
-- **Verdict:** ✅ **Must-go - as requested.** Plan 10:10-11:35 am.
+- **Verdict:** ✅ **Must-go - the relaxed nature stop of the day.** Plan 10:00-11:35 am.
 
 ---
 
@@ -227,7 +252,7 @@ A grassy, well-equipped picnic ground in the northern part of Brisbane Water Nat
 
 This is the scenic **Tourist Drive 33** route from the M1 to Wollombi, and it is also the fastest way to lunch. It climbs over the Central Coast hinterland through Peats Ridge, Kulnura and Bucketty, then drops into the Wollombi Valley. It is sealed, but narrower and more winding than the motorway - expect motorcyclists, farm vehicles and wildlife.
 
-- **Photo stops (optional, 5 min each):** roadside produce stalls around Peats Ridge/Kulnura (if open), long valley views off George Downes Drive, and the old sandstone culvert at Fernances Crossing (view from the road only; it is a convict-era relic, not a museum stop).
+- **Photo stops (optional, 5 min each):** roadside produce stalls around Peats Ridge/Kulnura (if open), long valley views off George Downes Drive, and the old sandstone culvert at Fernances Crossing (view from the road only). Skip them if you want a relaxed run to lunch.
 - **Fuel / supplies:** top up before leaving Sydney or on the M1; there is no planned shop stop in Broke. There is fuel on the M1 and at Cessnock/Long Jetty.
 - **Safety:** Do not overtake on bends. Kangaroos and wombats are active near dawn/dusk. Phone signal is patchy once you leave Peats Ridge.
 - **Verdict:** ✅ **The drive is part of the trip** - not just a transfer.
@@ -255,7 +280,7 @@ A small, easy-going country village on Wollombi Brook - old sandstone buildings,
 - **Timing:** Arrive **12:45 pm**; order by **1:00 pm**; leave by **1:45 pm** to make the lavender farm.
 - **Brook wander:** After lunch, spend 15-20 minutes along **Wollombi Brook** (steps down near the village; flat, easy, a few shaded benches). Good for reflections, river oaks, birds and a quiet portrait frame. Avoid the water after heavy rain.
 - **Photo style:** Main-street shopfronts and verandahs, the pub, country characters, the brook and its she-oaks, wall textures/details. Midday sun is harsh - work in open shade and use a 35/50 mm prime.
-- **Verdict:** ✅ **Must-go - lunch + small detour.** Allow ~60 min total.
+- **Verdict:** ✅ **Must-go - lunch + short relaxed wander.** Allow ~60 min total.
 
 ---
 
@@ -290,14 +315,14 @@ The Hunter's first lavender farm, on the slopes below the Brokenback Range near 
 <a href="https://commons.wikimedia.org/wiki/File:Long_Jetty_%2818946704895%29.jpg"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Long_Jetty_%2818946704895%29.jpg?width=400" width="400" alt="Long Jetty stretching into Tuggerah Lake under a sunset sky"></a>\
 _Photo: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Long_Jetty_%2818946704895%29.jpg) (Timothy Roberts) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=Long+Jetty+Wharf+Tuggerah+Lake+sunset)_
 
-**One of the day's two sunset alternatives** - the other is Mount Sugarloaf Lookout (next section). The 351-metre **Long Jetty** reaches straight into **Tuggerah Lake**, facing **west** - one of the Central Coast's best sunset stages. This is the classic over-water sunset and the reason to push on past the lavender farm. It adds only about 40 minutes of driving compared with going straight home from Broke.
+**One of the day's two sunset alternatives** - the other is Mount Sugarloaf Lookout (next section). The 351-metre **Long Jetty** reaches straight into **Tuggerah Lake**, facing **west** - one of the Central Coast's best sunset stages.
 
-- **Sunset:** **8:05 pm** at Long Jetty. Arrive **7:20-7:30 pm**; stay until **8:35 pm** for the afterglow. If doing the Sugarloaf-first combo, arrive around **7:00 pm** - skip the sit-down dinner or grab takeaway.
+- **Sunset:** **8:05 pm** at Long Jetty. Arrive **7:20-7:30 pm**; stay until **8:35 pm** for the afterglow. If doing the Sugarloaf-first combo, arrive around **7:00 pm** and eat before or after.
 - **Parking:** Free car parks along **Tuggerah Parade** near Archbold Road; there is an allocated accessible car park near the toilet block. It gets busy on summer weekends - arriving 40 minutes early helps.
 - **The three jetties:** **Long Jetty** (351 m, the icon - busiest), **Watkin's Jetty** (~650 m south, 250 m long - quieter), **Parry's Jetty** (~1.2 km south, 102 m). If Long Jetty is packed with tripods, walk south to Watkin's for a cleaner composition. Access is flat and paved; the jetty is 1.4 m wide with a handrail on one side, so be considerate of others walking out.
 - **Photo style:** Jetty as a leading line into the sun, long-exposure lake reflections (6-stop ND), silhouettes of walkers/fishermen, pink/purple afterglow, birds over the lake. Best reflections need calm wind - check the breeze before committing to the jetty tip.
 - **Photo etiquette:** The jetty is narrow and shared with walkers and fishers - do not block the whole deck with a tripod; keep bags to the side and ask before including close portraits.
-- **Early dinner:** Eat **6:25-7:20 pm** before the light show. Good options: **Long Jetty Hotel** (407 The Entrance Rd; pub meals, open Sunday until midnight), **The Savoy** (391 The Entrance Rd; pizza/share plates in a restored cinema, Sunday 12pm-10pm), **Jolly Good Indian** (347 The Entrance Rd; Sunday 5:30-10pm). **The Pelican closes at 6pm on Sundays**, so it does not work for post-sunset dinner. Holiday hours can vary - call ahead.
+- **Early dinner:** The Entrance is **4 min / 2.3 km** away - **The Lakehouse Pizza Bar & Grill** is the pick (see [Dinner](#8-dinner---the-lakehouse--the-entrance)), or stay in Long Jetty at **Long Jetty Hotel** (407 The Entrance Rd; pub meals, open Sunday until midnight), **The Savoy** (391 The Entrance Rd; pizza/share plates in a restored cinema, Sunday 12pm-10pm), or **Jolly Good Indian** (347 The Entrance Rd; Sunday 5:30-10pm). **The Pelican closes at 6pm on Sundays**, so it does not work for post-sunset dinner. Holiday hours can vary - call ahead.
 - **Verdict:** ✅ **Sunset alternative A - the over-water classic.**
 
 ---
@@ -316,7 +341,7 @@ _Photo: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mt_sugarloaf
 - **Food:** There are no shops at the summit. Pick up picnic food/drinks in **Wollombi** or **Cessnock** before heading up. The summit has barbecues and picnic tables - a hilltop picnic is the point.
 - **Photo style:** Big west/south-west views over the valley and distant ranges at sunset; layered ridgelines; silhouettes of the transmitters and picnickers; then the **city lights of Newcastle and Lake Macquarie** coming on to the east/north-east during blue hour. Wide zoom + telephoto for compressed layers; tripod; jacket for the exposed, windy summit.
 - **Road / access:** Via **Hunter Expressway M15 → George Booth Dr → Mount Sugarloaf Rd** (sealed). Watch for kangaroos/wallabies on the summit road after dark. Check NPWS alerts for Sugarloaf State Conservation Area before you go: parts of the park are closed for mining subsidence/remediation and some roads have roadworks, but the summit road/lookout was not on the closed list when checked on 23 Dec 2026. Stay on formed tracks and observe all barriers.
-- **Trade-off vs Long Jetty:** Long Jetty is over-water with a jetty leading line and an easy restaurant dinner; Mount Sugarloaf is elevated and panoramic with city lights after sunset. You can pick one - or **do both in the order Sugarloaf first, then Long Jetty** (below).
+- **Trade-off vs Long Jetty:** Long Jetty is over-water with a jetty leading line and easy food; Mount Sugarloaf is elevated and panoramic with city lights after sunset. Pick one - or **do both in the order Sugarloaf first, then Long Jetty** (below).
 - **Verdict:** ✅ **Sunset alternative B - the hilltop panorama.**
 
 **Doing both - Sugarloaf first, then Long Jetty, then home (the map route):**
@@ -333,151 +358,93 @@ _Photo: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mt_sugarloaf
 - **[🗺️ Sunset combo map - Lavender → Mount Sugarloaf → Long Jetty → home](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls)**
 - **Verdict:** ✅ **Best of both** - extra driving is modest and Long Jetty still works for sunset, but you must leave the farm right at 4:30 pm and keep the Sugarloaf stop to ~35-40 min.
 
-#### Other scenic hill lookouts - and why they are not in the main plan
+---
 
-| Lookout | What it offers | Why it is not in the main plan |
-|---------|----------------|-------------------------------|
-| **Bimbadeen Lookout**, Mount View | ~350 m vineyard/valley views over Cessnock and the Hunter; sunset is lovely; open 24 hr, free. | ~50 min from the lavender farm; access includes unsealed road, basic/no facilities, and reviews are mixed. Possible scenic detour if you want a vineyard-valley view, but Mount Sugarloaf is easier and stronger for sunset. |
-| **Mount Bright / Pokolbin Mountains Road lookouts** | Higher, sweeping vineyard-valley panoramas; popular sunset spots. | Rough/unsealed access; some sections need AWD/4WD or a walk. Not a relaxed after-lavender stop. |
-| **Finchley Lookout / Finchley Trig**, Yengo NP | One of the best 360° hilltop sunsets in the region. | ~10+ km of unsealed, potholed forest road; NPWS warns roads are not suitable for 2WD vehicles after flooding and recommends 4WD. Skip unless you have a high-clearance 4WD and daylight to spare. |
-| **Warrah Lookout**, Patonga | Spectacular clifftop views over Broken Bay and the Hawkesbury River. | ~37 min / 27 km from Girrakool via unsealed Warrah Trig Rd (2WD in dry weather); carpark at the end, short walk on Doyles walking track to the lookout, longer walks to Patonga/Pearl Beach. Too much for a sunset after this full day - save it for a dedicated Brisbane Water day. |
-| **Crackneck Point**, Forresters Beach | Easy drive-up elevated coastal lookout near Long Jetty; great ocean/headland panorama. | Faces east - the sun sets behind you, so it is an afterglow/blue-hour spot rather than a direct sunset. Could be a 15-min add-on after Long Jetty if you want a coastal night frame, but it delays home by ~25 min. |
+### 8. [Dinner - The Lakehouse & The Entrance](https://www.google.com/search?tbm=isch&q=The+Lakehouse+Pizza+Bar+and+Grill+The+Entrance)
+
+**The Entrance is only 4 min / 2.3 km north of Long Jetty Wharf** - a tiny detour, not a beach run. It is the easiest dinner stop on the way home, and Long Jetty has several casual options too.
+
+**Best fit for a relaxed day:**
+- **If you are NOT doing Mount Sugarloaf:** leave the farm at 4:30 pm → The Lakehouse around 6:00 pm → relaxed dinner 6:10-7:05 pm → Long Jetty by 7:10-7:15 pm for the 8:05 pm sunset.
+- **If you ARE doing the Sugarloaf combo:** eat at Long Jetty before/after the sunset, or leave Mount Sugarloaf by ~5:55 pm for a quick pizza at The Lakehouse around 6:50-7:35 pm, then 4 min to Long Jetty. After sunset, The Lakehouse closes at 9pm - call ahead if arriving ~8:40 pm; **The Lakes Hotel** and **The Greens** are safer late options.
+- **Dinner map:** [Long Jetty → The Lakehouse → home](https://www.google.com/maps/dir/?api=1&origin=Long%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=The%20Lakehouse%20Pizza%20Bar%20and%20Grill%2C%2027%20The%20Entrance%20Rd%2C%20The%20Entrance%20NSW%202261&travelmode=driving&avoid=tolls) · [Combo + dinner map](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261%7CThe%20Lakehouse%20Pizza%20Bar%20and%20Grill%2C%2027%20The%20Entrance%20Rd%2C%20The%20Entrance%20NSW%202261&travelmode=driving&avoid=tolls)
+
+#### [The Lakehouse Pizza Bar & Grill](https://www.google.com/search?tbm=isch&q=The+Lakehouse+Pizza+Bar+and+Grill+The+Entrance) ⭐
+
+**27 The Entrance Rd, The Entrance NSW 2261** · 0432 307 375 · [Website](https://thelakehouseentrance.com.au/) · [Book a table](https://thelakehouseentrance.com.au/book-table) · [Menu](https://thelakehouseentrance.com.au/menu) · [Google Maps](https://www.google.com/maps/search/?api=1&query=The+Lakehouse+Pizza+Bar+and+Grill+27+The+Entrance+Rd+The+Entrance+NSW+2261)
+
+<a href="https://thelakehouseentrance.com.au/"><img src="https://thelakehouseentrance.com.au/assets/uploads/cms/0d010549210747d467077f78560e7ab5.jpeg" width="400" alt="The Lakehouse Pizza Bar & Grill dining room, The Entrance"></a>\
+_Photo: [The Lakehouse Pizza Bar & Grill](https://thelakehouseentrance.com.au/) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=The+Lakehouse+Pizza+Bar+and+Grill+The+Entrance)_
+
+- **Why it fits:** Casual, relaxed pizza/grill restaurant with wood-fired/artisan pizzas, burgers, steaks, pastas and share plates. **4.2 stars / 743 Google reviews**, **$20-40 per person** (Google price band) - much cheaper than fine dining and an easy, low-key end to the day.
+- **Hours:** Sunday **11am-9pm**; closed Monday and Tuesday; Wednesday-Saturday 11am-9pm. Check 27 Dec holiday hours and last kitchen orders when booking.
+- **Location / detour:** 4 min / 2.3 km from Long Jetty Wharf; ~1 hr 32 min from Hunter Lavender Farm; ~98 km / ~1 hr 33 min toll-free to Sydney Olympic Park.
+- **Order:** Shared wood-fired pizza + garlic bread/salad, or a burger/steak; casual and family-friendly.
+- **Booking:** Book a table online for 6:00-6:10 pm if you want to eat before the sunset; if coming after sunset (~8:40 pm), call first to confirm the kitchen is still serving.
+- **Photo style:** Warm dining room, pizza and grill plates, hands sharing food, relaxed people/street frames, night lights on The Entrance Road.
+- **Verdict:** ✅ **Primary dinner pick - casual, good value, 4 min from the jetty.**
+
+#### [The Lakes Hotel](https://www.google.com/search?tbm=isch&q=The+Lakes+Hotel+The+Entrance)
+
+**201 The Entrance Rd, The Entrance NSW 2261** · (02) 4332 2166 · [Website](https://thelakeshotel.com.au/eat-drink) · [Google Maps](https://www.google.com/maps/search/?api=1&query=The+Lakes+Hotel+201+The+Entrance+Rd+The+Entrance+NSW+2261)
+
+<a href="https://thelakeshotel.com.au/eat-drink"><img src="https://images.squarespace-cdn.com/content/v1/6317fdf7ae4d621dd186c391/04818070-f12d-41a5-81d9-91441e5f3853/hero-LR.jpg?format=500w" width="400" alt="The Lakes Hotel, The Entrance"></a>\
+_Photo: [The Lakes Hotel](https://thelakeshotel.com.au/eat-drink) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=The+Lakes+Hotel+The+Entrance)_
+
+- **Why it fits:** Local pub bistro - classic schnitzels, burgers, steaks, seafood and wood-fired pizzas, plus good-value specials. Ideal if you want a **late, no-fuss meal after the sunset**.
+- **Hours:** Sunday **10am-12am**; bistro operates lunch and dinner with seasonal hours - call to confirm the kitchen is still serving when you arrive (~8:45 pm).
+- **Location:** 201 The Entrance Rd, The Entrance - about 5 min from Long Jetty Wharf.
+- **Verdict:** ⚡ **Best late/pub option after sunset.**
+
+#### [The Entrance Social Club](https://www.google.com/search?tbm=isch&q=The+Entrance+Social+Club)
+
+**87 The Entrance Rd, The Entrance NSW 2261** · (02) 4332 2001 · [Website](https://www.theentrancesocialclub.com.au/eat-drink) · [Google Maps](https://www.google.com/maps/search/?api=1&query=The+Entrance+Social+Club+87+The+Entrance+Rd+The+Entrance+NSW+2261)
+
+<a href="https://www.theentrancesocialclub.com.au/eat-drink"><img src="https://www.theentrancesocialclub.com.au/promotions/131/545/d7ba130de0b408f1915fad64cf50fe0b-17092026210604.jpg" width="400" alt="The Entrance Social Club food"></a>\
+_Photo: [The Entrance Social Club](https://www.theentrancesocialclub.com.au/eat-drink) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=The+Entrance+Social+Club)_
+
+- **Why it fits:** Club bistro with pub favourites and generous, good-value plates; relaxed and family-friendly.
+- **Hours:** Sunday bistro **11:30am-8:30pm**; hotel open 10am-12am. **Eat here before the sunset** - the bistro closes at 8:30pm, so it does not work after the 8:05 pm sunset.
+- **Location:** 87 The Entrance Rd, The Entrance - ~4-5 min from Long Jetty Wharf.
+- **Verdict:** ⚡ **Good cheap club dinner before the sunset.**
+
+#### [The Greens, The Entrance - Theo's](https://www.google.com/search?tbm=isch&q=The+Greens+The+Entrance+Theos)
+
+**10 Warrigal St, The Entrance NSW 2261** · (02) 4327 3000 · [Website](https://thegreenstheentrance.com.au/theos/) · [Menu](https://thegreenstheentrance.com.au/food-menu/) · [Google Maps](https://www.google.com/maps/search/?api=1&query=The+Greens+The+Entrance+10+Warrigal+St+The+Entrance+NSW+2261)
+
+<a href="https://thegreenstheentrance.com.au/theos/"><img src="https://thegreenstheentrance.com.au/wp-content/uploads/2025/03/Theos_feature-copy.jpg" width="400" alt="Theo's at The Greens, The Entrance"></a>\
+_Photo: [The Greens, The Entrance](https://thegreenstheentrance.com.au/theos/) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=The+Greens+The+Entrance+Theos)_
+
+- **Why it fits:** Casual club dining at **Theo's** - classic comforts, good-value club meals, relaxed seating and a bar. **4.5 stars / 476 Google reviews**.
+- **Hours:** The Greens open Sunday **10am-11pm**; kitchen hours may finish earlier - call (02) 4327 3000 to check dinner service.
+- **Location:** 10 Warrigal St, The Entrance - about 5 min from Long Jetty Wharf.
+- **Verdict:** ⚡ **Good-value club option with the best rating of the group.**
+
+#### Long Jetty options - on the way home
+
+- **Long Jetty Hotel** - 407 The Entrance Rd; pub meals, open Sunday until midnight.
+- **The Savoy** - 391 The Entrance Rd; pizza/share plates in a restored cinema, Sunday 12pm-10pm.
+- **Jolly Good Indian** - 347 The Entrance Rd; Sunday 5:30-10pm.
+
+> **Dinner budget:** roughly **$20-40 per person** at The Lakehouse, or **$15-30** at the pubs/clubs. Book The Lakehouse for 6:00-6:10 pm if eating before sunset.
 
 ---
 
-## Nearby & On-the-Way Detours - Little Extras
+## Core Stops & Timing - At a Glance
 
-Optional places near Girrakool and on the way to/from Hunter Lavender Farm. Drive times are Google Maps estimates checked 23 Dec 2026. Each one adds time - pick at most one or two, and trim the Girrakool loop or the Wollombi brook wander to make room.
-
-- **[🗺️ Girrakool add-ons map - Girrakool → Somersby Falls → Staples Lookout → Bulgandry → Wollombi](https://www.google.com/maps/dir/?api=1&origin=Girrakool%20Picnic%20Area%2C%20Somersby%20NSW&destination=Wollombi%20NSW%202325&waypoints=Somersby%20Falls%20Picnic%20Area%2C%20Somersby%20NSW%7CStaples%20Lookout%2C%20Kariong%20NSW%7CBulgandry%20Art%20Site%2C%20Kariong%20NSW&travelmode=driving&avoid=tolls)** (all `avoid=tolls`)
-- **[🗺️ Sunset combo map - Lavender → Mount Sugarloaf → Long Jetty → home](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls)**
-
-### Near Girrakool - Brisbane Water National Park
-
-#### [Somersby Falls picnic area & walking track](https://www.google.com/search?tbm=isch&q=Somersby+Falls+NSW)
-
-**Somersby Falls Rd, Somersby NSW 2250** · **7 min / 4.8 km** north of Girrakool · [NPWS picnic area](https://www.nationalparks.nsw.gov.au/things-to-do/picnic-areas/somersby-falls-picnic-area) · [NPWS walking track](https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/somersby-falls-walking-track) · [Google Maps](https://www.google.com/maps/search/?api=1&query=Somersby+Falls+Picnic+Area+Somersby+NSW+2250)
-
-<a href="https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/somersby-falls-walking-track"><img src="https://www.nationalparks.nsw.gov.au/-/media/npws/images/parks/brisbane-water-national-park/somersby-falls-walking-track/01-somersby-falls-walking-track.jpg" width="400" alt="Somersby Falls walking track, Brisbane Water National Park"></a>\
-_Photo: [NSW National Parks - Somersby Falls walking track](https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/somersby-falls-walking-track) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=Somersby+Falls+NSW)_
-
-- **The walk:** **800 m return, Grade 3, 30-36 min**. The track winds down through rainforest to the bottom of **Somersby Falls**, with lookouts over **three levels of cascading waterfalls**. Steep steps and slippery sections - sturdy shoes; not wheelchair accessible.
-- **Why it is nice:** Lush rainforest, cool spray in summer, gymea lilies, water dragons, brush turkeys and lyrebirds early morning. The falls are especially strong after rain.
-- **Facilities / cost:** Picnic area with free BBQs, picnic tables, toilets and parking; open 7am-8pm DST; same **$8/vehicle/day** Brisbane Water NP fee as Girrakool.
-- **Fit for today:** **Best add-on.** Onward drive Somersby Falls → Wollombi is ~1 hr 01 min / 68 km (actually slightly shorter than from Girrakool), so the net extra is ~25-30 min. Leave Girrakool by ~11:10 am and you reach Wollombi around 1:10 pm - tell Myrtle & Stone you may be 20-25 min late or move the booking.
-- **Photo style:** Long-exposure cascades (tripod + ND/polariser), rainforest greens, families at the falls, water dragons on rocks, detail of moss and ferns.
-- **Verdict:** ✅ **Top nearby add-on if you want another waterfall.**
-
-#### [Staples Lookout](https://www.google.com/search?tbm=isch&q=Staples+Lookout+Kariong)
-
-**Woy Woy Rd, Kariong NSW 2250** · **12 min / 8.9 km** from Girrakool · [NPWS page](https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/staples-lookout) · [Google Maps](https://www.google.com/maps/search/?api=1&query=Staples+Lookout+Kariong+NSW)
-
-<a href="https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/staples-lookout"><img src="https://www.nationalparks.nsw.gov.au/-/media/npws/images/parks/brisbane-water-national-park/staples-lookout/staples-lookout-01.jpg" width="400" alt="Staples Lookout, Brisbane Water National Park"></a>\
-_Photo: [NSW National Parks - Staples lookout](https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/staples-lookout) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=Staples+Lookout+Kariong)_
-
-- **What it is:** A drive-up lookout right on the side of Woy Woy Road, with views across **Brisbane Water and Woy Woy Bay** to **Mount Wondabyne**, picnic tables and birdlife. Easy access - no walk needed. Park entry fee applies.
-- **Fit for today:** Quickest photo add-on - **~20-25 min extra** including the drive. Combine with Bulgandry Art Site (4 min / 2 km away). Onward to Wollombi is ~1 hr 06 min / 76 km, so leave Girrakool by ~11:15 am.
-- **Photo style:** Lookout frames over the bay, layered hills, picnic-table foregrounds, black cockatoos and other birds (bring the zoom).
-- **Verdict:** ⚡ **Good quick add-on - best combined with Bulgandry.**
-
-#### [Bulgandry Art Site Aboriginal Place](https://www.google.com/search?tbm=isch&q=Bulgandry+Aboriginal+Art+Site+Kariong)
-
-**Woy Woy Rd, Kariong NSW 2250** · **9 min / 7.6 km** from Girrakool (4 min / 2 km from Staples Lookout) · [NPWS page](https://www.nationalparks.nsw.gov.au/things-to-do/aboriginal-sites/bulgandry-art-site-aboriginal-place) · [Google Maps](https://www.google.com/maps/search/?api=1&query=Bulgandry+Art+Site+Kariong+NSW)
-
-<a href="https://www.nationalparks.nsw.gov.au/things-to-do/aboriginal-sites/bulgandry-art-site-aboriginal-place"><img src="https://www.nationalparks.nsw.gov.au/-/media/npws/images/parks/brisbane-water-national-park/bulgandry-aboriginal-art-site/bulgandry-aboriginal-art-site-03.jpg" width="400" alt="Bulgandry Art Site Aboriginal Place, Kariong"></a>\
-_Photo: [NSW National Parks - Bulgandry Art Site Aboriginal Place](https://www.nationalparks.nsw.gov.au/things-to-do/aboriginal-sites/bulgandry-art-site-aboriginal-place) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=Bulgandry+Aboriginal+Art+Site+Kariong)_
-
-- **The walk:** **290 m gravel path each way (~600 m return, 15-20 min)** plus a timber boardwalk around the engravings. **Grade 1, step-free, wheelchair accessible**; loose gravel car park with disabled spots.
-- **What you see:** A large rock platform with well-preserved Aboriginal engravings - **Bulgandry man**, fish, shields and other figures - one of the most accessible rock-art sites in the park. Stay on the boardwalk/path and do not touch the engravings.
-- **Fit for today:** Adds **~25-30 min**; combine with Staples Lookout (4 min away). Onward to Wollombi ~1 hr 03 min / 75 km. No drinking water on site - bring your own.
-- **Photo style:** Engravings in raking morning light (35/50 mm), boardwalk leading lines, sandstone texture, bushland context; respectful documentary frames only.
-- **Verdict:** ✅ **Best rock-art add-on - easy and accessible.**
-
-#### [Warrah Lookout, Patonga & Pearl Beach - longer detour](https://www.google.com/search?tbm=isch&q=Warrah+Lookout+Patonga)
-
-**Warrah Trig Rd, Patonga NSW 2256 (unsealed road - 2WD in dry weather)** · **37 min / 27.2 km** from Girrakool · [NPWS Warrah lookout](https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/warrah-lookout) · [Google Maps](https://www.google.com/maps/search/?api=1&query=Warrah+Lookout+Patonga+NSW)
-
-<a href="https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/warrah-lookout"><img src="https://www.nationalparks.nsw.gov.au/-/media/npws/images/parks/brisbane-water-national-park/warrah-lookout/warrah-lookout-01.jpg" width="400" alt="Warrah Lookout, Brisbane Water National Park"></a>\
-_Photo: [NSW National Parks - Warrah lookout](https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/warrah-lookout) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=Warrah+Lookout+Patonga)_
-
-<a href="https://commons.wikimedia.org/wiki/File:Patonga_%2814501610426%29.jpg"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Patonga_%2814501610426%29.jpg?width=400" width="400" alt="Patonga Beach and wharf, NSW"></a>\
-_Photo: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Patonga_%2814501610426%29.jpg) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=Patonga+Beach+NSW)_
-
-<a href="https://commons.wikimedia.org/wiki/File:Pearlbeach01.JPG"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pearlbeach01.JPG?width=400" width="400" alt="Pearl Beach, NSW"></a>\
-_Photo: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pearlbeach01.JPG) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=Pearl+Beach+NSW)_
-
-- **Warrah Lookout:** Clifftop views over **Broken Bay and the Hawkesbury River**. Take the unsealed **Warrah Trig Rd** to the carpark at the end (2WD in dry weather; check conditions after rain), then a short walk on **Doyles walking track** to the lookout. Longer walks continue to **Patonga** and **Pearl Beach**. Allow 37 min / 27.2 km each way from Girrakool - a bigger detour, so save it for a dedicated Brisbane Water day.
-- **Patonga Beach (35 min / 28.6 km from Girrakool):** Quiet fishing village with a wharf, beach and pub at the mouth of Patonga Creek. Good for a slow lunch or a swim stop on another day.
-- **Pearl Beach (29 min / 24.7 km from Girrakool):** Calm beach and headland with a café, about 25-30 min further south. A bigger detour - skip today.
-- **Verdict:** ⚡ **Bigger detour - not for this schedule.**
-
-### On the Way to/from Hunter Lavender Farm
-
-#### [Krinklewood Estate, Broke](https://www.google.com/search?tbm=isch&q=Krinklewood+Estate+Broke)
-
-**712 Wollombi Rd, Broke NSW 2330** · **10 min / 10.2 km** from Hunter Lavender Farm, directly on the Wollombi → Broke road · [Krinklewood cellar door](https://krinklewood.com/pages/cellar-door) · [Google Maps](https://www.google.com/maps/search/?api=1&query=Krinklewood+Estate+712+Wollombi+Rd+Broke+NSW+2330)
-
-<a href="https://krinklewood.com/pages/cellar-door"><img src="https://krinklewood.com/cdn/shop/files/021121_Krinklewood_0394_efbd5789-1ff4-4f01-a044-7174e60892dc_540x.jpg?v=1652936812" width="400" alt="Krinklewood Estate cellar door, Broke"></a>\
-_Photo: [Krinklewood Estate](https://krinklewood.com/pages/cellar-door) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=Krinklewood+Estate+Broke)_
-
-- **Why it is nice:** A biodynamic vineyard with a boutique cellar door, Provencal-style gardens, roaming peacocks and organic wines; Cézan Trattoria & Bar is in the courtyard.
-- **On the way:** Literally on the Wollombi → Broke road - Wollombi → Krinklewood → Hunter Lavender Farm is 33 km / 33 min, only ~2 min more than the direct drive. From the farm it is 10 min / 10.2 km. Krinklewood → Long Jetty is ~1 hr 34 min (similar to the farm → Long Jetty run).
-- **Hours / 27 Dec:** Cellar door is open **27 Dec only, 10am-5pm** (closed from 21 Dec, reopens 2 Jan). **Cézan** is open **27 Dec 11am-2pm** only. Bookings via ExploreTock.
-- **Cost:** Guided tasting "The Guided Pour" **$30 per person** (45 min, 5 wines); self-pour Enomatic card **$25 / $35 / $50**; wine flights from $30.
-- **Fit for today:** Only if you want to trade a bit of lunch time: leave Wollombi by ~1:35 pm, arrive ~1:55 pm, do a **20-min self-pour** and leave by ~2:15 pm for the 2:30 pm farm session. A 45-min guided tasting will not fit before the farm. After the farm it closes at 5pm, so only a very quick 15-min stop is possible - not recommended.
-- **Photo style:** Ivy-covered cellar door, Provencal garden, peacocks, wine glasses and still lifes, vineyard rows.
-- **Verdict:** ⚡ **Optional wine stop - only with a shortened lunch or a later farm session.**
-
-#### [Baiame Cave, Milbrodale](https://www.google.com/search?tbm=isch&q=Baiame+Cave+Milbrodale)
-
-**Old Bulga Rd via Welshs Rd, Milbrodale NSW 2330** · **14 min / 14 km** from Hunter Lavender Farm · [Singleton Council - Baiame Cave](https://www.singleton.nsw.gov.au/Experience/Visit/Attractions/Baiame-Cave) · [Google Maps](https://www.google.com/maps/search/?api=1&query=Baiame+Cave+Milbrodale+NSW)
-
-<a href="https://www.singleton.nsw.gov.au/Experience/Visit/Attractions/Baiame-Cave"><img src="https://www.singleton.nsw.gov.au/files/assets/public/v/1/2.-experience/visit/attractions/baime-cave-16.jpg?w=600" width="400" alt="Baiame Cave, Milbrodale"></a>\
-_Photo: [Singleton Council - Baiame Cave](https://www.singleton.nsw.gov.au/Experience/Visit/Attractions/Baiame-Cave) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=Baiame+Cave+Milbrodale)_
-
-- **What it is:** A heritage-listed sandstone overhang on private farmland at Milbrodale, at the foot of the Great Dividing Range. The rear wall carries a larger-than-life **Baiame** figure painted in white and red pigment, with large round eyes and outstretched arms, plus hand stencils and other marks. State-significant to the Wanaruah/Wonnarua people.
-- **Access / walk:** Turn off via **Welshs Rd / Old Bulga Rd** onto a dirt track; the track has a creek crossing that can be rough or washed out. Park where safe and walk a short, flat 5-10 min to the cave and steps up to the steel mesh viewing platform. **2WD only in dry weather; skip after rain.**
-- **Rules:** Free; open 24 hr (daylight is best). On private land with access allowed - stay on the track/platform, do not touch the painting, no camping, take rubbish out. Respect the site as a living cultural place.
-- **Fit for today:** Adds **~40-45 min** from the farm (14 min each way plus 15-20 min at the cave). Leave the farm at **4:30 pm** → cave ~4:45-5:05 pm → Long Jetty ~6:50 pm; still fine for the 8:05 pm sunset, but skip the sit-down dinner or grab takeaway.
-- **Photo style:** The cave painting with a wide lens, respectful detail of the pigment and hand stencils, the sandstone overhang, the valley view from the cave, the dirt-track landscape. No flash or touching.
-- **Verdict:** ⚡ **Optional cultural detour - only in dry weather and if you leave the farm on time.**
-
-#### [Finchley Cultural Walk & Finchley Lookout, Yengo National Park](https://www.google.com/search?tbm=isch&q=Finchley+Lookout+Yengo+National+Park)
-
-**Finchley, Yengo National Park NSW 2325** · **~40 min / 22.4 km** from Wollombi each way; **1 hr 08 min / 54.7 km** from Hunter Lavender Farm · [NPWS Finchley cultural walk](https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/finchley-cultural-walk) · [NPWS Finchley lookout](https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/finchley-lookout) · [Google Maps](https://www.google.com/maps/search/?api=1&query=Finchley+Cultural+Walk+Laguna+NSW)
-
-<a href="https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/finchley-lookout"><img src="https://www.nationalparks.nsw.gov.au/-/media/npws/images/parks/yengo-national-park/finchley-lookout/finchley-lookout-09.jpg" width="400" alt="View from Finchley lookout, Yengo National Park"></a>\
-_Photo: [NSW National Parks - Finchley lookout](https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/finchley-lookout) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=Finchley+Lookout+Yengo+National+Park)_
-
-<a href="https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/finchley-cultural-walk"><img src="https://www.nationalparks.nsw.gov.au/-/media/npws/images/parks/yengo-national-park/finchley-cultural-walk/finchley-cultural-walk-01.jpg" width="400" alt="Finchley cultural walk, Yengo National Park"></a>\
-_Photo: [NSW National Parks - Finchley cultural walk](https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/finchley-cultural-walk) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=Finchley+Cultural+Walk+Yengo)_
-
-- **The walk:** **Finchley cultural walk - 1 km return, Grade 3, 15-45 min**, step-free and mostly flat with gentle hills. A formed 1 m-wide track leads to a rock platform with extensive Aboriginal engravings and interpretive signs (allow extra care around the timber bollards and uneven rock). The nearby **Finchley lookout** has a big view over the Yengo wilderness to **Mount Yengo**.
-- **Access:** From Wollombi or Laguna take **Yango Creek Road**, then **Upper Yango Creek Road**, then **Finchley Track**; follow signs past the lookout to the campground car park. Roads are **unsealed** - 2WD in dry weather only; slippery after rain. No drinking water; non-flush toilets at Finchley campground.
-- **Fit for today:** **Not a little detour.** Allow at least 1.5-2 hr round trip from Wollombi on top of lunch. Skip for this schedule - save it for a dedicated Yengo day when you have a high-clearance vehicle and dry weather.
-- **Photo style:** Engravings and interpretive signs, the forest canopy, the lookout panorama and Mount Yengo on the horizon, wildflowers in spring, goannas on warm rocks.
-- **Verdict:** ⚡ **Bigger detour - save for another day.**
-
----
-
-## Small Detours & Photo Stops - At a Glance
-
-| Detour / stop | Where it fits | Time | Extra drive | Why it suits you |
-|---------------|---------------|------|-------------|------------------|
-| **Wollombi village + Brook Walk** | Lunch stop on the way to Broke | 60 min | 0 - it is the fastest route | Character town, pub verandahs, brook reflections, people/street. |
-| **Somersby Falls** | Near Girrakool, before Wollombi | 30 min walk + drive | 7 min / 4.8 km from Girrakool; net +25-30 min | 800 m return Grade 3; three levels of cascading rainforest waterfalls; same park fee. |
-| **Staples Lookout** | Near Girrakool, before Wollombi | 10-15 min | 12 min / 8.9 km from Girrakool; net +20-25 min | Drive-up lookout over Brisbane Water and Woy Woy Bay; picnic tables. |
-| **Bulgandry Art Site** | Near Girrakool, 4 min from Staples | 15-20 min | 9 min / 7.6 km from Girrakool; net +25-30 min | 290 m step-free path to well-preserved Aboriginal engravings and boardwalk. |
-| **Krinklewood Estate** | On the Wollombi → Broke road, before the farm | 20-45 min | 10 min / 10.2 km from farm; only +2 min on the way | Cellar door open 27 Dec 10am-5pm; tastings $30; peacocks and gardens. |
-| **Baiame Cave** | Near the farm, after lavender | 40-45 min | 14 min / 14 km each way | State-significant Baiame painting in a sandstone overhang; dirt track, dry weather only. |
-| **Finchley Cultural Walk / Lookout** | Yengo NP, near Wollombi/Laguna | 1.5-2 hr round trip | 40 min / 22.4 km each way from Wollombi | 1 km Grade 3 walk to engravings + big lookout; unsealed road - not for this schedule. |
-| **Watkin's or Parry's Jetty** | Sunset, instead of crowded Long Jetty | 20-30 min | 0 - walk 650 m-1.2 km south | Same west-facing lake sunset with fewer people and cleaner compositions. |
-| **Fernances Crossing** | On Tourist Drive 33 between Bucketty and Wollombi | 5 min | 0 - roadside stop | 1830s stone culvert on the convict-built Great North Road; quick detail/landscape frame. Skip if you dislike historic stops. |
-| **Mount Sugarloaf Lookout (sunset alternative B)** | Swap for Long Jetty, after lavender | 2-3 hr incl. sunset | +0 min total vs Long Jetty; home ~10:30 pm | 412 m drive-up hilltop; panoramic west/south-west sunset, then city lights; picnic/barbecue/toilets at summit. |
-| **Long Jetty + Mount Sugarloaf combo** | Do both - Sugarloaf first, then Long Jetty | ~3 hr 17 min driving from farm + stops | +~28 km / +10-20 min vs Long Jetty only | Hilltop daylight panorama, then west-facing lake sunset; home ~10:05 pm if you leave the farm at 4:30 pm. |
-| **Bimbadeen Lookout (vineyard hill)** | Optional scenic detour only | 20 min | +45 min from lavender | Vineyard/valley views; unsealed access, basic facilities; not as easy as Mount Sugarloaf. |
-| **Crackneck Point (elevated coast)** | Optional blue-hour add-on after Long Jetty | 20-25 min | +15 min from Long Jetty | Great coastal panorama, but east-facing - afterglow only, not direct sunset. |
-| **Brooklyn / Hawkesbury River (backup sunset)** | Only if you leave Broke late or feel tired | 30-45 min | Saves ~25 min vs Long Jetty | West-facing river light and a shorter drive home (~50 min from Brooklyn). Less "iconic jetty", more quiet river. |
+| Stop | Where it fits | Time | Why it suits a relaxed day |
+|------|---------------|------|----------------------------|
+| **The Old Road Cafe, Mount White** | 8:55-9:45 am, on the way to Girrakool | 45-50 min | 4.4/722 Google reviews, $1-20; casual, good-value breakfast; 12 min from Girrakool. |
+| **47 Oaks Cafe, Peats Ridge (backup)** | Only if The Old Road Cafe is closed/full | 45 min | 4.2/420 reviews, $1-20; Sun 7am-2:30pm; walk-ins only. |
+| **Girrakool picnic area + easy loop** | 10:00-11:35 am | ~1 hr 35 min | 2 km Grade 3 loop, four lookouts, engravings, Piles Creek waterfall/cascades, wallabies. |
+| **Wollombi village + Brook Walk** | 12:45-1:45 pm | 60 min | Character town, pub verandahs, brook reflections, people/street; relaxed lunch. |
+| **Hunter Lavender Farm** | 2:30-4:30 pm | 2 hr | Lavender fields, Labyrinth, gardens, honey tasting, distillation, Lavender Bar. |
+| **Long Jetty Wharf (sunset A)** | 7:20-8:35 pm | 1 hr 15 min | West-facing jetty into Tuggerah Lake; sunset 8:05 pm; 4 min from The Entrance. |
+| **Mount Sugarloaf Lookout (sunset B)** | 5:25-6:05 pm | 30-40 min | 412 m drive-up hilltop; panoramic Hunter Valley views and city lights after sunset. |
+| **The Lakehouse, The Entrance** | 6:10-7:05 pm (pre-sunset) or quick bite after | 55 min | 4.2/743 reviews, $20-40; pizza/grill; 4 min / 2.3 km from Long Jetty. |
+| **The Lakes Hotel / The Entrance Social Club / The Greens** | Dinner alternatives in The Entrance | 45-60 min | Cheap pub/club meals; The Lakes Hotel and The Greens are best for late arrivals; Social Club bistro closes 8:30pm. |
+| **Watkin's or Parry's Jetty** | Sunset, instead of crowded Long Jetty | 20-30 min | Same west-facing lake sunset with fewer people; walk 650 m-1.2 km south. |
+| **Fernances Crossing** | On Tourist Drive 33 between Bucketty and Wollombi | 5 min | 1830s stone culvert; quick roadside detail frame. Skip if you want a relaxed run. |
 
 ---
 
@@ -487,25 +454,21 @@ Genres: **[L]** landscape · **[P]** people · **[S]** street · **[D]** detail/
 
 | Spot | Genres | What to shoot | Best light / time |
 |------|--------|---------------|-------------------|
-| **Saddles, Mount White** | L · P · S · D | Homestead/garden architecture, dining room, breakfast tables, coffee and pastry details, morning guests | Soft morning light, 9:00-9:50 am |
+| **The Old Road Cafe, Mount White** | L · P · S · D | Cafe verandah and outdoor tables, breakfast rolls and coffee, road-trip candid frames | Soft morning light, 8:55-9:45 am |
+| **47 Oaks Cafe (backup)** | L · P · D | Cafe sign, counter, big breakfast plates, country cafe atmosphere | Morning |
 | **Girrakool engravings** | L · D | Aboriginal rock engravings in situ - respectful wide and detail frames; do not walk on the engravings | Mid-morning, 10:15-10:35 am |
 | **Girrakool lookouts / waterfall** | L | Piles Creek waterfall from Andamira/Illoura lookouts, long-exposure water, creek rocks, forest layers | Shade under canopy; tripod + ND/polariser |
 | **Girrakool picnic ground** | P · L · D | Wallabies on the grass, picnic tables, eucalypt light, family picnic scenes | 10:30-11:30 am |
-| **Somersby Falls (optional)** | L · D | Three tiers of cascading falls, long-exposure water, rainforest greens, water dragons | Mid-morning; tripod + ND; after rain |
-| **Staples Lookout (optional)** | L | Brisbane Water and Woy Woy Bay panorama, layered hills, black cockatoos | Late morning |
-| **Bulgandry Art Site (optional)** | D · L | Aboriginal engravings on sandstone, boardwalk leading lines, bushland context | Raking morning light; 35/50 mm |
 | **Tourist Drive 33** | L | Layered hinterland ridges, roadside produce stalls, big sky | Late morning |
 | **Wollombi main street / Brook** | S · P · L | Verandahs, shopfronts, pub, country characters, brook reflections, river oaks | Midday - work in open shade; 35/50 mm |
 | **Hunter Lavender Farm** | L · P · D | Lavender rows + Brokenback Range, backlit flower heads, bees (telephoto/macro), Labyrinth path, portraits, gelato still life | 2:30-4:30 pm; polariser, wide + 70-200 mm |
-| **Krinklewood Estate (optional)** | L · P · D | Ivy-covered cellar door, Provencal garden, peacocks, wine glasses, vineyard rows | Afternoon |
-| **Baiame Cave (optional)** | D · L | Baiame painting in the sandstone overhang, hand stencils, cave entrance, valley view | Daylight; no flash or touching |
-| **Finchley Lookout / cultural walk (optional)** | L · D | Engravings and interpretive signs, forest canopy, lookout panorama to Mount Yengo | Daylight; dry weather |
 | **Long Jetty wharf (sunset A)** | L · P · S · D | Jetty leading line into the sun, silhouettes, lake reflections, afterglow colour, fisherfolk | Golden hour 7:30-8:05 pm; blue-hour afterglow to 8:35 pm |
 | **Mount Sugarloaf (sunset B)** | L · P | 412 m panoramic hilltop sunset over the Hunter Valley; layered ridgelines; city lights of Newcastle/Lake Macquarie at blue hour | Arrive 5:40-6:00 pm; sunset ~8:05 pm; blue hour to ~8:35 pm |
+| **The Lakehouse / The Entrance dinner** | P · S · D | Pizza and grill plates, shared table, warm dining room, The Entrance Road lights, relaxed evening portraits | 6:00-7:15 pm or after 8:35 pm |
 
-**Gear notes:** wide zoom (16-35 mm), 35/50 mm prime for street and people, 70-200 mm for lavender/bees and compressed sunset layers; **polariser + 6-stop ND** for waterfalls and lake long exposures; **tripod** for Girrakool, Somersby Falls, Long Jetty and Mount Sugarloaf; spare batteries and microfibre cloth; rocket blower for lavender pollen/dust.
+**Gear notes:** wide zoom (16-35 mm), 35/50 mm prime for street and people, 70-200 mm for lavender/bees and compressed sunset layers; **polariser + 6-stop ND** for waterfall and lake long exposures; **tripod** for Girrakool, Long Jetty and Mount Sugarloaf; spare batteries and microfibre cloth; rocket blower for lavender pollen/dust.
 
-> 🎯 **Four signature frames:** ① the Girrakool engraving/lookout in soft forest light, ② a quiet verandah/brook frame in Wollombi, ③ lavender rows with the Brokenback Range behind, ④ the Long Jetty boardwalk leading into the 8:05 pm sunset - **or the hilltop panorama from Mount Sugarloaf, or both (Sugarloaf first, then Long Jetty).**
+> 🎯 **Four signature frames:** ① the Girrakool engraving/lookout in soft forest light, ② a quiet verandah/brook frame in Wollombi, ③ lavender rows with the Brokenback Range behind, ④ the Long Jetty boardwalk leading into the 8:05 pm sunset - **or the hilltop panorama from Mount Sugarloaf, or both (Sugarloaf first, then Long Jetty), followed by pizza at The Lakehouse.**
 
 ---
 
@@ -513,18 +476,22 @@ Genres: **[L]** landscape · **[P]** people · **[S]** street · **[D]** detail/
 
 | Time | Spot | Type / where | Approx. cost | Notes |
 |------|------|--------------|--------------|-------|
-| **Breakfast** | **Saddles, Mount White** | Bakehouse / restaurant · 20 Ashbrookes Rd | $12-32 + drinks | Opens 8am; breakfast to ~10:30; 10% weekend surcharge. Book a 9:00 table. |
+| **Breakfast** | **The Old Road Cafe** ⭐ | Cafe · 170 Pacific Hwy, Mount White | $1-20 | **4.4/722 reviews**; Sun 7am-5pm; open daily from 7am; casual and good value. |
+| **Breakfast backup** | **47 Oaks Cafe** | Cafe · 1109 Peats Ridge Rd, Peats Ridge | $1-20 | **4.2/420 reviews**; Sun 7am-2:30pm; no bookings; 14 min from The Old Road Cafe. |
 | **Lunch** | **Myrtle & Stone** ⭐ | Country café · 2877 Wollombi Rd | $18-30 | Book 12:45; Sunday closes 2pm; garden setting. |
 | **Lunch backup** | **Wollombi Tavern** | Pub bistro · 2994 Great North Rd | $18-30 | Open 10am-10pm; lunch to 3pm; reliable if the café is full. |
 | **Lunch backup 2** | **Myrtle House** | Café/bookshop · Wollombi village | $15-28 | Sunday 9am-4pm; verify 27 Dec hours. |
 | **Treat** | **Hunter Lavender Farm - Lavender Bar** | Gelato, botanical drinks, cocktails, snacks | $6-18 | Ticket holders only; gelato is the signature. |
-| **Wine stop (optional)** | **Krinklewood Estate** | Cellar door · 712 Wollombi Rd, Broke | $30 guided tasting / $25-50 self-pour | Open 27 Dec only 10am-5pm; Cézan 11am-2pm; 10 min from the farm, on the way. |
-| **Early dinner** | **Long Jetty Hotel** | Pub meals · 407 The Entrance Rd | $20-35 | Open Sunday until midnight; classic pub dinner. |
-| **Early dinner** | **The Savoy** | Pizza / share plates · 391 The Entrance Rd | $15-35 | Restored cinema bar; Sunday 12pm-10pm; good atmosphere. |
-| **Early dinner** | **Jolly Good Indian** | Indian · 347 The Entrance Rd | $18-30 | Sunday 5:30-10pm; good for a warm meal after sunset. |
+| **Dinner (primary)** | **The Lakehouse Pizza Bar & Grill** ⭐ | Pizza / grill · 27 The Entrance Rd, The Entrance | $20-40 | **4.2/743 reviews**; Sun 11am-9pm; 4 min / 2.3 km from Long Jetty; book a table. |
+| **Dinner (late pub)** | **The Lakes Hotel** | Pub bistro · 201 The Entrance Rd, The Entrance | $15-30 | Sun 10am-12am; bistro hours vary - call; pub classics, schnitzels, pizzas. |
+| **Dinner (cheap club)** | **The Entrance Social Club** | Club bistro · 87 The Entrance Rd, The Entrance | $15-30 | Sun bistro 11:30am-8:30pm; eat before the sunset. |
+| **Dinner (club)** | **The Greens, The Entrance - Theo's** | Casual club dining · 10 Warrigal St, The Entrance | $15-30 | **4.5/476 reviews**; Sun 10am-11pm; check kitchen hours. |
+| **Dinner (Long Jetty)** | **Long Jetty Hotel** | Pub meals · 407 The Entrance Rd | $20-35 | Open Sunday until midnight; classic pub dinner. |
+| **Dinner (Long Jetty)** | **The Savoy** | Pizza / share plates · 391 The Entrance Rd | $15-35 | Restored cinema bar; Sunday 12pm-10pm. |
+| **Dinner (Long Jetty)** | **Jolly Good Indian** | Indian · 347 The Entrance Rd | $18-30 | Sunday 5:30-10pm; warm meal after sunset. |
 | **Picnic (Mount Sugarloaf)** | **Wollombi or Cessnock** | Bakery / takeaway / supermarket | $10-20 | No shops at the summit - pick up picnic food before heading up. |
 
-> **Budget guide:** roughly **$70-110 per person** for breakfast, lunch, lavender entry (one session), gelato and a pub dinner - more if you book two lavender sessions, add a Krinklewood tasting or drinks. Fuel is extra (~388 km for the Long Jetty option; ~418 km for the Sugarloaf + Long Jetty combo).
+> **Budget guide:** roughly **$70-110 per person** for breakfast, lunch, lavender entry (one session), gelato/treat and a pub/club dinner - more if you book two lavender sessions, add drinks or book The Lakehouse plus drinks. Fuel is extra (~383 km for the core loop; ~239 km from the farm for the Sugarloaf + Long Jetty combo).
 
 ---
 
@@ -534,15 +501,15 @@ Genres: **[L]** landscape · **[P]** people · **[S]** street · **[D]** detail/
 
 1. **Protect the lavender booking and the sunset.** Those are the fixed-time pieces of the day.
 2. **Trim Girrakool first** - 1 hour is enough for the loop; 40 minutes if only doing the engraving site + one lookout. The picnic area is lovely, but it is the least essential stop for an open-country itinerary.
-3. **Skip any nearby add-on** (Somersby Falls, Staples Lookout, Bulgandry, Krinklewood, Baiame Cave) before touching lunch or the farm.
+3. **Keep breakfast simple** - if running late, grab takeaway from The Old Road Cafe and eat at Girrakool, or skip the sit-down and have coffee + a roll.
 4. **Order lunch promptly at 12:45 or switch to Wollombi Tavern** (open until 3pm) if Myrtle & Stone is full. If the farm offers only an earlier session, leave Wollombi as soon as you finish and skip the brook wander.
 5. **If you are still at the farm at 4:45 pm**, leave immediately and go straight to Long Jetty - you will still arrive ~6:30 pm. If doing the Sugarloaf-first combo, you must leave the farm by **4:30 pm**; otherwise skip Sugarloaf and go straight to Long Jetty.
-6. **If you do not leave Broke until after 5:45 pm**, switch to the **Brooklyn backup sunset** (see map above) or skip the sunset detour and drive straight home (~2 hr 30 min from Broke). Long Jetty is still doable if you leave by 5:50 pm with no dinner stop, but it will be tight.
-7. **If the day is cloudy/raining**, skip Long Jetty and head home after the farm - you will be back around 7:30-8:00 pm. Baiame Cave and Finchley are unsealed - skip both after rain.
+6. **If you do not leave Broke until after 5:45 pm**, skip the sunset detour and drive to **The Entrance for dinner** (The Lakehouse until 9pm, or The Lakes Hotel/The Greens later), then home. Long Jetty is still doable if you leave by 5:50 pm with no dinner stop, but it will be tight.
+7. **If the day is cloudy/raining**, skip the sunset and drive to The Entrance for an early dinner, then home - you will be back around 8:30-9:00 pm.
 
-**If Girrakool is full or closed:** The car park is the only one for the picnic area; if it is full at 10:10 am, wait briefly or head to **Somersby Falls picnic area** or **Staples Lookout** instead. Do not park on Quarry Road or block the tunnel approach.
+**If Girrakool is full or closed:** The car park is the only one for the picnic area; if it is full at 10:00 am, wait briefly or head on to Wollombi for an early lunch and a longer brook wander. Do not park on Quarry Road or block the tunnel approach.
 
-**If the lavender is a let-down:** You still have the **Lavender Labyrinth, gardens, honey tasting, gelato and the Brokenback Range views** - treat it as a slow farm afternoon rather than a "purple ocean" shoot. If you leave early, use the extra time for **Baiame Cave**, **Krinklewood** or a longer stop at **Wollombi Brook**, or arrive at Long Jetty earlier for a better sunset spot.
+**If the lavender is a let-down:** You still have the **Lavender Labyrinth, gardens, honey tasting, gelato and the Brokenback Range views** - treat it as a slow farm afternoon rather than a "purple ocean" shoot. If you leave early, go to **The Entrance** for a relaxed early dinner or arrive at Long Jetty earlier for a better sunset spot.
 
 ---
 
@@ -550,14 +517,14 @@ Genres: **[L]** landscape · **[P]** people · **[S]** street · **[D]** detail/
 
 - **Toll-free all day:** Google Maps links use `avoid=tolls`; the M1 north of Sydney, Tourist Drive 33 and the Hunter Expressway are toll-free. From SOP to the M1, the toll-free route uses the A3/A1 via Ryde/Pacific Highway; return exits the M1 at Pennant Hills Road before NorthConnex.
 - **Fuel:** Fill up before leaving SOP; there is fuel on the M1 and at Cessnock/Long Jetty. There is no planned shop stop in Broke - top up before the farm or on the return route.
-- **National park rules:** No pets in Brisbane Water NP or Yengo NP. Do not walk on or touch Aboriginal rock engravings; stay on marked tracks and boardwalks; take rubbish out. Commercial photography/weddings in the park need an NPWS permit. Drones are not appropriate in the national park (and are not permitted at the lavender farm).
-- **Access notes:** Girrakool and Somersby Falls car parks lock at 8pm DST. Bulgandry has a loose gravel car park and a step-free path. Baiame Cave and Finchley are on unsealed/dirt tracks - 2WD only in dry weather; skip after rain.
-- **Summer conditions:** Late December can be hot and humid (20s-30s°C), with UV extreme. Carry **2 L water per person**, hats, sunscreen, sunglasses, insect repellent, a light rain jacket and a warm layer for the windy lake/hilltop after sunset. Closed shoes for Girrakool, Somersby Falls, Bulgandry and the lavender farm; thongs are a bad idea on all of them.
+- **National park rules:** No pets in Brisbane Water NP. Do not walk on or touch Aboriginal rock engravings; stay on marked tracks and boardwalks; take rubbish out. Commercial photography/weddings in the park need an NPWS permit. Drones are not appropriate in the national park (and are not permitted at the lavender farm).
+- **Access notes:** Girrakool car park locks at 8pm DST. The Girrakool Loop has steps and uneven sections; sturdy shoes. The path to the top of Piles Creek waterfall is unfenced and slippery when wet.
+- **Summer conditions:** Late December can be hot and humid (20s-30s°C), with UV extreme. Carry **2 L water per person**, hats, sunscreen, sunglasses, insect repellent, a light rain jacket and a warm layer for the windy lake/hilltop after sunset. Closed shoes for Girrakool and the lavender farm; thongs are a bad idea on both.
 - **Fire danger:** Check the NPWS alerts and BOM fire danger rating on the morning of 27 Dec. If the park is closed or fire weather is severe, skip Girrakool and go straight to Wollombi. Do not enter closed tracks or trails.
 - **Wildlife:** Wallabies at Girrakool, kangaroos on the roads around Wollombi/Broke, and bees at the lavender farm. Slow down at dawn/dusk and do not feed wildlife.
 - **Phone signal:** Patchy on Tourist Drive 33 between Peats Ridge and Wollombi; download offline maps before leaving. Tell someone your plan and expected return time.
-- **Photography etiquette:** Ask before close portraits in Wollombi; respect people's privacy on the jetties; do not block the jetty deck with tripods; no drones at the farm, Baiame Cave or national parks; do not pick lavender, step over rows or touch rock art.
-- **What to bring:** Camera + wide/prime/telephoto; tripod; polariser; 6-stop ND; spare batteries/cards; microfibre cloth; water bottles; hats/sunscreen/insect repellent; closed shoes; picnic rug (for Girrakool/Somersby Falls/Mount Sugarloaf); light jacket; power bank; offline maps; Park'nPay app; booking confirmations for Saddles, lunch, lavender and any Krinklewood tasting.
+- **Photography etiquette:** Ask before close portraits in Wollombi; respect people's privacy on the jetties; do not block the jetty deck with tripods; no drones at the farm or national park; do not pick lavender or step over rows; do not touch rock art.
+- **What to bring:** Camera + wide/prime/telephoto; tripod; polariser; 6-stop ND; spare batteries/cards; microfibre cloth; water bottles; hats/sunscreen/insect repellent; closed shoes; picnic rug (for Girrakool/Mount Sugarloaf); light jacket; power bank; offline maps; Park'nPay app; booking confirmations for lunch, lavender and The Lakehouse if booking.
 
 ---
 
@@ -575,18 +542,10 @@ Genres: **[L]** landscape · **[P]** people · **[S]** street · **[D]** detail/
 | NPWS - Mooney Mooney nature walk | [nationalparks.nsw.gov.au](https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/mooney-mooney-nature-walk) | 4.2 km one-way Grade 4, lookouts, creek crossings |
 | Wildwalks - Girrakool Loop track notes | [wildwalks.com](https://wildwalks.com/bushwalking-and-hiking-in-nsw/brisbane-water-national-park/girrakool-loop-track/) | Detailed lookout, cascade and waterfall side-trip notes |
 | NPWS - Brisbane Water NP alerts | [nationalparks.nsw.gov.au](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/brisbane-water-national-park/local-alerts) | Closures, fire bans, safety warnings |
-| NPWS - Somersby Falls picnic area | [nationalparks.nsw.gov.au](https://www.nationalparks.nsw.gov.au/things-to-do/picnic-areas/somersby-falls-picnic-area) | Facilities, hours, fee, accessibility |
-| NPWS - Somersby Falls walking track | [nationalparks.nsw.gov.au](https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/somersby-falls-walking-track) | 800 m return Grade 3, three waterfall levels, photo |
-| NPWS - Staples lookout | [nationalparks.nsw.gov.au](https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/staples-lookout) | Drive-up lookout, views, photo |
-| NPWS - Bulgandry Art Site Aboriginal Place | [nationalparks.nsw.gov.au](https://www.nationalparks.nsw.gov.au/things-to-do/aboriginal-sites/bulgandry-art-site-aboriginal-place) | 290 m step-free path, boardwalk, parking, photo |
-| NPWS - Warrah lookout | [nationalparks.nsw.gov.au](https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/warrah-lookout) | Unsealed access, Doyles walking track, Broken Bay views, photo |
-| NPWS - Finchley cultural walk | [nationalparks.nsw.gov.au](https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/finchley-cultural-walk) | 1 km return Grade 3, engravings, access, photo |
-| NPWS - Finchley lookout | [nationalparks.nsw.gov.au](https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/finchley-lookout) | Lookout, Mount Yengo view, unsealed access, photo |
-| NPWS - Yengo NP alerts | [nationalparks.nsw.gov.au](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/yengo-national-park/local-alerts) | Road closures and fire danger for Finchley |
-| Singleton Council - Baiame Cave | [singleton.nsw.gov.au](https://www.singleton.nsw.gov.au/Experience/Visit/Attractions/Baiame-Cave) | Cultural significance, location, photo |
-| Krinklewood Estate - Cellar Door | [krinklewood.com/pages/cellar-door](https://krinklewood.com/pages/cellar-door) | 27 Dec hours, tastings, Cézan, photo |
 | Park'nPay | [parknpay.nsw.gov.au](https://parknpay.nsw.gov.au/) | Pay the $8 Girrakool vehicle fee |
-| Saddles, Mount White | [saddlesmountwhite.com.au](https://www.saddlesmountwhite.com.au/) | Menu, hours, bookings, photo |
+| The Old Road Cafe - Love Central Coast | [lovecentralcoast.com](https://www.lovecentralcoast.com/the-old-road-cafe) | Address, phone, hours, photo |
+| The Old Road Cafe - Restaurant Guru | [restaurantguru.com](https://restaurantguru.com/The-Old-Road-Cafe-Mount-White) | Menu notes, reviews, price range |
+| 47 Oaks Cafe | [47oaks.store](https://www.47oaks.store) | Address, phone, hours, menu, photo |
 | Myrtle & Stone, Wollombi | [myrtleandstone.com](https://www.myrtleandstone.com/) | Menu, hours, booking |
 | Wollombi Tavern | [wollombitavern.com.au](https://www.wollombitavern.com.au/) | Hours, lunch menu |
 | Wollombi General Store - Christmas hours | [wollombigeneralstore.com.au](https://www.wollombigeneralstore.com.au/) | Confirms closure 25-27 Dec |
@@ -594,6 +553,10 @@ Genres: **[L]** landscape · **[P]** people · **[S]** street · **[D]** detail/
 | Long Jetty - visitor guide | [icentralcoast.com/long-jetty](https://icentralcoast.com/long-jetty) | Jetty walk, parking, best time |
 | Long Jetty Hotel | [longjettyhotel.com](https://longjettyhotel.com/) | Sunday hours, menu |
 | The Savoy Long Jetty | [thesavoybarandmusic.com.au](https://www.thesavoybarandmusic.com.au/) | Sunday hours, food |
+| The Lakehouse Pizza Bar & Grill | [thelakehouseentrance.com.au](https://thelakehouseentrance.com.au/) | Hours, menu, bookings, photo |
+| The Lakes Hotel | [thelakeshotel.com.au/eat-drink](https://thelakeshotel.com.au/eat-drink) | Bistro, hours, contact, photo |
+| The Entrance Social Club | [theentrancesocialclub.com.au/eat-drink](https://www.theentrancesocialclub.com.au/eat-drink) | Bistro hours, menu, contact |
+| The Greens, The Entrance - Theo's | [thegreenstheentrance.com.au/theos](https://thegreenstheentrance.com.au/theos/) | Casual club dining, hours, menu, photo |
 | Sunrise/sunset - Sydney, Dec 2026 | [timeanddate.com](https://www.timeanddate.com/sun/australia/sydney?month=12&year=2026) | 27 Dec: sunrise 5:43 am, sunset 8:07 pm (Sydney) |
 | NSW Live Traffic | [livetraffic.com](https://www.livetraffic.com/) | Road closures and delays on the day |
 | BOM - Gosford / Hunter forecasts | [bom.gov.au](http://www.bom.gov.au/nsw/forecasts/gosford.shtml) | Weather and fire-weather check |
@@ -604,25 +567,25 @@ Genres: **[L]** landscape · **[P]** people · **[S]** street · **[D]** detail/
 - [PIXEO - Long Jetty Wharf photo spot](https://pixeoapp.com/photography-guides/oceania/australia/long-jetty-wharf) - composition, best light, what to expect.
 - [Coasties Magazine - Long Jetty guide](https://coastiesmag.com.au/ultimate-long-jetty-neighbourhood-guide) - food and local context.
 - [Visit Wollombi Valley](https://www.visitwollombi.com.au/) - village and brook information.
-- [Google Maps - full toll-free route (Sugarloaf first, then Long Jetty, then home)](https://www.google.com/maps/dir/?api=1&origin=Sydney%20Olympic%20Park%20NSW%202127&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Saddles%20Mount%20White%20NSW%202250%7CGirrakool%20Picnic%20Area%2C%20Somersby%20NSW%202250%7CWollombi%20NSW%202325%7CHunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330%7CMount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls)
+- [Google Maps - full toll-free route (breakfast → Girrakool → Wollombi → Lavender → Sugarloaf → Long Jetty → home)](https://www.google.com/maps/dir/?api=1&origin=Sydney%20Olympic%20Park%20NSW%202127&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=The%20Old%20Road%20Cafe%2C%20170%20Pacific%20Hwy%2C%20Mount%20White%20NSW%202250%7CGirrakool%20Picnic%20Area%2C%20Somersby%20NSW%202250%7CWollombi%20NSW%202325%7CHunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330%7CMount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls)
 - [Google Maps - sunset combo (Lavender → Sugarloaf → Long Jetty → home)](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls)
+- [Google Maps - dinner option (Long Jetty → The Lakehouse, The Entrance → home)](https://www.google.com/maps/dir/?api=1&origin=Long%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=The%20Lakehouse%20Pizza%20Bar%20and%20Grill%2C%2027%20The%20Entrance%20Rd%2C%20The%20Entrance%20NSW%202261&travelmode=driving&avoid=tolls)
 
 ### Image Sources
 
-- Saddles, Mount White - [Saddles](https://www.saddlesmountwhite.com.au/), used for personal trip planning.
+- The Old Road Cafe - [Love Central Coast](https://www.lovecentralcoast.com/the-old-road-cafe), used for personal trip planning.
+- 47 Oaks Cafe - [47 Oaks Cafe](https://www.47oaks.store), used for personal trip planning.
 - Girrakool picnic area and Girrakool loop track - NSW National Parks & Wildlife Service (John Yurasek © OEH), used for personal trip planning.
-- Somersby Falls, Staples Lookout, Bulgandry Art Site and Warrah Lookout - NSW National Parks & Wildlife Service, used for personal trip planning.
-- Finchley lookout and Finchley cultural walk - NSW National Parks & Wildlife Service, used for personal trip planning.
-- Hunter Lavender Farm - [Hunter Lavender Farm](https://hunterlavenderfarm.com.au/pages/visit), used for personal trip planning.
-- Krinklewood Estate - [Krinklewood](https://krinklewood.com/pages/cellar-door), used for personal trip planning.
-- Baiame Cave - [Singleton Council](https://www.singleton.nsw.gov.au/Experience/Visit/Attractions/Baiame-Cave), used for personal trip planning.
 - Wollombi - *Wollombi Banner (cropped).jpg* via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wollombi_Banner_%28cropped%29.jpg).
+- Hunter Lavender Farm - [Hunter Lavender Farm](https://hunterlavenderfarm.com.au/pages/visit), used for personal trip planning.
 - Long Jetty - *Long Jetty (18946704895).jpg*, Timothy Roberts via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Long_Jetty_%2818946704895%29.jpg).
 - Mount Sugarloaf - *Mt sugarloaf west wallsend.jpg* via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mt_sugarloaf_west_wallsend.jpg).
-- Patonga - *Patonga (14501610426).jpg* via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Patonga_%2814501610426%29.jpg).
-- Pearl Beach - *Pearlbeach01.JPG* via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pearlbeach01.JPG).
-- Places with no free image are still covered by the Google Images heading links.
+- The Lakehouse Pizza Bar & Grill - [The Lakehouse](https://thelakehouseentrance.com.au/), used for personal trip planning.
+- The Lakes Hotel - [The Lakes Hotel](https://thelakeshotel.com.au/eat-drink), used for personal trip planning.
+- The Entrance Social Club - [The Entrance Social Club](https://www.theentrancesocialclub.com.au/eat-drink), used for personal trip planning.
+- The Greens / Theo's - [The Greens, The Entrance](https://thegreenstheentrance.com.au/theos/), used for personal trip planning.
+- Places with no free image are covered by the Google Images heading links.
 
 ---
 
-> **Final note:** This is a long but well-paced day: a proper breakfast at **Saddles**, a short forest-and-water stop at **Girrakool** (with optional Somersby Falls, Staples Lookout or Bulgandry add-ons), lunch and a brook wander in **Wollombi**, two hours among the **Broke lavender**, then **two sunset alternatives** - **Mount Sugarloaf Lookout** or **Long Jetty Wharf** - and the map route that chains **Mount Sugarloaf first, then Long Jetty, then home**. Book the farm for **2:30-4:30 pm** (two sessions or farm confirmation), book **Myrtle & Stone for 12:45 pm**, leave Broke by **4:30 pm** if doing the Sugarloaf + Long Jetty combo, and be on the jetty by **7:30 pm** - the sun goes down at **8:05 pm**.
+> **Final note:** This is a relaxed, good-value day: breakfast at **The Old Road Cafe** (not the expensive restaurant), a short forest-and-water stop at **Girrakool**, lunch and a brook wander in **Wollombi**, two hours among the **Broke lavender**, then **two sunset alternatives** - **Mount Sugarloaf Lookout** or **Long Jetty Wharf** - and a casual dinner at **The Lakehouse Pizza Bar & Grill** or another cheap option in **The Entrance** (4 min from Long Jetty). Book the farm for **2:30-4:30 pm** (two sessions or farm confirmation), book **Myrtle & Stone for 12:45 pm**, book **The Lakehouse for 6:00-6:10 pm** if eating before sunset, and be on the jetty by **7:30 pm** - the sun goes down at **8:05 pm**. No beach detours, no costly breakfast, no rush.
