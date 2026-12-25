@@ -16,7 +16,7 @@
 1. **Sunset is ~8:05 pm, not 8:30 pm.** At Long Jetty the sun sets at **8:05 pm** (Broke 8:06 pm; Sydney Olympic Park 8:08 pm). Civil twilight - the soft afterglow - lasts until about **8:35 pm**. The plan puts you at Long Jetty by **7:20-7:30 pm** for the 8:05 pm sunset, and keeps you there until ~8:35 pm for the colour.
 2. **Hunter Lavender Farm is open on 27 Dec, but the bloom is patchy this season.** The official farm update (photos taken 18-22 Dec 2026) says the largest field is flowering more slowly than expected; the smaller **Riverina Field** is carrying the best blooms. There are still gardens, the lavender labyrinth, honey tasting, distillation sessions and the Lavender Bar - go with realistic expectations and check their Instagram/site on 26 Dec.
 3. **Two hours at the lavender farm needs a double booking - or a call to the farm.** Tickets are sold as **timed sessions (reported as 60 minutes)**, and the farm says tickets are valid for a specific time and date. To get your full 2 hours, book **two consecutive sessions** (e.g. 2:30 pm + 3:30 pm; $16 per adult per session) **or contact the farm first** and ask if one entry allows a longer stay in the gardens/Lavender Bar. Do this before paying.
-4. **Two sunset alternatives - and a relaxed dinner plan.** **Mount Sugarloaf Lookout** (412 m drive-up hilltop) and **Long Jetty Wharf** (west-facing lake jetty) are both around **8:05 pm** sunset. You can pick one, or chain them: **Mount Sugarloaf first (~5:25 pm), then Long Jetty (~7:00 pm), then home**. Dinner is easy: **The Lakehouse Pizza Bar & Grill** and other casual options in **The Entrance** are only **4 min / 2.3 km** from Long Jetty, or eat at Long Jetty itself. No beach detours needed.
+4. **Two sunset alternatives - A first, then B - and a relaxed dinner plan.** **Mount Sugarloaf Lookout (A)** - 412 m drive-up hilltop - comes first, and **Long Jetty Wharf (B)** - west-facing lake jetty - comes second. Both are around **8:05 pm** sunset. You can pick one, or chain them in order: **A: Mount Sugarloaf (~5:25 pm) → B: Long Jetty (~7:00 pm) → home**. Dinner is easy: **The Lakehouse Pizza Bar & Grill** and other casual options in **The Entrance** are only **4 min / 2.3 km** from Long Jetty, or eat at Long Jetty itself. No beach detours needed.
 
 ---
 
@@ -32,8 +32,8 @@
     3. [The Scenic Drive - Peats Ridge to Wollombi](#3-the-scenic-drive---peats-ridge-to-wollombi)
     4. [Wollombi - Lunch & Brook Wander](#4-wollombi---lunch--brook-wander)
     5. [Hunter Lavender Farm, Broke - 2 Hours](#5-hunter-lavender-farm-broke---2-hours)
-    6. [Sunset Alternative A - Long Jetty Wharf](#6-sunset-alternative-a---long-jetty-wharf)
-    7. [Sunset Alternative B - Mount Sugarloaf Lookout](#7-sunset-alternative-b---mount-sugarloaf-lookout)
+    6. [Sunset Alternative A - Mount Sugarloaf Lookout](#6-sunset-alternative-a---mount-sugarloaf-lookout)
+    7. [Sunset Alternative B - Long Jetty Wharf](#7-sunset-alternative-b---long-jetty-wharf)
     8. [Dinner - The Lakehouse & The Entrance](#8-dinner---the-lakehouse--the-entrance)
 6. [Core Stops & Timing - At a Glance](#core-stops--timing---at-a-glance)
 7. [Photography Shot List](#photography-shot-list)
@@ -74,9 +74,9 @@ Toll-free relaxed loop (~383 km, ~5 hr 50 min driving + stops)
 1:45 pm   Drive to Hunter Lavender Farm (33 km, ~31 min)
 2:30 pm   Hunter Lavender Farm, Broke - 2 hours
 4:30 pm   Depart Broke
-Option A (Long Jetty only):  ~6:05 pm The Entrance / dinner -> 7:20 pm Long Jetty sunset
-Option B (Sugarloaf only):   ~5:25 pm Mount Sugarloaf -> 8:05 pm hilltop sunset
-Combo (map route):           ~5:25 pm Mount Sugarloaf -> ~7:00 pm Long Jetty -> 8:05 pm sunset
+Option A (Sugarloaf only):   ~5:25 pm Mount Sugarloaf (A) -> 8:05 pm hilltop sunset
+Option B (Long Jetty only):  ~6:05 pm The Entrance / dinner -> 7:20 pm Long Jetty (B) sunset
+Combo A then B (map route):  ~5:25 pm Mount Sugarloaf (A) -> ~7:00 pm Long Jetty (B) -> 8:05 pm sunset
 Dinner:                      The Lakehouse / The Entrance (4 min from Long Jetty) or Long Jetty
 Home:                        ~10:05 pm Sydney Olympic Park
 ```
@@ -87,8 +87,8 @@ Home:                        ~10:05 pm Sydney Olympic Park
   Sydney Olympic Park → The Old Road Cafe → Girrakool → Wollombi → Hunter Lavender Farm → **Mount Sugarloaf Lookout → Long Jetty Wharf** → Sydney Olympic Park.
 - **[Morning map - SOP → The Old Road Cafe → Girrakool → Wollombi](https://www.google.com/maps/dir/?api=1&origin=Sydney%20Olympic%20Park%20NSW%202127&destination=Wollombi%20NSW%202325&waypoints=The%20Old%20Road%20Cafe%2C%20170%20Pacific%20Hwy%2C%20Mount%20White%20NSW%202250%7CGirrakool%20Picnic%20Area%2C%20Somersby%20NSW%202250&travelmode=driving&avoid=tolls)**
 - **[Afternoon map - Wollombi → Lavender Farm → Long Jetty → home](https://www.google.com/maps/dir/?api=1&origin=Wollombi%20NSW%202325&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls)**
-- **[Sunset combo map - Lavender Farm → Mount Sugarloaf → Long Jetty → home](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls)** (Sugarloaf first, then Long Jetty, then home)
-- **[Hill sunset alternative map - Lavender Farm → Mount Sugarloaf → home](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286&travelmode=driving&avoid=tolls)** (Mount Sugarloaf only)
+- **[Sunset combo map - Lavender Farm → Mount Sugarloaf → Long Jetty → home](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls)** (A: Sugarloaf first, then B: Long Jetty, then home)
+- **[Hill sunset alternative map - Lavender Farm → Mount Sugarloaf → home](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286&travelmode=driving&avoid=tolls)** (Alternative A - Mount Sugarloaf only)
 - **[Dinner map - Long Jetty → The Lakehouse, The Entrance → home](https://www.google.com/maps/dir/?api=1&origin=Long%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=The%20Lakehouse%20Pizza%20Bar%20and%20Grill%2C%2027%20The%20Entrance%20Rd%2C%20The%20Entrance%20NSW%202261&travelmode=driving&avoid=tolls)**
 - **[Sunset combo + dinner map - Lavender Farm → Sugarloaf → Long Jetty → The Lakehouse → home](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261%7CThe%20Lakehouse%20Pizza%20Bar%20and%20Grill%2C%2027%20The%20Entrance%20Rd%2C%20The%20Entrance%20NSW%202261&travelmode=driving&avoid=tolls)**
 
@@ -125,8 +125,8 @@ Home:                        ~10:05 pm Sydney Olympic Park
 | Sydney Olympic Park | 5:44 am | 8:08 pm | ~7:15-8:08 pm | ~8:37 pm |
 | Girrakool | 5:45 am | 8:07 pm | ~7:15-8:07 pm | ~8:36 pm |
 | Wollombi / Broke | 5:47 am | 8:06 pm | ~7:15-8:06 pm | ~8:35 pm |
-| **Long Jetty (sunset stop)** | **5:44 am** | **8:05 pm** | **~7:15-8:05 pm** | **~8:35 pm** |
-| **Mount Sugarloaf (sunset alternative B)** | **5:44 am** | **~8:05 pm** | **~7:15-8:05 pm** | **~8:35 pm** |
+| **Mount Sugarloaf (sunset alternative A)** | **5:44 am** | **~8:05 pm** | **~7:15-8:05 pm** | **~8:35 pm** |
+| **Long Jetty (sunset alternative B)** | **5:44 am** | **8:05 pm** | **~7:15-8:05 pm** | **~8:35 pm** |
 
 > 🌅 **Your sunset is at ~8:05 pm at both stops** - Long Jetty at **8:05 pm**, Mount Sugarloaf at about the same time (a few minutes earlier as it is further west). The sky stays luminous until ~8:35 pm. For Long Jetty, arrive by **7:20-7:30 pm** to park, walk the jetty and find your composition; for Mount Sugarloaf, arrive by **6:00 pm** for a picnic and to pick your spot.
 
@@ -140,7 +140,7 @@ Home:                        ~10:05 pm Sydney Olympic Park
 | 10:10 am-11:35 am | Girrakool | Bright, dappled forest light. Waterfall long exposures work well with an ND filter. |
 | 12:30-2:00 pm | Wollombi | Harsh midday sun - shoot in the shade of verandahs, along the brook, or focus on people/street details. |
 | 2:30-4:30 pm | Hunter Lavender Farm | Strong afternoon sun; use backlight and polariser, shoot the lavender rows with the Brokenback Range behind. Light softens toward 4:30. |
-| 5:25-6:05 pm | Mount Sugarloaf (combo or alternative B) | Late afternoon sun across the Hunter Valley; good for the panorama before the light softens. |
+| 5:25-6:05 pm | Mount Sugarloaf (combo or alternative A) | Late afternoon sun across the Hunter Valley; good for the panorama before the light softens. |
 | 6:25-7:30 pm | Long Jetty / The Entrance | Warm lead-in; good time for early dinner and a walk along the lake. |
 | **7:30-8:35 pm** | **Long Jetty wharf** | **Golden hour → 8:05 pm sunset → pink/purple afterglow.** Reflections on the lake are best when the wind drops. |
 
@@ -160,7 +160,7 @@ Home:                        ~10:05 pm Sydney Olympic Park
 | **2:20-2:30 pm** | Arrive farm, check in | 10 min early for your 2:30 pm session; hat, water, camera. |
 | **2:30-4:30 pm** | Hunter Lavender Farm - **2 hours** | Field + photo trail, Labyrinth, gardens, honey tasting, distillation, gelato at the Lavender Bar. |
 | **4:30 pm** | Leave Hunter Lavender Farm | Choose Long Jetty only, Mount Sugarloaf only, or the Sugarloaf-first combo. |
-| **6:10-7:05 pm** | Early dinner in The Entrance (Option A) | **The Lakehouse** (27 The Entrance Rd; 4 min from Long Jetty) or The Lakes Hotel / The Entrance Social Club / The Greens. |
+| **6:10-7:05 pm** | Early dinner in The Entrance (Option B - Long Jetty only) | **The Lakehouse** (27 The Entrance Rd; 4 min from Long Jetty) or The Lakes Hotel / The Entrance Social Club / The Greens. |
 | **7:10-7:30 pm** | Drive to Long Jetty Wharf | 4 min / 2.3 km from The Lakehouse; park and walk the jetty. |
 | **7:30-8:35 pm** | **Sunset at Long Jetty wharf** | Sunset **8:05 pm**; stay for the afterglow until ~8:35 pm. |
 | **8:35-10:05 pm** | Drive home → Sydney Olympic Park | ~96 km, ~1 hr 29 min, toll-free. Home around 10:05 pm. |
@@ -308,41 +308,22 @@ The Hunter's first lavender farm, on the slopes below the Brokenback Range near 
 
 ---
 
-### 6. [Sunset Alternative A - Long Jetty Wharf](https://www.google.com/search?tbm=isch&q=Long+Jetty+Wharf+Tuggerah+Lake+sunset)
-
-**Tuggerah Parade (end of Archbold Rd), Long Jetty NSW 2261** · [Google Maps](https://www.google.com/maps/search/?api=1&query=Long+Jetty+Wharf+Tuggerah+Parade+Long+Jetty+NSW+2261)
-
-<a href="https://commons.wikimedia.org/wiki/File:Long_Jetty_%2818946704895%29.jpg"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Long_Jetty_%2818946704895%29.jpg?width=400" width="400" alt="Long Jetty stretching into Tuggerah Lake under a sunset sky"></a>\
-_Photo: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Long_Jetty_%2818946704895%29.jpg) (Timothy Roberts) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=Long+Jetty+Wharf+Tuggerah+Lake+sunset)_
-
-**One of the day's two sunset alternatives** - the other is Mount Sugarloaf Lookout (next section). The 351-metre **Long Jetty** reaches straight into **Tuggerah Lake**, facing **west** - one of the Central Coast's best sunset stages.
-
-- **Sunset:** **8:05 pm** at Long Jetty. Arrive **7:20-7:30 pm**; stay until **8:35 pm** for the afterglow. If doing the Sugarloaf-first combo, arrive around **7:00 pm** and eat before or after.
-- **Parking:** Free car parks along **Tuggerah Parade** near Archbold Road; there is an allocated accessible car park near the toilet block. It gets busy on summer weekends - arriving 40 minutes early helps.
-- **The three jetties:** **Long Jetty** (351 m, the icon - busiest), **Watkin's Jetty** (~650 m south, 250 m long - quieter), **Parry's Jetty** (~1.2 km south, 102 m). If Long Jetty is packed with tripods, walk south to Watkin's for a cleaner composition. Access is flat and paved; the jetty is 1.4 m wide with a handrail on one side, so be considerate of others walking out.
-- **Photo style:** Jetty as a leading line into the sun, long-exposure lake reflections (6-stop ND), silhouettes of walkers/fishermen, pink/purple afterglow, birds over the lake. Best reflections need calm wind - check the breeze before committing to the jetty tip.
-- **Photo etiquette:** The jetty is narrow and shared with walkers and fishers - do not block the whole deck with a tripod; keep bags to the side and ask before including close portraits.
-- **Early dinner:** The Entrance is **4 min / 2.3 km** away - **The Lakehouse Pizza Bar & Grill** is the pick (see [Dinner](#8-dinner---the-lakehouse--the-entrance)), or stay in Long Jetty at **Long Jetty Hotel** (407 The Entrance Rd; pub meals, open Sunday until midnight), **The Savoy** (391 The Entrance Rd; pizza/share plates in a restored cinema, Sunday 12pm-10pm), or **Jolly Good Indian** (347 The Entrance Rd; Sunday 5:30-10pm). **The Pelican closes at 6pm on Sundays**, so it does not work for post-sunset dinner. Holiday hours can vary - call ahead.
-- **Verdict:** ✅ **Sunset alternative A - the over-water classic.**
-
----
-
-### 7. [Sunset Alternative B - Mount Sugarloaf Lookout](https://www.google.com/search?tbm=isch&q=Mount+Sugarloaf+Lookout+West+Wallsend+sunset)
+### 6. [Sunset Alternative A - Mount Sugarloaf Lookout](https://www.google.com/search?tbm=isch&q=Mount+Sugarloaf+Lookout+West+Wallsend+sunset)
 
 **Mount Sugarloaf Lookout, Mount Sugarloaf Rd, West Wallsend NSW 2286** · [Google Maps](https://www.google.com/maps/search/?api=1&query=Mount+Sugarloaf+Lookout+Mount+Sugarloaf+Rd+West+Wallsend+NSW+2286)
 
 <a href="https://commons.wikimedia.org/wiki/File:Mt_sugarloaf_west_wallsend.jpg"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mt_sugarloaf_west_wallsend.jpg?width=400" width="400" alt="Mount Sugarloaf, West Wallsend"></a>\
 _Photo: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mt_sugarloaf_west_wallsend.jpg) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=Mount+Sugarloaf+Lookout+West+Wallsend+sunset)_
 
-**The day's second sunset alternative.** If a **hilltop sunset** appeals more than a lake jetty, choose **Mount Sugarloaf** - a 412 m summit on the western edge of Lake Macquarie with a sealed drive-up road and panoramic views over Lake Macquarie, Newcastle, Cessnock, Maitland and the Hunter Valley. It is the easiest true hill sunset on this route.
+**Sunset alternative A - the first sunset stop, and the hilltop option.** If a **hilltop sunset** appeals more than a lake jetty, choose **Mount Sugarloaf** - a 412 m summit on the western edge of Lake Macquarie with a sealed drive-up road and panoramic views over Lake Macquarie, Newcastle, Cessnock, Maitland and the Hunter Valley. It is the easiest true hill sunset on this route.
 
 - **Why it works:** Sealed road all the way to the summit car park; free entry; picnic tables, free barbecues and toilets at the top; short steep stairs from the car park to the main viewing area. It is an open, grassy/heathy hilltop - no forest walk.
-- **Timing (Mount Sugarloaf only):** Leave the lavender farm at **4:30 pm** → **~70.5 km / ~55 min** → arrive **~5:25-5:35 pm**. That gives time for a picnic dinner and exploring the summit before **sunset ~8:05 pm**. Stay for the afterglow until **~8:30 pm**, then **~144 km / ~1 hr 54 min toll-free** home → **~10:25-10:35 pm**.
+- **Timing (Alternative A - Mount Sugarloaf only):** Leave the lavender farm at **4:30 pm** → **~70.5 km / ~55 min** → arrive **~5:25-5:35 pm**. That gives time for a picnic dinner and exploring the summit before **sunset ~8:05 pm**. Stay for the afterglow until **~8:30 pm**, then **~144 km / ~1 hr 54 min toll-free** home → **~10:25-10:35 pm**.
 - **Food:** There are no shops at the summit. Pick up picnic food/drinks in **Wollombi** or **Cessnock** before heading up. The summit has barbecues and picnic tables - a hilltop picnic is the point.
 - **Photo style:** Big west/south-west views over the valley and distant ranges at sunset; layered ridgelines; silhouettes of the transmitters and picnickers; then the **city lights of Newcastle and Lake Macquarie** coming on to the east/north-east during blue hour. Wide zoom + telephoto for compressed layers; tripod; jacket for the exposed, windy summit.
 - **Road / access:** Via **Hunter Expressway M15 → George Booth Dr → Mount Sugarloaf Rd** (sealed). Watch for kangaroos/wallabies on the summit road after dark. Check NPWS alerts for Sugarloaf State Conservation Area before you go: parts of the park are closed for mining subsidence/remediation and some roads have roadworks, but the summit road/lookout was not on the closed list when checked on 23 Dec 2026. Stay on formed tracks and observe all barriers.
 - **Trade-off vs Long Jetty:** Long Jetty is over-water with a jetty leading line and easy food; Mount Sugarloaf is elevated and panoramic with city lights after sunset. Pick one - or **do both in the order Sugarloaf first, then Long Jetty** (below).
-- **Verdict:** ✅ **Sunset alternative B - the hilltop panorama.**
+- **Verdict:** ✅ **Sunset alternative A - the hilltop panorama.**
 
 **Doing both - Sugarloaf first, then Long Jetty, then home (the map route):**
 
@@ -357,6 +338,25 @@ _Photo: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mt_sugarloaf
 
 - **[🗺️ Sunset combo map - Lavender → Mount Sugarloaf → Long Jetty → home](https://www.google.com/maps/dir/?api=1&origin=Hunter%20Lavender%20Farm%2C%20125%20Adams%20Peak%20Rd%2C%20Broke%20NSW%202330&destination=Sydney%20Olympic%20Park%20NSW%202127&waypoints=Mount%20Sugarloaf%20Lookout%2C%20Mount%20Sugarloaf%20Rd%2C%20West%20Wallsend%20NSW%202286%7CLong%20Jetty%20Wharf%2C%20Tuggerah%20Parade%2C%20Long%20Jetty%20NSW%202261&travelmode=driving&avoid=tolls)**
 - **Verdict:** ✅ **Best of both** - extra driving is modest and Long Jetty still works for sunset, but you must leave the farm right at 4:30 pm and keep the Sugarloaf stop to ~35-40 min.
+
+---
+
+### 7. [Sunset Alternative B - Long Jetty Wharf](https://www.google.com/search?tbm=isch&q=Long+Jetty+Wharf+Tuggerah+Lake+sunset)
+
+**Tuggerah Parade (end of Archbold Rd), Long Jetty NSW 2261** · [Google Maps](https://www.google.com/maps/search/?api=1&query=Long+Jetty+Wharf+Tuggerah+Parade+Long+Jetty+NSW+2261)
+
+<a href="https://commons.wikimedia.org/wiki/File:Long_Jetty_%2818946704895%29.jpg"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Long_Jetty_%2818946704895%29.jpg?width=400" width="400" alt="Long Jetty stretching into Tuggerah Lake under a sunset sky"></a>\
+_Photo: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Long_Jetty_%2818946704895%29.jpg) (Timothy Roberts) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=Long+Jetty+Wharf+Tuggerah+Lake+sunset)_
+
+**Sunset alternative B - the second sunset stop.** It follows Mount Sugarloaf (Alternative A) in the combo; on its own it is the over-water classic. The 351-metre **Long Jetty** reaches straight into **Tuggerah Lake**, facing **west** - one of the Central Coast's best sunset stages.
+
+- **Sunset:** **8:05 pm** at Long Jetty. Arrive **7:20-7:30 pm**; stay until **8:35 pm** for the afterglow. If doing the Sugarloaf-first combo, arrive around **7:00 pm** and eat before or after.
+- **Parking:** Free car parks along **Tuggerah Parade** near Archbold Road; there is an allocated accessible car park near the toilet block. It gets busy on summer weekends - arriving 40 minutes early helps.
+- **The three jetties:** **Long Jetty** (351 m, the icon - busiest), **Watkin's Jetty** (~650 m south, 250 m long - quieter), **Parry's Jetty** (~1.2 km south, 102 m). If Long Jetty is packed with tripods, walk south to Watkin's for a cleaner composition. Access is flat and paved; the jetty is 1.4 m wide with a handrail on one side, so be considerate of others walking out.
+- **Photo style:** Jetty as a leading line into the sun, long-exposure lake reflections (6-stop ND), silhouettes of walkers/fishermen, pink/purple afterglow, birds over the lake. Best reflections need calm wind - check the breeze before committing to the jetty tip.
+- **Photo etiquette:** The jetty is narrow and shared with walkers and fishers - do not block the whole deck with a tripod; keep bags to the side and ask before including close portraits.
+- **Early dinner:** The Entrance is **4 min / 2.3 km** away - **The Lakehouse Pizza Bar & Grill** is the pick (see [Dinner](#8-dinner---the-lakehouse--the-entrance)), or stay in Long Jetty at **Long Jetty Hotel** (407 The Entrance Rd; pub meals, open Sunday until midnight), **The Savoy** (391 The Entrance Rd; pizza/share plates in a restored cinema, Sunday 12pm-10pm), or **Jolly Good Indian** (347 The Entrance Rd; Sunday 5:30-10pm). **The Pelican closes at 6pm on Sundays**, so it does not work for post-sunset dinner. Holiday hours can vary - call ahead.
+- **Verdict:** ✅ **Sunset alternative B - the over-water classic.**
 
 ---
 
@@ -439,8 +439,8 @@ _Photo: [The Greens, The Entrance](https://thegreenstheentrance.com.au/theos/) �
 | **Girrakool picnic area + easy loop** | 10:00-11:35 am | ~1 hr 35 min | 2 km Grade 3 loop, four lookouts, engravings, Piles Creek waterfall/cascades, wallabies. |
 | **Wollombi village + Brook Walk** | 12:45-1:45 pm | 60 min | Character town, pub verandahs, brook reflections, people/street; relaxed lunch. |
 | **Hunter Lavender Farm** | 2:30-4:30 pm | 2 hr | Lavender fields, Labyrinth, gardens, honey tasting, distillation, Lavender Bar. |
-| **Long Jetty Wharf (sunset A)** | 7:20-8:35 pm | 1 hr 15 min | West-facing jetty into Tuggerah Lake; sunset 8:05 pm; 4 min from The Entrance. |
-| **Mount Sugarloaf Lookout (sunset B)** | 5:25-6:05 pm | 30-40 min | 412 m drive-up hilltop; panoramic Hunter Valley views and city lights after sunset. |
+| **Long Jetty Wharf (sunset B)** | 7:20-8:35 pm | 1 hr 15 min | West-facing jetty into Tuggerah Lake; sunset 8:05 pm; 4 min from The Entrance. |
+| **Mount Sugarloaf Lookout (sunset A)** | 5:25-6:05 pm | 30-40 min | 412 m drive-up hilltop; panoramic Hunter Valley views and city lights after sunset. |
 | **The Lakehouse, The Entrance** | 6:10-7:05 pm (pre-sunset) or quick bite after | 55 min | 4.2/743 reviews, $20-40; pizza/grill; 4 min / 2.3 km from Long Jetty. |
 | **The Lakes Hotel / The Entrance Social Club / The Greens** | Dinner alternatives in The Entrance | 45-60 min | Cheap pub/club meals; The Lakes Hotel and The Greens are best for late arrivals; Social Club bistro closes 8:30pm. |
 | **Watkin's or Parry's Jetty** | Sunset, instead of crowded Long Jetty | 20-30 min | Same west-facing lake sunset with fewer people; walk 650 m-1.2 km south. |
@@ -462,8 +462,8 @@ Genres: **[L]** landscape · **[P]** people · **[S]** street · **[D]** detail/
 | **Tourist Drive 33** | L | Layered hinterland ridges, roadside produce stalls, big sky | Late morning |
 | **Wollombi main street / Brook** | S · P · L | Verandahs, shopfronts, pub, country characters, brook reflections, river oaks | Midday - work in open shade; 35/50 mm |
 | **Hunter Lavender Farm** | L · P · D | Lavender rows + Brokenback Range, backlit flower heads, bees (telephoto/macro), Labyrinth path, portraits, gelato still life | 2:30-4:30 pm; polariser, wide + 70-200 mm |
-| **Long Jetty wharf (sunset A)** | L · P · S · D | Jetty leading line into the sun, silhouettes, lake reflections, afterglow colour, fisherfolk | Golden hour 7:30-8:05 pm; blue-hour afterglow to 8:35 pm |
-| **Mount Sugarloaf (sunset B)** | L · P | 412 m panoramic hilltop sunset over the Hunter Valley; layered ridgelines; city lights of Newcastle/Lake Macquarie at blue hour | Arrive 5:40-6:00 pm; sunset ~8:05 pm; blue hour to ~8:35 pm |
+| **Long Jetty wharf (sunset B)** | L · P · S · D | Jetty leading line into the sun, silhouettes, lake reflections, afterglow colour, fisherfolk | Golden hour 7:30-8:05 pm; blue-hour afterglow to 8:35 pm |
+| **Mount Sugarloaf (sunset A)** | L · P | 412 m panoramic hilltop sunset over the Hunter Valley; layered ridgelines; city lights of Newcastle/Lake Macquarie at blue hour | Arrive 5:40-6:00 pm; sunset ~8:05 pm; blue hour to ~8:35 pm |
 | **The Lakehouse / The Entrance dinner** | P · S · D | Pizza and grill plates, shared table, warm dining room, The Entrance Road lights, relaxed evening portraits | 6:00-7:15 pm or after 8:35 pm |
 
 **Gear notes:** wide zoom (16-35 mm), 35/50 mm prime for street and people, 70-200 mm for lavender/bees and compressed sunset layers; **polariser + 6-stop ND** for waterfall and lake long exposures; **tripod** for Girrakool, Long Jetty and Mount Sugarloaf; spare batteries and microfibre cloth; rocket blower for lavender pollen/dust.
@@ -588,4 +588,4 @@ Genres: **[L]** landscape · **[P]** people · **[S]** street · **[D]** detail/
 
 ---
 
-> **Final note:** This is a relaxed, good-value day: breakfast at **The Old Road Cafe** (not the expensive restaurant), a short forest-and-water stop at **Girrakool**, lunch and a brook wander in **Wollombi**, two hours among the **Broke lavender**, then **two sunset alternatives** - **Mount Sugarloaf Lookout** or **Long Jetty Wharf** - and a casual dinner at **The Lakehouse Pizza Bar & Grill** or another cheap option in **The Entrance** (4 min from Long Jetty). Book the farm for **2:30-4:30 pm** (two sessions or farm confirmation), book **Myrtle & Stone for 12:45 pm**, book **The Lakehouse for 6:00-6:10 pm** if eating before sunset, and be on the jetty by **7:30 pm** - the sun goes down at **8:05 pm**. No beach detours, no costly breakfast, no rush.
+> **Final note:** This is a relaxed, good-value day: breakfast at **The Old Road Cafe** (not the expensive restaurant), a short forest-and-water stop at **Girrakool**, lunch and a brook wander in **Wollombi**, two hours among the **Broke lavender**, then **two sunset alternatives in order** - **A: Mount Sugarloaf Lookout**, then **B: Long Jetty Wharf** - and a casual dinner at **The Lakehouse Pizza Bar & Grill** or another cheap option in **The Entrance** (4 min from Long Jetty). Book the farm for **2:30-4:30 pm** (two sessions or farm confirmation), book **Myrtle & Stone for 12:45 pm**, book **The Lakehouse for 6:00-6:10 pm** if eating before sunset, and be on the jetty by **7:30 pm** - the sun goes down at **8:05 pm**. No beach detours, no costly breakfast, no rush.

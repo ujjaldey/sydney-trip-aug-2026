@@ -304,3 +304,6 @@ This file stores a persistent record of our conversations, decisions, preference
   - **Timeline / Food / References / Photography list / Contingencies / Practical notes** rewritten to core relaxed plan; no em dashes or en dashes (all "-").
   - **Images:** 12 images, all verified 200 with source + Google Images links.
 - **Next step:** confirm 27 Dec holiday hours for The Old Road Cafe/47 Oaks and The Lakehouse/dinner pick on 26 Dec; book lavender farm, Myrtle & Stone (12:45) and The Lakehouse (6:00-6:10 if pre-sunset).
+
+## Session 11 update - sunset labels
+- User clarified order: **Sugarloaf first (A), then Long Jetty (B)**. Swapped planner labels and section order: Section 6 is now **Sunset Alternative A - Mount Sugarloaf Lookout**; Section 7 is **Sunset Alternative B - Long Jetty Wharf**. Updated TOC, loop summary, sun/light table, timeline Option B, Core Stops table, photo shot list and final note to match A then B.
